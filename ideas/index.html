@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideas de negocio que ya han funcionado · Pablo Blanco</title>
+<meta name="description" content="Las ideas de negocio de los reels de @pablinblanco: mira el vídeo, quédate con la lección y aplícala en tu negocio con unos pocos pasos.">
+<meta property="og:title" content="Ideas de negocio que ya han funcionado · Pablo Blanco">
+<meta property="og:description" content="Mira el vídeo, quédate con la lección y cópiala en tu negocio. Las ideas de los reels de @pablinblanco.">
+<meta property="og:image" content="https://pablinblanco.com/ideas/v/la-lata.jpg">
+<link rel="icon" href="../img/logo-edc.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/400.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/500.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/600.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/700.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/800.css" rel="stylesheet">
+<style>
+  :root{
+    --papel:#ffffff;
+    --niebla:#eef1ec;
+    --tinta:#142a24;
+    --pizarra:#55615b;
+    --linea:#d6ddd6;
+    --prado:#2f7d4f;
+    --prado-osc:#24653f;
+    --lima:#c8f06a;
+    --crema:#f3efe4;
+    --r:10px;
+    --ancho:1240px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{font-family:"Open Sauce One",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--papel);color:var(--tinta);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+  a{color:var(--prado)}
+  a:hover{color:var(--prado-osc)}
+  :focus-visible{outline:3px solid var(--prado);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+  @media(max-width:600px){.wrap{padding:0 14px}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--prado);color:#fff;padding:15px 26px;border-radius:var(--r);text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600;transition:background .15s}
+  .btn:hover{background:var(--prado-osc);color:#fff}
+  .link{font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+
+  /* NAV (igual que la portada) */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
+  .logo{display:inline-flex;align-items:center;gap:10px;color:var(--tinta);text-decoration:none;white-space:nowrap}.logo svg{width:38px;height:38px;flex:none}.logo .lt{display:flex;flex-direction:column;line-height:1;gap:5px}.logo .lt b{font-weight:800;font-size:1.3rem;letter-spacing:-.035em;line-height:1}.logo .lt span{font-weight:700;font-size:.68rem;text-transform:uppercase;letter-spacing:.22em;color:var(--prado)}
+  .logo:hover{color:var(--tinta)}
+  nav .links{display:flex;gap:26px;align-items:center}
+  nav .links a:not(.btn){color:var(--pizarra);text-decoration:none;font-size:.95rem;font-weight:500}
+  nav .links a:not(.btn):hover,nav .links a[aria-current]{color:var(--tinta)}
+  nav .btn{padding:10px 18px;font-size:.95rem;white-space:nowrap}
+  @media(max-width:760px){nav .links a:not(.btn){display:none}}
+  @media(max-width:420px){.logo svg{width:32px;height:32px}.logo .lt b{font-size:1.02rem}.logo .lt span{font-size:.72rem;letter-spacing:.14em}nav .btn{padding:9px 13px;font-size:.88rem}nav .wrap{padding:0 14px}}
+
+  /* CABECERA */
+  .hero{padding:56px 0 28px}
+  .hero h1{font-size:clamp(2.1rem,4.6vw,3.6rem);letter-spacing:-.035em;line-height:1.04;max-width:19ch}
+  .hero .intro{color:var(--pizarra);font-size:1.12rem;max-width:56ch;margin-top:16px}
+  @media(max-width:600px){.hero{padding:36px 0 18px}}
+
+  /* FILTRO */
+  .filtro{position:sticky;top:66px;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px)}
+  .filtro .wrap{display:flex;gap:10px;align-items:center;padding-top:12px;padding-bottom:12px;overflow-x:auto;scrollbar-width:none}
+  .filtro .wrap::-webkit-scrollbar{display:none}
+  .filtro button{flex:none;font:inherit;font-size:.95rem;font-weight:600;color:var(--tinta);background:var(--papel);border:1.5px solid #c2cbc4;border-radius:999px;padding:8px 16px;cursor:pointer}
+  .filtro button span{color:var(--pizarra);font-weight:500;margin-left:4px}
+  .filtro button[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .filtro button[aria-pressed="true"] span{color:#c9d8cf}
+
+  /* MURO DE TARJETAS */
+  .muro{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:18px;padding:18px 0 72px}
+  @media(max-width:600px){.muro{grid-template-columns:1fr 1fr;gap:10px}}
+  .tarjeta{position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--tinta);color:#fff;text-decoration:none;isolation:isolate;transition:transform .2s ease}
+  .tarjeta[hidden]{display:none}
+  .tarjeta:hover{color:#fff;transform:translateY(-3px)}
+  @media (prefers-reduced-motion:reduce){.tarjeta:hover{transform:none}}
+  .tarjeta video,.tarjeta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .tarjeta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,22,18,0) 38%,rgba(10,22,18,.55) 62%,rgba(10,22,18,.94) 100%)}
+  .tarjeta .pie{position:absolute;left:0;right:0;bottom:0;padding:16px 16px 18px}
+  .tarjeta .cifra{display:block;font-size:clamp(1.9rem,3vw,2.5rem);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--lima)}
+  .tarjeta .tit{display:block;font-weight:700;font-size:1.02rem;line-height:1.22;letter-spacing:-.015em;margin-top:8px;text-wrap:balance}
+  .tarjeta .chip{position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:6px;background:rgba(10,22,18,.72);backdrop-filter:blur(6px);color:#fff;font-size:.78rem;font-weight:600;padding:5px 10px 5px 8px;border-radius:999px}
+  .tarjeta .chip svg{width:12px;height:12px}
+  @media(max-width:600px){.tarjeta .pie{padding:10px 11px 12px}.tarjeta .cifra{font-size:1.55rem}.tarjeta .tit{font-size:.86rem}.tarjeta .chip{top:8px;left:8px;font-size:.7rem}}
+
+  /* VISUALES ANIMADOS (ideas sin vídeo) */
+  .vis{position:absolute;inset:0;z-index:-2;background:var(--tinta);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:22% 9% 0;gap:10px;overflow:hidden}
+  .vis.crema{background:#1d3a31}
+  .burbuja{align-self:flex-start;max-width:88%;background:#2c4a40;color:#fff;border-radius:14px 14px 14px 4px;padding:9px 12px;font-size:.86rem;font-weight:500;line-height:1.3;opacity:0;animation:entra 6s infinite}
+  .burbuja.yo{align-self:flex-end;background:var(--lima);color:var(--tinta);border-radius:14px 14px 4px 14px;font-weight:600}
+  .burbuja:nth-child(2){animation-delay:.9s}.burbuja:nth-child(3){animation-delay:1.8s}
+  .sello{align-self:center;margin-top:6px;border:2.5px solid #ff6b5e;color:#ff6b5e;font-weight:800;font-size:.95rem;letter-spacing:.04em;padding:4px 10px;border-radius:6px;transform:rotate(-6deg);opacity:0;animation:sello 6s infinite;animation-delay:2.6s}
+  .sello.ok{border-color:var(--lima);color:var(--lima)}
+  @keyframes entra{0%{opacity:0;transform:translateY(10px)}6%,88%{opacity:1;transform:none}96%,100%{opacity:0}}
+  @keyframes sello{0%,2%{opacity:0;transform:rotate(-6deg) scale(1.6)}8%,86%{opacity:1;transform:rotate(-6deg) scale(1)}94%,100%{opacity:0}}
+  .precios{display:flex;gap:6px;align-items:flex-end;width:100%;margin-top:8%}
+  .precios div{flex:1;border-radius:10px;background:#2c4a40;color:#c9d8cf;text-align:center;padding:10px 2px;font-weight:700;font-size:.72rem;line-height:1.2}
+  .precios div b{display:block;font-size:1.05rem;color:#fff;margin-top:4px}
+  .precios .medio{padding:18px 2px;animation:luz 3.2s infinite}
+  @keyframes luz{0%,30%{background:#2c4a40;color:#c9d8cf;transform:none}45%,90%{background:var(--lima);color:var(--tinta);transform:translateY(-6px)}100%{background:#2c4a40}}
+  .precios .medio b{color:inherit}
+  .estrellas{font-size:1.6rem;letter-spacing:2px;color:#3b5a50;position:relative;margin-top:10%}
+  .estrellas span{position:absolute;left:0;top:0;color:var(--lima);overflow:hidden;white-space:nowrap;width:0;animation:llena 4s infinite}
+  @keyframes llena{0%,10%{width:78%}55%,90%{width:96%}100%{width:78%}}
+  .nota{font-size:2.6rem;font-weight:800;letter-spacing:-.04em;color:#fff;line-height:1}
+  .lista-tareas{list-style:none;width:100%;display:grid;gap:7px}
+  .lista-tareas li{display:flex;justify-content:space-between;align-items:center;gap:6px;background:#2c4a40;border-radius:9px;padding:8px 10px;font-size:.8rem;font-weight:600;opacity:0;animation:entra 7s infinite}
+  .lista-tareas li i{font-style:normal;background:var(--lima);color:var(--tinta);font-size:.66rem;font-weight:800;padding:2px 6px;border-radius:5px;white-space:nowrap}
+  .lista-tareas li:nth-child(2){animation-delay:.7s}.lista-tareas li:nth-child(3){animation-delay:1.4s}.lista-tareas li:nth-child(4){animation-delay:2.1s}
+  .cuotas{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}
+  .cuotas div{background:#2c4a40;border-radius:9px;text-align:center;padding:9px 0;font-weight:700;font-size:.85rem;opacity:0;animation:entra 7s infinite}
+  .cuotas div:nth-child(2){animation-delay:.5s}.cuotas div:nth-child(3){animation-delay:1s}.cuotas div:nth-child(4){animation-delay:1.5s}.cuotas div:nth-child(5){animation-delay:2s}
+  .cuotas .total{grid-column:1/-1;background:var(--lima);color:var(--tinta);font-size:1.1rem;animation-delay:2.6s!important}
+  @media (prefers-reduced-motion:reduce){.vis *{animation:none!important;opacity:1!important;transform:none!important}.estrellas span{width:96%}}
+  @media(max-width:600px){.tarjeta .vis{padding-top:12%}.tarjeta .vis .burbuja:nth-child(n+3),.tarjeta .vis .sello,.tarjeta .lista-tareas li:nth-child(n+4),.tarjeta .nota + .estrellas + .burbuja{display:none}}
+  @media(max-width:600px){.vis{padding:18% 7% 0;gap:7px}.burbuja{font-size:.72rem;padding:7px 9px}.lista-tareas li,.cuotas div{font-size:.68rem;padding:6px 7px}.precios div{font-size:.6rem}.precios div b{font-size:.85rem}.nota{font-size:2rem}.estrellas{font-size:1.25rem}}
+
+  /* FICHA (ventana) */
+  dialog.ficha{border:0;padding:0;margin:auto;width:min(1040px,calc(100vw - 40px));max-height:calc(100vh - 40px);border-radius:20px;background:var(--papel);color:var(--tinta);overflow:hidden}
+  dialog.ficha::backdrop{background:rgba(10,22,18,.78);backdrop-filter:blur(4px)}
+  .ficha .dentro{display:grid;grid-template-columns:minmax(0,400px) 1fr;max-height:calc(100vh - 40px)}
+  .ficha .medio{position:relative;background:#0b1714;display:flex;align-items:center;justify-content:center}
+  .ficha .medio video{width:100%;height:100%;max-height:calc(100vh - 40px);aspect-ratio:9/16;object-fit:contain;background:#0b1714}
+  .ficha .medio .visgrande{position:relative;width:100%;aspect-ratio:9/16;max-height:calc(100vh - 40px);isolation:isolate}
+  .ficha .medio .visgrande .vis{padding:30% 12% 0;gap:12px}
+  .ficha .texto{overflow-y:auto;padding:40px 44px 36px}
+  .ficha .tema{font-size:.88rem;font-weight:600;color:var(--prado)}
+  .ficha h2{font-size:clamp(1.6rem,2.8vw,2.25rem);margin:8px 0 14px;max-width:22ch}
+  .ficha .historia{color:#2b3a34;max-width:60ch}
+  .ficha .leccion{margin:22px 0 4px;padding:2px 0 2px 20px;border-left:4px solid var(--prado)}
+  .ficha .leccion p{font-size:1.22rem;line-height:1.38;font-weight:600;letter-spacing:-.015em}
+  .ficha .copia{margin-top:24px;background:var(--niebla);border-radius:14px;padding:22px 24px 20px}
+  .ficha .copia h3{margin:0 0 12px;font-size:1.05rem;letter-spacing:-.01em}
+  .ficha .copia ol{list-style:none;counter-reset:p;display:grid;gap:12px}
+  .ficha .copia li{counter-increment:p;position:relative;padding-left:40px;color:#2b3a34}
+  .ficha .copia li::before{content:counter(p);position:absolute;left:0;top:0;width:27px;height:27px;border-radius:50%;background:var(--prado);color:#fff;font-weight:700;font-size:.88rem;display:grid;place-items:center}
+  .ficha .copia li b{color:var(--tinta)}
+  .frase{display:block;margin-top:7px;background:var(--papel);border:1px solid var(--linea);border-radius:12px 12px 12px 4px;padding:10px 14px;font-weight:500;color:var(--tinta)}
+  .ojo{margin-top:14px;font-size:.93rem;color:var(--pizarra)}
+  .ficha .acciones{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:24px}
+  .ficha .acciones .btn{padding:12px 20px}
+  .fuente{margin-top:16px;font-size:.84rem;color:var(--pizarra)}
+  .cerrar{position:absolute;top:14px;right:14px;z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:var(--tinta);font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+  .cerrar:hover{background:#fff}
+  @media(max-width:820px){
+    dialog.ficha{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}
+    .ficha .dentro{display:block;height:100dvh;max-height:100dvh;overflow-y:auto}
+    .ficha .medio video,.ficha .medio .visgrande{height:min(64dvh,calc(100vw * 16 / 9));width:auto;max-height:none}
+    .ficha .texto{overflow:visible;padding:26px 20px 40px}
+  }
+
+  /* CIERRE */
+  .cierre{background:var(--tinta);color:#fff;padding:72px 0}
+  .cierre .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+  @media(max-width:860px){.cierre .wrap{grid-template-columns:1fr;gap:28px}}
+  .cierre h2{font-size:clamp(1.9rem,3.6vw,2.6rem);max-width:20ch}
+  .cierre p{color:#c9d8cf;margin-top:14px;max-width:56ch;font-size:1.08rem}
+  .palabra{display:inline-block;background:var(--lima);color:var(--tinta);font-weight:800;padding:0 8px;border-radius:6px;letter-spacing:.02em}
+  .cierre .acc{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+  .cierre .btn{background:var(--lima);color:var(--tinta);font-size:1.05rem}
+  .cierre .btn:hover{background:#d8f78f;color:var(--tinta)}
+  .cierre a.link{color:#fff}
+  footer{background:var(--tinta);border-top:1px solid rgba(255,255,255,.12);color:#c9d8cf;padding:26px 0;font-size:.9rem}
+  footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Pablo Blanco, inicio"><svg aria-hidden="true" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#2f7d4f"/><path d="M9 22.5 24 10l15 12.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="14" y="21" width="20" height="13" rx="2" fill="none" stroke="#fff" stroke-width="3.2"/><path d="M10 37.5h28" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="m21.5 25.2 5 2.8-5 2.8z" fill="#c8f06a"/></svg><span class="lt"><b>emprende</b><span>desde casa</span></span></a>
+    <div class="links">
+      <a href="./" aria-current="page">Ideas de negocio</a>
+      <a href="../">La formación</a>
+      <a href="https://instagram.com/pablinblanco" class="btn" target="_blank" rel="noopener">Sígueme en Instagram</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Ideas de negocio que ya han funcionado, para que las copies en el tuyo.</h1>
+    <p class="intro">Toca una idea: verás el vídeo, la lección en una frase y los pasos para aplicarla mañana en tu negocio.</p>
+  </div>
+</header>
+
+<div class="filtro" role="toolbar" aria-label="Filtrar ideas por tema">
+  <div class="wrap">
+    <button type="button" data-tema="todas" aria-pressed="true">Todas <span>13</span></button>
+    <button type="button" data-tema="video" aria-pressed="false">Vender con vídeo <span>5</span></button>
+    <button type="button" data-tema="empezar" aria-pressed="false">Negocios para empezar <span>4</span></button>
+    <button type="button" data-tema="clientes" aria-pressed="false">Precios, cobros y clientes <span>4</span></button>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="muro" id="muro"><!-- Las tarjetas se generan desde las fichas de abajo --></div>
+</main>
+
+<!-- ===== FICHAS =====
+  Cada <article> es una idea. Para añadir una nueva, copia un bloque y cambia:
+  id (es el enlace: pablinblanco.com/ideas/#id), data-tema (video | empezar | clientes),
+  data-cifra, data-titulo (lo que sale en la tarjeta) y data-video (nombre del archivo en v/, sin extensión)
+  o un <div class="vis"> si no hay vídeo. data-ig es el enlace al reel en Instagram, si ya está publicado. -->
+<div id="fichas" hidden>
+
+  <article id="la-lata" data-tema="video" data-cifra="50 M" data-titulo="Enseña lo que hace tu producto sin hablar" data-video="la-lata" data-ig="https://www.instagram.com/reel/DgtEKGARgvQ/">
+    <span class="tema">Vender con vídeo</span>
+    <h2>Enseña lo que hace tu producto sin decir una palabra</h2>
+    <p class="historia">Un chaval grabó una lata metiéndose en una funda. Sin música, sin logo y sin explicar nada. 50 millones de visualizaciones, y hoy vende hasta 300.000 dólares al mes sin anuncios.</p>
+    <div class="leccion"><p>Si tu producto no se entiende sin hablar, todavía no está listo para venderse en redes.</p></div>
+    <div class="copia">
+      <h3>Cómo aplicarlo en tu negocio</h3>
+      <ol>
+        <li><b>Escribe en una frase qué cambia para tu cliente.</b> No lo que haces: lo que cambia. «El grifo deja de gotear».</li>
+        <li><b>Busca el momento en que se ve:</b> el antes y el después, el clic, el primer bocado.</li>
+        <li><b>Grábalo en vertical, en menos de 10 segundos</b> y sin explicar nada.</li>
+        <li><b>Fíjalo arriba de tu perfil.</b> Es lo primero que ve quien no te conoce.</li>
+      </ol>
+    </div>
+    <p class="fuente">Fuente: Entrepreneur, julio de 2026.</p>
+  </article>
+
+  <article id="el-timbre" data-tema="video" data-cifra="35 M€" data-titulo="Si tu negocio es aburrido, ponle cara" data-video="el-timbre" data-ig="https://www.instagram.com/reel/Dgt9R5zxJXS/">
+    <span class="tema">Vender con vídeo</span>
+    <h2>Si tu negocio es aburrido, no lo cambies: ponle cara</h2>
+    <p class="historia">Un ingeniero abrió una compraventa de oro y entraba tan poca gente que pensaban que el timbre estaba roto. Empezó a grabarse cada día detrás del mostrador. Hoy tiene cinco tiendas y factura más de 35 millones de euros al año.</p>
+    <div class="leccion"><p>La gente no sigue a negocios, sigue a personas. Tu cara es lo único que tu competencia no puede copiar.</p></div>
+    <div class="copia">
+      <h3>Cómo aplicarlo en tu negocio</h3>
+      <ol>
+        <li><b>Apunta las 10 preguntas que más te hacen.</b> Ya tienes 10 vídeos.</li>
+        <li><b>Contesta una al día, en menos de un minuto,</b> en tu sitio de trabajo.</li>
+        <li><b>Enseña casos reales</b>, con permiso del cliente.</li>
+        <li><b>No pares en el vídeo 10.</b> Él se grababa cuando no entraba nadie.</li>
+      </ol>
+    </div>
+    <p class="fuente">Fuentes: Crónica Global (marzo de 2026) e Infobae (septiembre de 2025).</p>
+  </article>
+
+  <article id="graba-negocios" data-tema="empezar" data-cifra="+2.000" data-titulo="Graba a los negocios que no saben grabarse" data-video="graba-negocios" data-ig="https://www.instagram.com/reel/DgujsIFAurX/">
+    <span class="tema">Negocios para empezar</span>
+    <h2>Graba a los negocios que no saben grabarse</h2>
+    <p class="historia">Un chico al que habían despedido grabó a una señora que vendía carne seca en un mercadillo. A la mañana siguiente tenían más de 2.000 pedidos y creían que les habían hackeado la web. Era su vídeo número 92.</p>
+    <div class="leccion"><p>En tu ciudad hay cientos de negocios con buen producto que no saben grabarse. Solo necesitas un móvil.</p></div>
+    <div class="copia">
+      <h3>Cómo empezar desde cero</h3>
+      <ol>
+        <li><b>Haz una lista de 20 negocios de tu zona</b> con buen producto y las redes vacías.</li>
+        <li><b>Grábale tres vídeos gratis a uno.</b> Es tu prueba y tu portfolio.</li>
+        <li><b>Enséñale los resultados</b> y ofrécele una cuota mensual.</li>
+        <li><b>No juzgues la idea por los primeros vídeos.</b> El que lo petó fue el 92.</li>
+      </ol>
+      <p class="ojo">Si ya tienes negocio, es lo mismo desde el otro lado: deja que te graben y da a probar delante de la cámara.</p>
+    </div>
+    <p class="fuente">Fuente: Click2Houston (enero de 2026).</p>
+  </article>
+
+  <article id="dos-cosas" data-tema="empezar" data-cifra="100/min" data-titulo="Junta dos cosas que nadie había juntado" data-video="dos-cosas" data-ig="https://www.instagram.com/reel/Dgwg9qdg8mI/">
+    <span class="tema">Negocios para empezar</span>
+    <h2>No inventes nada: junta dos cosas que nadie había juntado</h2>
+    <p class="historia">Una embarazada en Dubái tenía antojo de chocolate relleno de pistacho y kunafa. Se lo hizo ella y empezó a venderlo: seis pedidos al día. Tras un vídeo, cien pedidos por minuto.</p>
+    <div class="leccion"><p>Ella no inventó nada. Juntó dos cosas de su tierra que nadie había juntado.</p></div>
+    <div class="copia">
+      <h3>Cómo aplicarlo en tu negocio</h3>
+      <ol>
+        <li><b>Haz dos columnas:</b> lo típico de tu zona u oficio, y lo que está de moda ahora.</li>
+        <li><b>Crúzalas</b> y apunta todas las combinaciones, aunque parezcan raras.</li>
+        <li><b>Prueba las tres mejores con pocos clientes</b> antes de invertir.</li>
+        <li><b>Grábala en el momento que se ve y se oye:</b> el crujido, el corte, el primer bocado.</li>
+      </ol>
+    </div>
+    <p class="fuente">Fuentes: CNN Travel (2024), Arabian Business y The Daily Meal.</p>
+  </article>
+
+  <article id="contesta-en-video" data-tema="video" data-cifra="60 M" data-titulo="Si te graban, contéstale en vídeo" data-video="contesta-en-video">
+    <span class="tema">Vender con vídeo</span>
+    <h2>Si alguien graba tu producto, contéstale en vídeo</h2>
+    <p class="historia">A una chica se le quemó el coche y su vaso térmico sobrevivió con el hielo dentro: 60 millones de visualizaciones en tres días. El presidente de la marca no sacó un anuncio: le contestó en vídeo y le regaló un coche. Esa respuesta también se hizo viral.</p>
+    <div class="leccion"><p>Contestar en vídeo a quien te menciona es la publicidad más barata que vas a tener.</p></div>
+    <div class="copia">
+      <h3>Cómo aplicarlo en tu negocio</h3>
+      <ol>
+        <li><b>Una vez por semana, busca quién habla de ti:</b> menciones, etiquetas y reseñas de Google.</li>
+        <li><b>Contesta con un vídeo, no con un texto.</b> Instagram y TikTok te dejan responder a un comentario con un vídeo.</li>
+        <li><b>Da algo, aunque sea pequeño:</b> un descuento o «la próxima corre de mi cuenta».</li>
+        <li><b>Contesta también a las críticas, con calma.</b> Convence más que diez reseñas buenas.</li>
+      </ol>
+    </div>
+    <p class="fuente">Fuentes: ABC7 y AOL (noviembre de 2023).</p>
+  </article>
+
+  <article id="antes-del-viral" data-tema="video" data-cifra="9 de 10" data-titulo="Prepárate antes de que te graben" data-video="antes-del-viral">
+    <span class="tema">Vender con vídeo</span>
+    <h2>Prepárate antes de que te graben</h2>
+    <p class="historia">Alguien que vende 20 velas a la semana amanece con 2.100 pedidos tras un vídeo viral, y tiene cera para 150. No es raro: 9 de cada 10 pequeños negocios que se hicieron virales no pudieron servir todos los pedidos.</p>
+    <div class="leccion"><p>Un viral sin plan no es una oportunidad: es una lista de clientes enfadados.</p></div>
+    <div class="copia">
+      <h3>Cómo aplicarlo en tu negocio</h3>
+      <ol>
+        <li><b>Calcula tu máximo:</b> cuántos pedidos puedes atender a la semana sin bajar la calidad.</li>
+        <li><b>Ten preparada una lista de espera</b> para cuando lo pases.</li>
+        <li><b>Vende en preventa con una fecha realista.</b></li>
+        <li><b>Deja escrito el mensaje de retraso</b> antes de necesitarlo.</li>
+      </ol>
+    </div>
+    <p class="fuente">Fuentes: Benzinga y Yahoo Finance (diciembre de 2026); encuesta publicada por Family Friendly Working (mayo de 2026).</p>
+  </article>
+
+  <article id="mudanzas-mayores" data-tema="empezar" data-cifra="3.000 $" data-titulo="Ayudar a mayores a mudarse: ya funciona fuera" data-video="mudanzas-mayores">
+    <span class="tema">Negocios para empezar</span>
+    <h2>Copia lo que ya funciona fuera: ayudar a personas mayores a mudarse</h2>
+    <p class="historia">En EE. UU. hay más de mil profesionales que organizan la mudanza de personas mayores a un piso más pequeño o a una residencia, y cobran unos 3.000 dólares por cliente. En España hay más de 10 millones de mayores de 65 y casi nadie lo ofrece.</p>
+    <div class="leccion"><p>No vendes una mudanza. Vendes que los hijos duerman tranquilos.</p></div>
+    <div class="copia">
+      <h3>Qué haces y cómo empezar</h3>
+      <ol>
+        <li><b>Tu trabajo:</b> decides con la familia qué se lleva, vendes o donas el resto, contratas la mudanza y dejas el piso nuevo listo.</li>
+        <li><b>Sin local ni furgoneta:</b> el transporte se subcontrata.</li>
+        <li><b>Tus primeros clientes:</b> residencias e inmobiliarias, que ven casos así cada semana.</li>
+        <li><b>Precio cerrado por mudanza,</b> no por horas.</li>
+      </ol>
+      <p class="ojo">Ojo: es un trabajo físico y emocional, y en España todavía no hay datos de cuánto se gana.</p>
+    </div>
+    <p class="fuente">Fuentes: NASMM (asociación profesional de EE. UU.), A Place for Mom y Kiplinger.</p>
+  </article>
+
+  <article id="es-muy-caro" data-tema="clientes" data-cifra="«Es caro»" data-titulo="Qué contestar sin bajar el precio">
+    <div class="vis">
+      <span class="burbuja">Es muy caro…</span>
+      <span class="burbuja yo">Tienes razón, no es lo más barato. ¿Con qué lo estás comparando?</span>
+      <span class="burbuja yo">Si quitamos esto, llegamos a ese precio.</span>
+    </div>
+    <span class="tema">Precios, cobros y clientes</span>
+    <h2>Cuando te digan «es muy caro», no bajes el precio</h2>
+    <p class="historia">Si bajas el precio en cuanto alguien se queja, le confirmas que antes le cobrabas de más. Y le enseñas que quejarse funciona.</p>
+    <div class="leccion"><p>Si tienes que ajustar el precio, quita algo. Nunca bajes sin quitar nada.</p></div>
+    <div class="copia">
+      <h3>Qué decir, palabra por palabra</h3>
+      <ol>
+        <li><b>Primero, pregunta:</b><span class="frase">«Tienes razón, no es lo más barato. ¿Con qué lo estás comparando?»</span></li>
+        <li><b>Si tienes que ajustar, quita una parte:</b><span class="frase">«Si quitamos esto, llegamos a ese precio.»</span></li>
+        <li><b>Si no quieres quitar nada, mantén el precio</b> y explica qué incluye.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article id="cobrar" data-tema="clientes" data-cifra="0 perdón" data-titulo="Reclamar una factura sin pedir perdón">
+    <div class="vis crema">
+      <span class="burbuja yo">Hola, Laura. La factura del día 3 venció ayer.</span>
+      <span class="burbuja yo">¿Te paso los datos para la transferencia hoy, o te va mejor por Bizum?</span>
+      <span class="burbuja">¡Perdona! Te hago Bizum ahora 🙏</span>
+      <span class="sello ok">PAGADO ✓</span>
+    </div>
+    <span class="tema">Precios, cobros y clientes</span>
+    <h2>Cómo reclamar una factura sin pedir perdón</h2>
+    <p class="historia">«Perdona que te moleste, cuando puedas…» es la forma más segura de cobrar tarde: le dice al cliente que no es urgente.</p>
+    <div class="leccion"><p>Sin pedir perdón, con la fecha y con dos opciones. Las dos acaban en que te pagan.</p></div>
+    <div class="copia">
+      <h3>El mensaje, listo para copiar</h3>
+      <ol>
+        <li><b>Mándalo el día después del vencimiento:</b><span class="frase">«Hola, Laura. La factura del día 3 venció ayer. ¿Te paso los datos para la transferencia hoy, o te va mejor por Bizum?»</span></li>
+        <li><b>Cambia nombre, fecha y forma de pago,</b> pero deja la estructura: hecho, fecha y dos opciones.</li>
+        <li><b>Para no tener que reclamar,</b> pon la fecha de pago en el presupuesto y avisa el día antes.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article id="tres-precios" data-tema="clientes" data-cifra="3 precios" data-titulo="Nunca mandes un presupuesto con un solo precio">
+    <div class="vis">
+      <div class="precios"><div>Básico<b>90 €</b></div><div class="medio">Completo<b>150 €</b></div><div>Premium<b>290 €</b></div></div>
+      <span class="sello ok">¿CUÁL?</span>
+    </div>
+    <span class="tema">Precios, cobros y clientes</span>
+    <h2>Nunca mandes un presupuesto con un solo precio</h2>
+    <p class="historia">Con un precio, el cliente se pregunta «¿sí o no?». Con tres, se pregunta «¿cuál?». Y ante tres opciones, la mayoría elige la del medio.</p>
+    <div class="leccion"><p>El precio del medio es el que quieres vender. El más caro está para que el del medio parezca razonable.</p></div>
+    <div class="copia">
+      <h3>Cómo montarlo</h3>
+      <ol>
+        <li><b>Básico:</b> lo mínimo que resuelve el problema.</li>
+        <li><b>Completo:</b> el que recomiendas y con el que ganas bien. Márcalo como «el más elegido».</li>
+        <li><b>Premium:</b> todo incluido y algo exclusivo, como rapidez o atención directa.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article id="resenas" data-tema="clientes" data-cifra="El mismo día" data-titulo="Más reseñas en Google, en el momento justo">
+    <div class="vis crema">
+      <span class="nota">4,8</span>
+      <span class="estrellas">★★★★★<span>★★★★★</span></span>
+      <span class="burbuja yo">¡Gracias por venir hoy! ¿Nos dejas una reseña? Aquí tienes el enlace 👇</span>
+    </div>
+    <span class="tema">Precios, cobros y clientes</span>
+    <h2>Más reseñas en Google con un mensaje y en el momento justo</h2>
+    <p class="historia">El cliente está más contento justo al terminar. Una semana después ya se le ha olvidado.</p>
+    <div class="leccion"><p>Pide la reseña cuando el cliente está contento, con un enlace directo y sin que suene a plantilla.</p></div>
+    <div class="copia">
+      <h3>Cómo hacerlo con IA</h3>
+      <ol>
+        <li><b>Copia el enlace directo para reseñas</b> desde tu Perfil de Empresa de Google («Pedir reseñas»).</li>
+        <li><b>Pídele a la IA el mensaje:</b><span class="frase">«Escríbeme un WhatsApp corto y cercano para pedir una reseña a un cliente que acaba de quedar contento. Pon este enlace directo y que no suene a plantilla.»</span></li>
+        <li><b>Mándalo el mismo día.</b></li>
+        <li><b>Contesta a cada reseña,</b> buena o mala.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article id="tareas-ia" data-tema="video" data-cifra="0 € /mes" data-titulo="Cada tarea que repites es un empleado que no contratas">
+    <div class="vis">
+      <ul class="lista-tareas">
+        <li>Contestar mensajes <i>IA</i></li>
+        <li>Hacer presupuestos <i>IA</i></li>
+        <li>Publicar en redes <i>IA</i></li>
+        <li>Pedir reseñas <i>IA</i></li>
+      </ul>
+    </div>
+    <span class="tema">Vender con vídeo</span>
+    <h2>Cada tarea que repites es un empleado que no tienes que contratar</h2>
+    <p class="historia">Mis reels los hace una IA: guion, voz, montaje y subtítulos. Uno pasó de 30.000 visualizaciones en un día, sin un editor detrás.</p>
+    <div class="leccion"><p>Antes de contratar, apunta lo que repites. La mitad de esa lista ya la puede hacer la IA.</p></div>
+    <div class="copia">
+      <h3>Cómo aplicarlo en tu negocio</h3>
+      <ol>
+        <li><b>Durante una semana, apunta lo que haces más de dos veces.</b></li>
+        <li><b>Elige la tarea que más tiempo te quita</b> y pídele ayuda a la IA.</li>
+        <li><b>Guarda lo que funcione como plantilla.</b></li>
+        <li><b>Pasa a la siguiente</b> cuando la primera vaya sola.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article id="sin-producto" data-tema="empezar" data-cifra="1.500 €" data-titulo="Un negocio sin producto: las redes de otros">
+    <div class="vis crema">
+      <div class="cuotas"><div>300 €</div><div>300 €</div><div>300 €</div><div>300 €</div><div>300 €</div><div class="total">1.500 € / mes</div></div>
+    </div>
+    <span class="tema">Negocios para empezar</span>
+    <h2>Un negocio digital sin tener producto: las redes de otros</h2>
+    <p class="historia">Muchos negocios tienen buen producto y las redes abandonadas. Tú les haces el contenido con IA y ellos lo publican con su nombre: es la marca blanca. Si cobras, por ejemplo, 300 € al mes, con cinco clientes son 1.500 €. El precio lo pones tú.</p>
+    <div class="leccion"><p>No necesitas un producto propio. Necesitas resolverle un problema a alguien que ya vende.</p></div>
+    <div class="copia">
+      <h3>Cómo empezar</h3>
+      <ol>
+        <li><b>Busca negocios cuyo último post tenga más de tres meses.</b></li>
+        <li><b>Prepárales una muestra con su propio material,</b> hecha con IA en una tarde.</li>
+        <li><b>Ofrece un paquete cerrado</b> a precio fijo y sin permanencia.</li>
+        <li><b>Pide una recomendación a cada cliente contento.</b></li>
+      </ol>
+    </div>
+  </article>
+
+</div>
+
+<dialog class="ficha" id="ficha" aria-labelledby="ficha-t">
+  <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+  <div class="dentro">
+    <div class="medio" id="ficha-medio"></div>
+    <div class="texto" id="ficha-texto"></div>
+  </div>
+</dialog>
+
+<section class="cierre" aria-labelledby="cierre-t">
+  <div class="wrap">
+    <div>
+      <h2 id="cierre-t">¿Quieres más ideas como estas?</h2>
+      <p>Sígueme en Instagram y comenta <span class="palabra">LISTA</span> en cualquiera de mis reels. Te envío por privado las tendencias de negocios digitales de 2027 que puedes montar desde casa.</p>
+    </div>
+    <div class="acc">
+      <a href="https://instagram.com/pablinblanco" class="btn" target="_blank" rel="noopener">Ir a @pablinblanco</a>
+      <a href="../" class="link">Ver la formación gratuita «Emprende desde casa»</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Pablo Blanco. Contacto: <a href="mailto:hola@pablinblanco.com">hola@pablinblanco.com</a></div>
+</footer>
+
+<script>
+(() => {
+  const muro = document.getElementById("muro");
+  const fichas = [...document.querySelectorAll("#fichas article")];
+  const dlg = document.getElementById("ficha");
+  const medio = document.getElementById("ficha-medio");
+  const texto = document.getElementById("ficha-texto");
+  const tacto = matchMedia("(hover: none)").matches;
+  const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const play = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>';
+
+  /* 1. Tarjetas */
+  fichas.forEach(f => {
+    const a = document.createElement("a");
+    a.className = "tarjeta";
+    a.href = "#" + f.id;
+    a.dataset.tema = f.dataset.tema;
+    let fondo = "";
+    if (f.dataset.video) {
+      const v = "v/" + f.dataset.video;
+      fondo = `<video muted loop playsinline preload="none" poster="${v}.jpg" src="${v}.mp4" aria-hidden="true"></video><span class="chip">${play} Ver vídeo</span>`;
+    } else {
+      fondo = f.querySelector(".vis").outerHTML;
+    }
+    a.innerHTML = `${fondo}<span class="pie"><span class="cifra">${f.dataset.cifra}</span><span class="tit">${f.dataset.titulo}</span></span>`;
+    muro.appendChild(a);
+  });
+  const tarjetas = [...muro.children];
+
+  /* 2. Vista previa del vídeo: al pasar el ratón, o al estar en pantalla en el móvil */
+  const vids = muro.querySelectorAll("video");
+  const reproducir = v => { if (!quieto) v.play().catch(() => {}); };
+  if (tacto) {
+    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? reproducir(e.target) : e.target.pause()), {threshold: .65});
+    vids.forEach(v => io.observe(v));
+  } else {
+    vids.forEach(v => {
+      const t = v.parentElement;
+      t.addEventListener("mouseenter", () => reproducir(v));
+      t.addEventListener("mouseleave", () => v.pause());
+      t.addEventListener("focus", () => reproducir(v));
+      t.addEventListener("blur", () => v.pause());
+    });
+  }
+
+  /* 3. Filtro */
+  const botones = document.querySelectorAll(".filtro button");
+  botones.forEach(b => b.addEventListener("click", () => {
+    botones.forEach(x => x.setAttribute("aria-pressed", x === b));
+    tarjetas.forEach(t => { t.hidden = b.dataset.tema !== "todas" && t.dataset.tema !== b.dataset.tema; });
+  }));
+
+  /* 4. Ficha: se abre con el enlace #id (también desde los reels: pablinblanco.com/ideas/#el-timbre) */
+  function abrir(){
+    const f = location.hash && document.getElementById(location.hash.slice(1));
+    if (!f || !f.closest("#fichas")) { if (dlg.open) dlg.close(); return; }
+    vids.forEach(v => v.pause());
+    const t = f.cloneNode(true);
+    const vis = t.querySelector(".vis"); if (vis) vis.remove();
+    t.querySelector("h2").id = "ficha-t";
+    if (f.dataset.ig) {
+      t.insertAdjacentHTML("beforeend", `<div class="acciones"><a class="btn" href="${f.dataset.ig}" target="_blank" rel="noopener">Verlo en Instagram</a><a class="link" href="https://instagram.com/pablinblanco" target="_blank" rel="noopener">Sígueme para más ideas</a></div>`);
+    } else {
+      t.insertAdjacentHTML("beforeend", `<div class="acciones"><a class="btn" href="https://instagram.com/pablinblanco" target="_blank" rel="noopener">Sígueme para más ideas</a></div>`);
+    }
+    texto.innerHTML = t.innerHTML;
+    texto.scrollTop = 0;
+    if (f.dataset.video) {
+      const v = "v/" + f.dataset.video;
+      medio.innerHTML = `<video controls playsinline autoplay poster="${v}.jpg" src="${v}.mp4"></video>`;
+    } else {
+      medio.innerHTML = `<div class="visgrande">${f.querySelector(".vis").outerHTML}</div>`;
+    }
+    if (!dlg.open) dlg.showModal();
+    dlg.querySelector(".dentro").scrollTop = 0;
+  }
+  function cerrar(){
+    medio.innerHTML = "";
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  }
+  dlg.addEventListener("close", cerrar);
+  dlg.querySelector(".cerrar").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  window.addEventListener("hashchange", abrir);
+  abrir();
+})();
+</script>
+</body>
+</html>
