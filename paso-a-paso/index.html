@@ -1075,7 +1075,7 @@ function abrirVisor({tipo, tit, meta, por, como, src, embed, link}){
   visor.showModal();
 }
 function cerrarVisor(){ visor.close(); }
-visor.addEventListener('close', () => { document.getElementById('visor-video').innerHTML = ''; });
+visor.addEventListener('close', () => { if (!visor.open) document.getElementById('visor-video').innerHTML = ''; });
 document.getElementById('visor-cerrar').addEventListener('click', cerrarVisor);
 visor.addEventListener('click', e => { if (e.target === visor || e.target.classList.contains('visor-in')) cerrarVisor(); });
 document.querySelectorAll('.estilo .med').forEach(med => {
