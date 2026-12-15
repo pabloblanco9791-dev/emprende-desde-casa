@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De cero a tus primeros clientes con Claude · Pablo Blanco</title>
+<meta name="description" content="El paso a paso de Emprende desde casa: qué vender, nichos de ticket alto, perfiles en redes con Claude, estilos de contenido y anuncios que traen clientes.">
+<meta property="og:title" content="De cero a tus primeros clientes con Claude">
+<meta property="og:description" content="Qué vender, a quién, cómo crear tus redes con Claude, qué contenido viraliza y cómo convertirlo en clientes con anuncios.">
+<meta property="og:image" content="https://pablinblanco.com/ideas/v/graba-negocios.jpg">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/logo-edc.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/400.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/500.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/600.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/700.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/800.css" rel="stylesheet">
+<style>
+  :root{
+    --papel:#ffffff;
+    --niebla:#eef1ec;
+    --tinta:#142a24;
+    --tinta-2:#1d3a31;
+    --tinta-3:#2c4a40;
+    --pizarra:#55615b;
+    --linea:#d6ddd6;
+    --prado:#2f7d4f;
+    --prado-osc:#24653f;
+    --lima:#c8f06a;
+    --crema:#f3efe4;
+    --coral:#ff6b5e;
+    --r:10px;
+    --ancho:1240px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:120px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{font-family:"Open Sauce One",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--papel);color:var(--tinta);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+  p{max-width:64ch}
+  a{color:var(--prado)}
+  a:hover{color:var(--prado-osc)}
+  :focus-visible{outline:3px solid var(--prado);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--ancho);margin:0 auto;padding:0 28px}
+  @media(max-width:600px){.wrap{padding:0 16px}body{font-size:17px}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--prado);color:#fff;padding:14px 24px;border-radius:var(--r);text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600;transition:background .15s}
+  .btn:hover{background:var(--prado-osc);color:#fff}
+  .btn.claro{background:var(--lima);color:var(--tinta)}
+  .btn.claro:hover{background:#b6e04f;color:var(--tinta)}
+  .btn.borde{background:transparent;color:inherit;border:1.5px solid currentColor}
+  .btn.borde:hover{background:rgba(255,255,255,.08);color:inherit}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
+  .logo{display:inline-flex;align-items:center;gap:10px;color:var(--tinta);text-decoration:none;white-space:nowrap}.logo svg{width:38px;height:38px;flex:none}.logo .lt{display:flex;flex-direction:column;line-height:1;gap:5px}.logo .lt b{font-weight:800;font-size:1.3rem;letter-spacing:-.035em;line-height:1}.logo .lt span{font-weight:700;font-size:.68rem;text-transform:uppercase;letter-spacing:.22em;color:var(--prado)}
+  .logo:hover{color:var(--tinta)}
+  nav .links{display:flex;gap:26px;align-items:center}
+  nav .links a{color:var(--pizarra);text-decoration:none;font-size:.95rem;font-weight:500}
+  nav .links a:hover,nav .links a[aria-current]{color:var(--tinta)}
+  @media(max-width:760px){nav .links a:not([aria-current]){display:none}}
+
+  /* BARRA DEL NICHO (sigue al usuario) */
+  .barra-nicho{position:sticky;top:66px;z-index:25;background:var(--tinta);color:#fff}
+  .barra-nicho .wrap{display:flex;align-items:center;gap:14px;min-height:52px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .barra-nicho .que{color:#c9d8cf;font-size:.92rem}
+  .barra-nicho strong{color:var(--lima);font-weight:700;font-size:1.02rem}
+  .barra-nicho .acc{margin-left:auto;display:flex;gap:8px}
+  .barra-nicho button,.barra-nicho a{font:inherit;font-size:.88rem;font-weight:600;color:#fff;background:var(--tinta-3);border:0;border-radius:999px;padding:7px 14px;cursor:pointer;text-decoration:none}
+  .barra-nicho button:hover,.barra-nicho a:hover{background:#3b5a50;color:#fff}
+  @media(max-width:600px){.barra-nicho .que{display:none}.barra-nicho .acc{margin-left:0}}
+
+  /* HERO */
+  .hero{padding:44px 0 36px;background:var(--crema)}
+  .hero h1{font-size:clamp(2.4rem,5vw,4.2rem);letter-spacing:-.04em;line-height:1;max-width:20ch}
+  .hero .intro{color:var(--pizarra);font-size:1.2rem;max-width:52ch;margin-top:20px}
+  .ruta{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:36px;position:relative}
+  .ruta::before{content:"";position:absolute;left:28px;right:28px;top:27px;height:3px;background:var(--tinta);opacity:.15}
+  .ruta li{position:relative}
+  .ruta a{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--tinta);padding-right:12px}
+  .ruta .n{width:56px;height:56px;border-radius:50%;background:var(--papel);border:3px solid var(--tinta);display:grid;place-items:center;font-weight:800;font-size:1.3rem;position:relative;z-index:1;transition:background .15s,color .15s}
+  .ruta a:hover .n{background:var(--tinta);color:var(--lima)}
+  .ruta b{font-size:1.05rem;line-height:1.2;letter-spacing:-.01em}
+  .ruta span.d{color:var(--pizarra);font-size:.88rem;line-height:1.35}
+  @media(max-width:900px){.ruta{grid-template-columns:1fr 1fr 1fr;row-gap:28px}.ruta::before{display:none}}
+  @media(max-width:560px){.ruta{grid-template-columns:1fr 1fr}.ruta .n{width:46px;height:46px;font-size:1.1rem}}
+
+  /* SECCIONES */
+  section.paso{padding:88px 0;border-top:1px solid var(--linea)}
+  section.paso.oscuro{background:var(--tinta);color:#fff;border-top:0}
+  section.paso.oscuro p,section.paso.oscuro .sub{color:#c9d8cf}
+  section.paso.niebla{background:var(--niebla);border-top:0}
+  .cab{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;margin-bottom:44px}
+  .cab .num{font-size:clamp(4rem,9vw,7.5rem);font-weight:800;letter-spacing:-.06em;line-height:.82;color:var(--prado)}
+  .oscuro .cab .num{color:var(--lima)}
+  .cab h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.035em;max-width:28ch}
+  .cab .sub{color:var(--pizarra);font-size:1.15rem;margin-top:14px;max-width:58ch}
+  @media(max-width:600px){section.paso{padding:60px 0}.cab{grid-template-columns:1fr;gap:6px}.cab .num{font-size:3.6rem}}
+  h3.bloque{font-size:1.45rem;margin:56px 0 18px;letter-spacing:-.02em}
+  h3.bloque:first-child{margin-top:0}
+
+  /* TARJETAS GENERALES */
+  .rejilla{display:grid;gap:18px}
+  .r3{grid-template-columns:repeat(3,1fr)}
+  .r4{grid-template-columns:repeat(4,1fr)}
+  .r2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:980px){.r4{grid-template-columns:repeat(2,1fr)}.r3{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.r3,.r4,.r2{grid-template-columns:1fr}}
+  .caja{background:var(--papel);border:1.5px solid var(--linea);border-radius:16px;padding:24px}
+  .niebla .caja{border-color:transparent}
+  .oscuro .caja{background:var(--tinta-2);border-color:var(--tinta-3);color:#fff}
+  .caja h4{font-size:1.2rem;letter-spacing:-.015em;line-height:1.2;margin-bottom:8px}
+  .caja p{font-size:.98rem;color:var(--pizarra)}
+  .oscuro .caja p{color:#c9d8cf}
+  .caja ul{list-style:none;margin-top:12px;display:grid;gap:7px;font-size:.95rem}
+  .caja ul li{padding-left:22px;position:relative}
+  .caja ul li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--prado)}
+  .oscuro .caja ul li::before{background:var(--lima)}
+
+  /* CAMINOS (paso 1) */
+  .camino{position:relative;overflow:hidden;padding-top:30px}
+  .camino .ico{width:60px;height:60px;border-radius:14px;background:var(--niebla);display:grid;place-items:center;margin-bottom:18px}
+  .camino .ico svg{width:32px;height:32px}
+  .camino.destacado{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+  .camino.destacado p{color:#c9d8cf}
+  .camino.destacado .ico{background:var(--tinta-3)}
+  .camino.destacado ul li::before{background:var(--lima)}
+  .etq{display:inline-block;font-size:.8rem;font-weight:700;background:var(--lima);color:var(--tinta);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+
+  /* FUENTES */
+  .fuentes{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  @media(max-width:980px){.fuentes{grid-template-columns:1fr 1fr}}
+  .fuente{border-radius:14px;padding:18px;background:var(--niebla)}
+  .fuente b{display:block;font-size:1rem;line-height:1.25}
+  .fuente span{display:block;font-size:.88rem;color:var(--pizarra);margin-top:6px;line-height:1.4}
+
+  /* NICHOS (paso 2) */
+  .nichos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+  .nicho{position:relative;text-align:left;font:inherit;color:inherit;background:var(--papel);border:2px solid var(--linea);border-radius:16px;padding:20px 20px 18px;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s}
+  .nicho:hover{border-color:var(--prado);transform:translateY(-2px)}
+  @media (prefers-reduced-motion:reduce){.nicho:hover{transform:none}}
+  .nicho[aria-pressed="true"]{border-color:var(--tinta);background:var(--tinta);color:#fff}
+  .nicho[aria-pressed="true"] .serv,.nicho[aria-pressed="true"] .k span{color:#c9d8cf}
+  .nicho[aria-pressed="true"] .ticket{color:var(--lima)}
+  .nicho .emo{font-size:1.7rem;line-height:1}
+  .nicho .nom{font-weight:800;font-size:1.18rem;letter-spacing:-.02em;line-height:1.2;margin-top:6px}
+  .nicho .serv{font-size:.92rem;color:var(--pizarra);line-height:1.4}
+  .nicho .ks{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin-top:10px;padding-top:12px;border-top:1px dashed currentColor;border-color:rgba(127,140,133,.45)}
+  .nicho .k{display:flex;flex-direction:column;line-height:1.15}
+  .nicho .k span{font-size:.78rem;color:var(--pizarra);font-weight:500}
+  .nicho .ticket{white-space:nowrap;font-weight:800;font-size:1.08rem;color:var(--prado);letter-spacing:-.02em}
+  .nicho .lead{white-space:nowrap;font-weight:800;font-size:1.08rem;letter-spacing:-.02em}
+  .nicho .marca-sel{position:absolute;top:14px;right:14px;font-size:.76rem;font-weight:700;background:var(--lima);color:var(--tinta);border-radius:999px;padding:3px 9px;display:none}
+  .nicho[aria-pressed="true"] .marca-sel{display:block}
+  .aviso{font-size:.88rem;color:var(--pizarra);margin-top:14px}
+  .ruleta{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+  .ruleta .pantalla{min-width:260px;font-weight:800;font-size:1.4rem;letter-spacing:-.02em;padding:10px 18px;border-radius:12px;background:var(--niebla)}
+  .ruleta .pantalla.girando{color:var(--pizarra)}
+
+  /* CHECK RENTABLE */
+  .check{list-style:none;display:grid;gap:10px;counter-reset:c}
+  .check li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:1rem}
+  .check li::before{content:"";width:30px;height:30px;border-radius:8px;background:var(--lima) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5' fill='none' stroke='%23142a24' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+  .check li b{display:block}
+  .check li span{color:var(--pizarra);font-size:.94rem}
+
+  /* MODELOS DE COBRO */
+  .cobro .cifra{font-size:2rem;font-weight:800;letter-spacing:-.04em;color:var(--prado);line-height:1;margin:6px 0 10px}
+
+  /* PROMPTS */
+  .prompt{position:relative;background:var(--tinta);color:#e9f1ec;border-radius:16px;padding:22px 22px 20px;margin-top:14px}
+  .oscuro .prompt{background:#0f201b;border:1px solid var(--tinta-3)}
+  .prompt .tp{display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-right:90px}
+  .prompt .tp .av{width:26px;height:26px;border-radius:7px;background:#d97757;display:grid;place-items:center;flex:none}
+  .prompt .tp .av svg{width:16px;height:16px}
+  .prompt .tp b{font-size:.95rem;color:#fff}
+  .prompt .tp i{font-style:normal;font-size:.82rem;color:#9fb3a8}
+  .prompt p.txt{font-size:1.02rem;line-height:1.6;white-space:pre-line;max-width:none;color:#e9f1ec}
+  .prompt .v{background:rgba(200,240,106,.18);color:var(--lima);border-radius:5px;padding:0 5px;font-weight:600}
+  .copiar{position:absolute;top:16px;right:16px;font:inherit;font-size:.85rem;font-weight:600;background:var(--tinta-3);color:#fff;border:0;border-radius:8px;padding:7px 12px;cursor:pointer}
+  .copiar:hover{background:#3b5a50}
+  .copiar.ok{background:var(--lima);color:var(--tinta)}
+  .prompts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .prompts .prompt{margin-top:0}
+  @media(max-width:860px){.prompts{grid-template-columns:1fr}}
+
+  /* MÓVIL CON PERFIL (paso 3) */
+  .perfil-zona{display:grid;grid-template-columns:360px 1fr;gap:56px;align-items:start}
+  @media(max-width:900px){.perfil-zona{grid-template-columns:1fr}}
+  .movil{width:330px;max-width:100%;margin:0 auto;border-radius:44px;background:#0b1512;padding:12px;box-shadow:0 30px 60px -30px rgba(20,42,36,.6)}
+  .movil .pant{background:#fff;color:#111;border-radius:34px;overflow:hidden;padding:18px 16px 16px;min-height:600px}
+  .ig-top{display:flex;justify-content:space-between;font-weight:700;font-size:.95rem;margin-bottom:14px}
+  .ig-cab{display:flex;align-items:center;gap:16px}
+  .ig-foto{width:78px;height:78px;border-radius:50%;flex:none;background:var(--prado);display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.5rem;letter-spacing:-.03em;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--lima)}
+  .ig-num{display:flex;gap:14px;text-align:center;font-size:.78rem;line-height:1.2}
+  .ig-num b{display:block;font-size:1rem}
+  .ig-nom{font-weight:700;font-size:.92rem;margin-top:12px}
+  .ig-cat{font-size:.82rem;color:#737373}
+  .ig-bio{font-size:.86rem;line-height:1.4;margin-top:4px;white-space:pre-line}
+  .ig-link{font-size:.84rem;color:#00376b;font-weight:600;margin-top:2px}
+  .ig-btns{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+  .ig-btns span{background:#efefef;border-radius:8px;text-align:center;font-size:.82rem;font-weight:600;padding:7px 0}
+  .ig-dest{display:flex;gap:12px;margin-top:14px;overflow:hidden}
+  .ig-dest div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.7rem;width:56px;flex:none}
+  .ig-dest div i{width:54px;height:54px;border-radius:50%;border:1.5px solid #dbdbdb;display:grid;place-items:center;font-style:normal;font-size:1.3rem;background:#fafafa}
+  .ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:14px -16px 0}
+  .ig-grid div{aspect-ratio:4/5;display:flex;align-items:flex-end;padding:7px;font-size:.66rem;font-weight:700;line-height:1.15;color:#fff}
+  .ig-grid div:nth-child(3n+1){background:var(--tinta)}
+  .ig-grid div:nth-child(3n+2){background:var(--prado)}
+  .ig-grid div:nth-child(3n){background:#c9b48a;color:var(--tinta)}
+  .ig-grid div:nth-child(4),.ig-grid div:nth-child(8){background:var(--lima);color:var(--tinta)}
+  .montaje .m{opacity:1}
+  .montaje.cambia .m{animation:aparece .5s ease both}
+  .montaje.cambia .m2{animation-delay:.12s}.montaje.cambia .m3{animation-delay:.24s}.montaje.cambia .m4{animation-delay:.36s}.montaje.cambia .m5{animation-delay:.48s}
+  @keyframes aparece{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.montaje.cambia .m{animation:none}}
+  .pasos-perfil{list-style:none;display:grid;gap:14px;counter-reset:pp}
+  .pasos-perfil li{counter-increment:pp;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+  .pasos-perfil li::before{content:counter(pp);width:40px;height:40px;border-radius:50%;background:var(--tinta);color:var(--lima);display:grid;place-items:center;font-weight:800}
+  .pasos-perfil b{display:block;font-size:1.08rem}
+  .pasos-perfil span{color:var(--pizarra);font-size:.95rem}
+
+  /* ESTILOS DE CONTENIDO (paso 4) */
+  .estilos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:1100px){.estilos{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:820px){.estilos{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.estilos{grid-template-columns:1fr}}
+  .estilo{background:var(--tinta-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+  .estilo .med{position:relative;aspect-ratio:9/12;background:#0b1512;overflow:hidden;isolation:isolate}
+  .estilo .med video,.estilo .med img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .estilo .cuerpo{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .estilo h4{font-size:1.12rem;letter-spacing:-.015em;line-height:1.2;color:#fff}
+  .estilo p{font-size:.9rem;color:#c9d8cf;line-height:1.45}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+  .tag{font-size:.74rem;font-weight:700;border-radius:999px;padding:3px 9px;background:var(--tinta-3);color:#dfe9e3}
+  .tag.vir{background:var(--lima);color:var(--tinta)}
+  .tag.ven{background:#ffd27a;color:var(--tinta)}
+  .tag.mar{background:#9fd6ff;color:var(--tinta)}
+  .med .sobre{position:absolute;left:10px;top:10px;font-size:.74rem;font-weight:700;background:rgba(10,22,18,.75);color:#fff;border-radius:999px;padding:4px 10px;z-index:2}
+  /* mini escenas animadas para estilos sin vídeo */
+  .esc{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:16px;text-align:center;color:#fff}
+  .esc.cara{background:radial-gradient(circle at 50% 38%,#3d6658 0 22%,transparent 23%),linear-gradient(180deg,#2c4a40,#142a24)}
+  .esc.cara .cabeza{width:84px;height:84px;border-radius:50%;background:#e8c9a8;margin-top:-30px;position:relative}
+  .esc.cara .cabeza::after{content:"";position:absolute;left:50%;bottom:20px;width:22px;height:8px;margin-left:-11px;border-radius:0 0 12px 12px;background:#8a4b3a;animation:habla .5s infinite alternate}
+  @keyframes habla{to{height:3px}}
+  .esc .rotulo{background:var(--lima);color:var(--tinta);font-weight:800;font-size:.98rem;padding:6px 10px;border-radius:8px;line-height:1.2;animation:pop 3s infinite}
+  @keyframes pop{0%,8%{transform:scale(.6);opacity:0}16%,85%{transform:scale(1);opacity:1}100%{opacity:0}}
+  .esc.manos{background:linear-gradient(160deg,#c9b48a,#8f7a52)}
+  .esc.manos .caja-p{width:110px;height:80px;background:#fff;border-radius:8px;box-shadow:0 12px 24px -8px rgba(0,0,0,.4);animation:abre 3s infinite;display:grid;place-items:center;color:var(--tinta);font-weight:800}
+  @keyframes abre{0%,20%{transform:translateY(30px) rotate(-4deg)}50%,100%{transform:none}}
+  .esc.pantalla{background:#f5f5f2;color:var(--tinta)}
+  .esc.pantalla .ventana{width:86%;background:#fff;border-radius:10px;box-shadow:0 10px 26px -10px rgba(0,0,0,.35);padding:10px;text-align:left;font-size:.72rem;line-height:1.35}
+  .esc.pantalla .ventana i{display:block;height:7px;border-radius:4px;background:#dfe5e0;margin-top:6px;width:0;animation:escribe 3.5s infinite}
+  .esc.pantalla .ventana i:nth-child(3){animation-delay:.4s}.esc.pantalla .ventana i:nth-child(4){animation-delay:.8s}
+  @keyframes escribe{0%{width:0}40%,100%{width:100%}}
+  .esc.pantalla .puntero{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 6px rgba(255,107,94,.25);animation:mueve 3.5s infinite}
+  @keyframes mueve{0%{transform:translate(-40px,40px)}50%{transform:translate(30px,-10px)}100%{transform:translate(-40px,40px)}}
+  .esc.antes{background:var(--tinta);flex-direction:row;gap:0;padding:0}
+  .esc.antes div{flex:1;height:100%;display:flex;align-items:flex-end;justify-content:center;padding-bottom:14px;font-weight:800;font-size:.9rem}
+  .esc.antes div:first-child{background:#6d6a63}
+  .esc.antes div:last-child{background:var(--prado);animation:barre 3s infinite;clip-path:inset(0 0 0 0)}
+  @keyframes barre{0%,10%{clip-path:inset(0 100% 0 0)}50%,100%{clip-path:inset(0 0 0 0)}}
+  .esc.testimonio{background:linear-gradient(180deg,#2c4a40,#142a24)}
+  .esc.testimonio .cita{background:#fff;color:var(--tinta);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:.86rem;font-weight:600;max-width:90%;animation:pop 3.5s infinite}
+  .esc.testimonio .est{color:var(--lima);letter-spacing:3px;font-size:1.1rem}
+  .esc.carrusel{background:var(--crema);color:var(--tinta);flex-direction:row;gap:8px;overflow:hidden}
+  .esc.carrusel div{flex:none;width:62%;aspect-ratio:4/5;border-radius:10px;background:var(--tinta);color:#fff;display:flex;align-items:center;justify-content:center;padding:12px;font-weight:800;font-size:1rem;line-height:1.15;animation:desliza 6s infinite}
+  .esc.carrusel div:nth-child(2){background:var(--prado)}.esc.carrusel div:nth-child(3){background:var(--lima);color:var(--tinta)}
+  @keyframes desliza{0%,25%{transform:translateX(30%)}33%,58%{transform:translateX(-80%)}66%,92%{transform:translateX(-190%)}100%{transform:translateX(30%)}}
+  @media (prefers-reduced-motion:reduce){.esc *{animation:none!important}.esc.antes div:last-child{clip-path:inset(0 0 0 50%)}}
+
+  /* GANCHOS */
+  .ganchos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:860px){.ganchos{grid-template-columns:1fr}}
+  .gancho{border-radius:14px;padding:18px 20px;background:var(--tinta-2);border-left:5px solid var(--lima)}
+  .gancho q{display:block;font-weight:700;font-size:1.08rem;line-height:1.3;color:#fff;quotes:"«" "»"}
+  .gancho span{display:block;font-size:.86rem;color:#9fb3a8;margin-top:8px}
+  .segundos{display:grid;grid-template-columns:1fr 2fr 3fr 1fr;gap:4px;margin-top:8px;border-radius:12px;overflow:hidden}
+  .segundos div{padding:14px;background:var(--tinta-2);font-size:.9rem;line-height:1.3}
+  .segundos div b{display:block;color:var(--lima);font-size:1.05rem;margin-bottom:4px}
+  @media(max-width:700px){.segundos{grid-template-columns:1fr}}
+
+  /* EMBUDO (paso 5) */
+  .embudo{display:grid;grid-template-columns:repeat(5,1fr);gap:0;align-items:stretch;margin-top:8px}
+  @media(max-width:900px){.embudo{grid-template-columns:1fr}}
+  .eta{position:relative;padding:22px 26px 22px 22px;background:var(--niebla);display:flex;flex-direction:column;gap:6px}
+  .eta:nth-child(2){background:#e2e9e2}.eta:nth-child(3){background:#d3dfd5}.eta:nth-child(4){background:var(--prado);color:#fff}.eta:nth-child(5){background:var(--tinta);color:#fff}
+  .eta:first-child{border-radius:16px 0 0 16px}.eta:last-child{border-radius:0 16px 16px 0}
+  @media(min-width:901px){.eta:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;margin-top:-14px;width:28px;height:28px;background:inherit;transform:rotate(45deg);z-index:1;border-radius:4px}}
+  @media(max-width:900px){.eta:first-child{border-radius:16px 16px 0 0}.eta:last-child{border-radius:0 0 16px 16px}}
+  .eta .q{font-size:1.6rem}
+  .eta b{font-size:1.08rem;line-height:1.2;position:relative;z-index:2}
+  .eta span{font-size:.88rem;line-height:1.4;opacity:.8;position:relative;z-index:2}
+  .test{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:520px}
+  .test div{aspect-ratio:1.4;border-radius:10px;background:var(--niebla);display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:.8rem;font-weight:600;color:var(--pizarra);text-align:center;line-height:1.2;padding:6px}
+  .test div b{font-size:1.05rem;color:var(--tinta)}
+  .test div.gana{background:var(--lima);color:var(--tinta)}
+  .test div.pierde{opacity:.45;text-decoration:line-through}
+  .metricas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.metricas{grid-template-columns:1fr}}
+  .metrica{border-radius:16px;padding:20px;border:1.5px solid var(--linea)}
+  .metrica b{display:block;font-size:2rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--prado)}
+  .metrica h4{font-size:1.05rem;margin-top:10px}
+  .metrica p{font-size:.92rem;color:var(--pizarra)}
+
+  /* DEMO EN DIRECTO */
+  .directo{background:var(--lima);color:var(--tinta)}
+  .directo .cab .num{color:var(--tinta)}
+  .directo .cab .sub{color:#2c4a40}
+  .cadena{list-style:none;display:grid;gap:16px;counter-reset:cd}
+  .cadena>li{counter-increment:cd;display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start}
+  .cadena>li::before{content:counter(cd);width:56px;height:56px;border-radius:50%;background:var(--tinta);color:var(--lima);display:grid;place-items:center;font-weight:800;font-size:1.4rem}
+  .cadena h4{font-size:1.3rem;letter-spacing:-.02em;margin-top:12px}
+  .cadena .prompt{margin-top:10px}
+  .cadena .nota{font-size:.92rem;color:#2c4a40;margin-top:8px}
+  @media(max-width:600px){.cadena>li{grid-template-columns:1fr}.cadena>li::before{width:44px;height:44px;font-size:1.1rem}}
+
+  footer{padding:36px 0;color:var(--pizarra);font-size:.92rem;border-top:1px solid var(--linea)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Pablo Blanco, inicio"><svg aria-hidden="true" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#2f7d4f"/><path d="M9 22.5 24 10l15 12.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="14" y="21" width="20" height="13" rx="2" fill="none" stroke="#fff" stroke-width="3.2"/><path d="M10 37.5h28" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="m21.5 25.2 5 2.8-5 2.8z" fill="#c8f06a"/></svg><span class="lt"><b>emprende</b><span>desde casa</span></span></a>
+    <div class="links">
+      <a href="./" aria-current="page">Paso a paso</a>
+      <a href="../ideas/">Ideas de negocio</a>
+      <a href="../">La formación</a>
+    </div>
+  </div>
+</nav>
+
+<div class="barra-nicho" role="region" aria-label="Nicho de ejemplo">
+  <div class="wrap">
+    <span class="que">Nicho de ejemplo en todas las órdenes:</span>
+    <strong id="nicho-actual">Clínicas dentales</strong>
+    <div class="acc">
+      <a href="#nichos">Cambiar nicho</a>
+      <button type="button" id="azar-barra">Al azar</button>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>De cero a tus primeros clientes, con Claude</h1>
+    <p class="intro">Seis pasos: decides qué vender y a quién, Claude te monta la marca y las redes, creas contenido que se ve y lo conviertes en clientes con anuncios. Al final lo hacemos en directo con un nicho elegido aquí mismo.</p>
+    <ol class="ruta">
+      <li><a href="#vender"><span class="n">1</span><b>Qué vender</b><span class="d">Producto, servicio o marca blanca</span></a></li>
+      <li><a href="#nichos"><span class="n">2</span><b>Nichos de ticket alto</b><span class="d">Dónde un cliente vale mucho</span></a></li>
+      <li><a href="#perfiles"><span class="n">3</span><b>Marca y redes</b><span class="d">Claude te monta el perfil</span></a></li>
+      <li><a href="#contenido"><span class="n">4</span><b>Contenido</b><span class="d">Estilos que se ven y venden</span></a></li>
+      <li><a href="#anuncios"><span class="n">5</span><b>Anuncios</b><span class="d">De visitas a clientes</span></a></li>
+      <li><a href="#directo"><span class="n">6</span><b>En directo</b><span class="d">Claude lo hace delante de vosotros</span></a></li>
+    </ol>
+  </div>
+</header>
+
+<main>
+
+<!-- PASO 1 -->
+<section class="paso" id="vender">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">1</span>
+      <div>
+        <h2>Elige qué vas a vender</h2>
+        <p class="sub">Hay tres caminos. Puedes empezar por uno y sumar otro después. El tercero es el que hago yo cada día.</p>
+      </div>
+    </div>
+
+    <div class="rejilla r3">
+      <div class="caja camino">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#142a24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></div>
+        <h4>Un producto</h4>
+        <p>Algo físico o digital que se compra sin hablar contigo.</p>
+        <ul>
+          <li>Producto propio o de proveedor (AliExpress, Alibaba, fabricante local)</li>
+          <li>Afiliados: cobras comisión por vender el de otro</li>
+          <li>Digital: plantillas, guías, cursos</li>
+        </ul>
+      </div>
+      <div class="caja camino">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#142a24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
+        <h4>Un servicio tuyo</h4>
+        <p>Lo que ya sabes hacer, vendido a quien lo necesita.</p>
+        <ul>
+          <li>Gestión de redes o vídeos para negocios</li>
+          <li>Webs hechas con Claude</li>
+          <li>Tu oficio de siempre, ahora con clientes que llegan solos</li>
+        </ul>
+      </div>
+      <div class="caja camino destacado">
+        <span class="etq">Lo que hago yo</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#c8f06a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4l8 8-8 8"/><circle cx="4" cy="12" r="1.5"/></svg></div>
+        <h4>Marca blanca: clientes para otros</h4>
+        <p>Creas una marca, la haces conocida y le pasas los clientes a una empresa que ya da el servicio. Ella trabaja y tú cobras por cada cliente.</p>
+        <ul>
+          <li>No necesitas título ni local</li>
+          <li>Eliges sectores donde un cliente vale cientos o miles de euros</li>
+          <li>Tu trabajo es el que vemos hoy: marca, contenido y anuncios</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="bloque">Dónde buscar qué vender</h3>
+    <div class="fuentes">
+      <div class="fuente"><b>Biblioteca de anuncios de Meta</b><span>Quién anuncia qué y desde cuándo. Si un anuncio lleva meses activo, está dando dinero.</span></div>
+      <div class="fuente"><b>TikTok Creative Center</b><span>Productos, sonidos y anuncios que más funcionan esta semana.</span></div>
+      <div class="fuente"><b>Google Trends</b><span>Si algo sube o baja en España y en tu provincia.</span></div>
+      <div class="fuente"><b>Google Maps</b><span>Busca «dentista Oviedo»: cuántos hay, sus reseñas y si tienen web o redes decentes.</span></div>
+      <div class="fuente"><b>Ya funciona fuera</b><span>Lo que triunfa en EE. UU. o en Latinoamérica y aquí aún no existe. <a href="../ideas/">Mira ejemplos</a>.</span></div>
+    </div>
+
+    <h3 class="bloque">Pídeselo a Claude</h3>
+    <div class="prompts">
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Encontrar qué vender</i></div>
+        <p class="txt">Vivo en Asturias y quiero empezar un negocio desde casa con poco dinero. Sé hacer esto: [lo que sabes hacer]. Dame 10 ideas de negocio ordenadas de más a menos rentable. Para cada una dime: qué vendo, a quién, cuánto podría cobrar, cuánto cuesta empezar y cómo consigo el primer cliente esta semana.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Copiar lo que ya funciona fuera</i></div>
+        <p class="txt">Busca 5 negocios que estén funcionando en Estados Unidos o en Latinoamérica y que en Asturias casi no existan. Para cada uno: qué hacen, cuánto cobran, por qué funcionaría aquí y qué cambiaría para adaptarlo a España.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASO 2 -->
+<section class="paso niebla" id="nichos">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">2</span>
+      <div>
+        <h2>Nichos de ticket alto: donde un cliente vale mucho</h2>
+        <p class="sub">Si cada cliente le deja a la empresa 2.000 €, te puede pagar bien por traérselo. Toca un nicho para usarlo de ejemplo en todas las órdenes de esta página.</p>
+      </div>
+    </div>
+
+    <div class="ruleta">
+      <button type="button" class="btn" id="azar">Elegir nicho al azar</button>
+      <span class="pantalla" id="pantalla-ruleta" aria-live="polite">Clínicas dentales</span>
+    </div>
+
+    <div class="nichos" id="lista-nichos"></div>
+    <p class="aviso">Cifras orientativas en España: el ticket es lo que paga el cliente final y el contacto, lo que suele pagar la empresa por cada persona interesada que le llega. Cambian mucho según la ciudad y la empresa. La publicidad de clínicas y despachos tiene normas propias: nada de prometer resultados.</p>
+
+    <div class="rejilla r2" style="margin-top:56px;gap:28px">
+      <div>
+        <h3 class="bloque" style="margin-top:0">¿Es rentable para ti? Míralo antes de empezar</h3>
+        <ul class="check">
+          <li><div><b>El cliente paga más de 1.000 €</b><span>Así la empresa puede pagarte bien por cada contacto o cliente.</span></div></li>
+          <li><div><b>Ya hacen publicidad</b><span>Míralo en la Biblioteca de anuncios: si pagan anuncios, saben lo que vale un cliente.</span></div></li>
+          <li><div><b>Pueden atender a más gente</b><span>Si tienen la agenda llena, no te necesitan.</span></div></li>
+          <li><div><b>Hay muchas empresas</b><span>Si una dice que no, tienes otras 20 en la provincia.</span></div></li>
+          <li><div><b>La gente lo busca</b><span>Hay búsquedas en Google y vídeos con visitas sobre el tema.</span></div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="bloque" style="margin-top:0">Cómo cobras</h3>
+        <div class="rejilla cobro" style="gap:12px">
+          <div class="caja"><h4>Por contacto</h4><div class="cifra">15–80 €</div><p>Por cada persona que deja sus datos y quiere información. Lo más fácil de vender al principio.</p></div>
+          <div class="caja"><h4>Por cliente cerrado</h4><div class="cifra">10–20 %</div><p>Un porcentaje de lo que paga el cliente. Cobras más, pero dependes de que la empresa venda bien.</p></div>
+          <div class="caja"><h4>Cuota fija más contactos</h4><div class="cifra">300 € + …</div><p>Una cuota al mes por llevarles la marca y los anuncios, más un extra por contacto. Lo más estable.</p></div>
+        </div>
+        <p class="aviso">Siempre por escrito y antes de empezar: qué cuenta como contacto, cuánto cobras y cuándo te pagan.</p>
+      </div>
+    </div>
+
+    <h3 class="bloque">Pídeselo a Claude</h3>
+    <div class="prompts">
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>¿Es rentable este nicho?</i></div>
+        <p class="txt">Quiero conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, en marca blanca, cobrando por cada contacto. Dime: cuánto paga de media un cliente por <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>, cuánto vale para ellos un cliente nuevo, cuánto podría cobrar yo por contacto, cuántas empresas hay en la zona y qué normas de publicidad tengo que cumplir.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>A quién ofrecérselo</i></div>
+        <p class="txt">Hazme una lista de 20 <span class="v" data-v="nicho">clínicas dentales</span> de Oviedo, Gijón y Avilés con su web, su Instagram y sus reseñas de Google. Márcame las que hacen publicidad o tienen redes flojas: son a las que voy a escribir primero.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASO 3 -->
+<section class="paso" id="perfiles">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">3</span>
+      <div>
+        <h2>Claude te monta la marca y los perfiles</h2>
+        <p class="sub">Nombre, logo, colores, biografía y las 9 primeras publicaciones. Tú solo eliges entre lo que te propone y abres las cuentas.</p>
+      </div>
+    </div>
+
+    <div class="perfil-zona">
+      <div class="movil" aria-label="Ejemplo de perfil creado con Claude">
+        <div class="pant montaje" id="montaje">
+          <div class="ig-top m m1"><span id="ig-usuario">sonrisa.asturias</span><span>☰</span></div>
+          <div class="ig-cab m m1">
+            <div class="ig-foto" id="ig-ini">SA</div>
+            <div class="ig-num"><div><b>9</b>publicaciones</div><div><b>0</b>seguidores</div><div><b>12</b>seguidos</div></div>
+          </div>
+          <div class="m m2">
+            <div class="ig-nom" id="ig-nombre">Sonrisa Asturias</div>
+            <div class="ig-cat" id="ig-cat">Salud y belleza</div>
+            <div class="ig-bio" id="ig-bio">Te ayudamos a encontrar tu clínica en Asturias
+Primera visita y estudio sin compromiso
+Pide tu cita aquí</div>
+            <div class="ig-link" id="ig-link">sonrisaasturias.com</div>
+          </div>
+          <div class="ig-btns m m3"><span>Seguir</span><span>Enviar mensaje</span></div>
+          <div class="ig-dest m m4" id="ig-dest"><div><i>💬</i>Opiniones</div><div><i>💶</i>Precios</div><div><i>❓</i>Dudas</div><div><i>📍</i>Dónde</div><div><i>🎥</i>Casos</div></div>
+          <div class="ig-grid m m5" id="ig-grid"></div>
+        </div>
+      </div>
+
+      <div>
+        <ol class="pasos-perfil">
+          <li><div><b>Nombre y estilo</b><span>Claude te da 10 nombres y comprueba cuáles están libres. Eliges uno, dos colores y una tipografía.</span></div></li>
+          <li><div><b>Logo y foto de perfil</b><span>Un logo sencillo o tu cara. Claude te hace el logo en SVG o te escribe la orden para crearlo con IA.</span></div></li>
+          <li><div><b>Cuentas profesionales</b><span>Instagram y TikTok como cuenta profesional, conectadas a Meta Business Suite y a WhatsApp Business.</span></div></li>
+          <li><div><b>Biografía y destacadas</b><span>Qué haces, para quién y qué tiene que hacer quien llega. Destacadas con opiniones, precios y dudas.</span></div></li>
+          <li><div><b>Las 9 primeras publicaciones</b><span>Para que quien entre vea un perfil vivo, no uno vacío.</span></div></li>
+        </ol>
+
+        <div class="prompt" data-prompt style="margin-top:26px">
+          <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Marca completa</i></div>
+          <p class="txt">Crea una marca para conseguir clientes de <span class="v" data-v="nicho">clínicas dentales</span> en Asturias. Quiero: 10 nombres cortos (con el usuario de Instagram y el dominio .com), 2 colores con su código, una tipografía de Google Fonts, un logo sencillo en SVG, la biografía de Instagram en 3 líneas con una llamada a la acción y 5 portadas de historias destacadas.</p>
+          <button type="button" class="copiar">Copiar</button>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bloque">Más órdenes para tus perfiles</h3>
+    <div class="prompts">
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Las 9 primeras publicaciones</i></div>
+        <p class="txt">Planifica las 9 primeras publicaciones del perfil: 3 reels, 3 carruseles y 3 publicaciones con foto. Para cada una dame el título que va en la imagen, el texto, el gancho de los 3 primeros segundos y los hashtags. Que en conjunto se entienda qué hacemos en 5 segundos.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Web de una página</i></div>
+        <p class="txt">Hazme una web de una sola página para la marca: título claro, para quién es, cómo funciona en 3 pasos, opiniones, preguntas frecuentes y un formulario con nombre, teléfono y qué tratamiento le interesa. Botón de WhatsApp fijo. Lista para publicar.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASO 4 -->
+<section class="paso oscuro" id="contenido">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">4</span>
+      <div>
+        <h2>Estilos de contenido: con tu cara o sin ella</h2>
+        <p class="sub">No hace falta salir en cámara. Elige 2 o 3 estilos y repítelos. Las etiquetas dicen para qué sirve cada uno: viralizar, crear marca o vender.</p>
+      </div>
+    </div>
+
+    <div class="estilos">
+      <article class="estilo">
+        <div class="med"><span class="sobre">Te muestras</span><div class="esc cara" aria-hidden="true"><div class="cabeza"></div><div class="rotulo">«Lo que nadie te cuenta de los implantes»</div></div></div>
+        <div class="cuerpo"><h4>Hablando a cámara</h4><p>Tú, el móvil y una idea por vídeo. Subtítulos grandes. Es lo que más confianza da.</p><div class="tags"><span class="tag mar">Marca</span><span class="tag ven">Vende</span></div></div>
+      </article>
+      <article class="estilo">
+        <div class="med"><span class="sobre">Sin mostrarte</span><video src="../ideas/v/la-lata.mp4" poster="../ideas/v/la-lata.jpg" muted loop playsinline preload="none" data-auto></video></div>
+        <div class="cuerpo"><h4>Motion graphics con código</h4><p>Textos, gráficos y cifras que se mueven, hechos por Claude con código. Así son mis reels.</p><div class="tags"><span class="tag vir">Viraliza</span><span class="tag mar">Marca</span></div></div>
+      </article>
+      <article class="estilo">
+        <div class="med"><span class="sobre">Sin mostrarte</span><video src="../ideas/v/mudanzas-mayores.mp4" poster="../ideas/v/mudanzas-mayores.jpg" muted loop playsinline preload="none" data-auto></video></div>
+        <div class="cuerpo"><h4>Casos de éxito: ya funciona fuera</h4><p>Un negocio real con sus cifras y por qué aquí aún no existe. Engancha porque es una historia.</p><div class="tags"><span class="tag vir">Viraliza</span><span class="tag mar">Marca</span></div></div>
+      </article>
+      <article class="estilo">
+        <div class="med"><span class="sobre">Con IA</span><img src="../img/ia/pablo-emprendedor-2.jpg" alt="Imagen de Pablo creada con inteligencia artificial" loading="lazy"></div>
+        <div class="cuerpo"><h4>Imágenes y vídeo con IA</h4><p>Escenas, productos o tu propia cara en sitios donde no has estado. Ideal para anuncios y portadas.</p><div class="tags"><span class="tag vir">Viraliza</span><span class="tag ven">Vende</span></div></div>
+      </article>
+      <article class="estilo">
+        <div class="med"><span class="sobre">Sin mostrarte</span><div class="esc manos" aria-hidden="true"><div class="caja-p">Tu producto</div><div class="rotulo">Así funciona</div></div></div>
+        <div class="cuerpo"><h4>Manos y producto</h4><p>Solo se ve lo que vendes funcionando. Grabado con el móvil desde arriba.</p><div class="tags"><span class="tag ven">Vende</span><span class="tag vir">Viraliza</span></div></div>
+      </article>
+      <article class="estilo">
+        <div class="med"><span class="sobre">Sin mostrarte</span><div class="esc antes" aria-hidden="true"><div>Antes</div><div>Después</div></div></div>
+        <div class="cuerpo"><h4>Antes y después</h4><p>El cambio en un segundo. En clínicas y estética, siempre con permiso del paciente.</p><div class="tags"><span class="tag ven">Vende</span><span class="tag vir">Viraliza</span></div></div>
+      </article>
+      <article class="estilo">
+        <div class="med"><span class="sobre">Voz de clientes</span><div class="esc testimonio" aria-hidden="true"><div class="est">★★★★★</div><div class="cita">«Me cambiaron la sonrisa en 3 meses»</div></div></div>
+        <div class="cuerpo"><h4>Testimonios y reseñas</h4><p>Lo dice otro, no tú. Reseñas de Google convertidas en vídeo o un cliente contándolo.</p><div class="tags"><span class="tag ven">Vende</span><span class="tag mar">Marca</span></div></div>
+      </article>
+      <article class="estilo">
+        <div class="med"><span class="sobre">Sin mostrarte</span><div class="esc carrusel" aria-hidden="true"><div>3 errores al elegir clínica</div><div>1. Mirar solo el precio</div><div>Guárdalo para luego</div></div></div>
+        <div class="cuerpo"><h4>Carruseles</h4><p>Consejos en 5 a 8 imágenes. Se guardan y se comparten, y Claude te los escribe en un minuto.</p><div class="tags"><span class="tag mar">Marca</span><span class="tag vir">Viraliza</span></div></div>
+      </article>
+    </div>
+
+    <h3 class="bloque">Qué hace que un vídeo se vea</h3>
+    <div class="segundos">
+      <div><b>0–3 s</b>El gancho. Si no engancha aquí, nadie ve el resto.</div>
+      <div><b>3–10 s</b>La promesa: qué va a aprender o descubrir quien lo ve.</div>
+      <div><b>10–40 s</b>El contenido, con un cambio en pantalla cada 1 o 2 segundos.</div>
+      <div><b>Final</b>Una sola orden: sígueme, comenta o escríbeme.</div>
+    </div>
+    <div class="ganchos" style="margin-top:16px">
+      <div class="gancho"><q>Esto ya funciona en Estados Unidos y aquí nadie lo hace</q><span>Novedad y oportunidad</span></div>
+      <div class="gancho"><q>El error que hace que pagues el doble por un implante</q><span>Miedo a perder dinero</span></div>
+      <div class="gancho"><q>Las cuentas de una clínica que factura 40.000 € al mes</q><span>Curiosidad por los números</span></div>
+    </div>
+
+    <h3 class="bloque">Pídeselo a Claude</h3>
+    <div class="prompts">
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Guiones de reels</i></div>
+        <p class="txt">Escríbeme 5 guiones de reels de 30 segundos para una marca de <span class="v" data-v="nicho">clínicas dentales</span>, cada uno con un estilo distinto: hablando a cámara, motion graphics, caso de éxito, antes y después, y testimonio. Para cada uno: gancho de 3 segundos, texto en pantalla, voz en off, qué se ve en cada plano y la llamada final.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Un mes de contenido</i></div>
+        <p class="txt">Con estos guiones, prepárame un calendario de 30 días: un reel al día, 2 carruseles por semana e historias diarias. Ponme el día, la hora de publicación, el formato y el texto. Lo voy a programar en Meta Business Suite.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASO 5 -->
+<section class="paso" id="anuncios">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">5</span>
+      <div>
+        <h2>Anuncios que traen clientes, no solo «me gusta»</h2>
+        <p class="sub">El contenido te da visitas. Los anuncios te traen gente que deja su teléfono. Así es el camino de un desconocido hasta que es cliente.</p>
+      </div>
+    </div>
+
+    <div class="embudo">
+      <div class="eta"><span class="q">📱</span><b>Ve tu anuncio</b><span>En Instagram o Facebook, mientras pasa vídeos.</span></div>
+      <div class="eta"><span class="q">👆</span><b>Toca «Más información»</b><span>Se abre un formulario de Meta ya relleno con sus datos.</span></div>
+      <div class="eta"><span class="q">📝</span><b>Deja su teléfono</b><span>Ese es tu contacto. Es lo que cobras.</span></div>
+      <div class="eta"><span class="q">💬</span><b>Le escribes en 5 minutos</b><span>Por WhatsApp. Cuanto antes, más citas.</span></div>
+      <div class="eta"><span class="q">✅</span><b>Cita con la empresa</b><span>Ellos venden y tú cobras.</span></div>
+    </div>
+
+    <div class="rejilla r2" style="margin-top:56px;gap:36px;align-items:start">
+      <div>
+        <h3 class="bloque" style="margin-top:0">La prueba de 3 × 3</h3>
+        <p>Tres anuncios distintos al mismo público, con 5 a 10 € al día cada uno, durante 3 o 4 días. Apagas los que no traen contactos y subes el presupuesto al que sí.</p>
+        <div class="test" style="margin-top:18px" aria-label="Ejemplo de resultado de la prueba">
+          <div class="pierde"><b>A</b>Hablando a cámara<br>18 € el contacto</div>
+          <div class="gana"><b>B</b>Antes y después<br>6 € el contacto</div>
+          <div class="pierde"><b>C</b>Imagen con IA<br>14 € el contacto</div>
+        </div>
+        <p class="aviso">Ejemplo inventado para entender la idea: cada nicho da sus propias cifras.</p>
+      </div>
+      <div>
+        <h3 class="bloque" style="margin-top:0">Los tres números que mirar</h3>
+        <div class="metricas" style="grid-template-columns:1fr">
+          <div class="metrica"><b>CTR &gt; 1 %</b><h4>Cuántos tocan el anuncio</h4><p>Si es más bajo, el gancho o la imagen no llaman la atención.</p></div>
+          <div class="metrica"><b>Coste por contacto</b><h4>Lo que te cuesta cada teléfono</h4><p>Tiene que ser bastante menos de lo que cobras por él.</p></div>
+          <div class="metrica"><b>Citas de cada 10</b><h4>Cuántos contactos acaban en cita</h4><p>Si son pocos, revisa el formulario o llama antes.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bloque">Pídeselo a Claude</h3>
+    <div class="prompts">
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Los 3 anuncios</i></div>
+        <p class="txt">Prepárame 3 anuncios para Meta para conseguir contactos de personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> en Asturias, cada uno con un enfoque distinto. Para cada uno: texto principal, título, la imagen o el vídeo que tengo que crear y el botón. Cumple las normas de publicidad del sector: sin prometer resultados.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Montar la campaña</i></div>
+        <p class="txt">Explícame paso a paso cómo montar esta campaña en el Administrador de anuncios de Meta: objetivo de clientes potenciales, formulario instantáneo con 3 preguntas, público en Asturias de 30 a 65 años, 15 € al día repartidos entre los 3 anuncios. Dime también qué mirar a los 3 días para decidir cuál dejo.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Ofrecérselo a la empresa</i></div>
+        <p class="txt">Escríbeme un mensaje corto de WhatsApp para el dueño de una <span class="v" data-v="nicho1">clínica dental</span> de Oviedo. Le ofrezco mandarle personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> y que solo me pague por cada contacto. Sin sonar a vendedor y terminando con una pregunta fácil de contestar.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Contestar a cada contacto</i></div>
+        <p class="txt">Escríbeme el primer WhatsApp para cada persona que deje sus datos en el formulario, y 3 respuestas para cuando diga «es caro», «me lo pienso» o «¿dónde está?». El objetivo es que pida cita.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASO 6 -->
+<section class="paso directo" id="directo">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">6</span>
+      <div>
+        <h2>En directo: Claude monta el negocio delante de vosotros</h2>
+        <p class="sub">Elegimos un nicho ahora mismo y le pedimos a Claude, una orden tras otra, la marca, la web, los vídeos y los anuncios. Nicho de hoy: <strong id="nicho-directo">clínicas dentales</strong>.</p>
+      </div>
+    </div>
+
+    <ol class="cadena">
+      <li><div><h4>La idea y los números</h4>
+        <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 1</b><i>Plan</i></div>
+        <p class="txt">Vamos a montar ahora mismo un negocio de marca blanca: conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, sobre todo para <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>. Dime en una tabla: ticket medio, cuánto puedo cobrar por contacto, cuánto me costaría cada contacto con anuncios y cuánto ganaría con 10 € al día. Sé realista.</p>
+        <button type="button" class="copiar">Copiar</button></div></div></li>
+      <li><div><h4>La marca</h4>
+        <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 2</b><i>Marca</i></div>
+        <p class="txt">Crea la marca: 5 nombres con usuario de Instagram y dominio, colores, tipografía, logo en SVG y biografía. Elige tú el mejor y explícame por qué en dos frases.</p>
+        <button type="button" class="copiar">Copiar</button></div></div></li>
+      <li><div><h4>La web con formulario</h4>
+        <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 3</b><i>Web</i></div>
+        <p class="txt">Hazme la web de una página de esta marca, con su logo y colores, preparada para móvil, con formulario de contacto y botón de WhatsApp. Enséñamela terminada.</p>
+        <button type="button" class="copiar">Copiar</button></div></div></li>
+      <li><div><h4>Los vídeos</h4>
+        <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 4</b><i>Contenido</i></div>
+        <p class="txt">Escribe 3 guiones de reel de 20 segundos para esta marca y crea uno de ellos como vídeo vertical animado con código: textos grandes que entran y salen, un cambio cada segundo y medio, y los colores de la marca.</p>
+        <button type="button" class="copiar">Copiar</button></div></div></li>
+      <li><div><h4>Los anuncios</h4>
+        <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 5</b><i>Anuncios</i></div>
+        <p class="txt">Prepara 3 anuncios de clientes potenciales para Meta con enfoques distintos, el formulario instantáneo con 3 preguntas y el público. Dame todo listo para copiar y pegar en el Administrador de anuncios.</p>
+        <button type="button" class="copiar">Copiar</button></div></div></li>
+      <li><div><h4>Lanzar la prueba y conseguir el primer contacto</h4>
+        <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 6</b><i>Prueba</i></div>
+        <p class="txt">Ya está la campaña en marcha con 15 € al día. Dame una tabla para apuntar cada día lo gastado, los clics y los contactos, y dime con qué números apago un anuncio y con cuáles subo el presupuesto.</p>
+        <button type="button" class="copiar">Copiar</button></div>
+        <p class="nota">La campaña se lanza desde la cuenta publicitaria de Pablo, con presupuesto real. Los contactos que entren los vemos el viernes.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Pablo Blanco. Contacto: <a href="mailto:hola@pablinblanco.com">hola@pablinblanco.com</a></div>
+</footer>
+
+<script>
+const NICHOS = [
+  {id:"dental", emo:"🦷", nombre:"Clínicas dentales", uno:"clínica dental", serv:"implantes y ortodoncia invisible", ticket:"1.500–5.000 €", lead:"20–50 €", marca:["sonrisa.asturias","Sonrisa Asturias","Salud y belleza","Te ayudamos a encontrar tu clínica en Asturias\nPrimera visita y estudio sin compromiso\nPide tu cita aquí","sonrisaasturias.com"]},
+  {id:"estetica", emo:"✨", nombre:"Medicina estética", uno:"clínica de medicina estética", serv:"ácido hialurónico, bótox y láser", ticket:"300–1.500 €", lead:"15–40 €", marca:["piel.norte","Piel Norte","Salud y belleza","Tratamientos estéticos en Asturias\nValoración gratis con médico\nReserva tu cita"," pielnorte.com"]},
+  {id:"capilar", emo:"💇", nombre:"Injerto capilar", uno:"clínica capilar", serv:"injerto capilar", ticket:"3.000–6.000 €", lead:"40–80 €", marca:["pelo.de.nuevo","Pelo de Nuevo","Salud","Recupera tu pelo sin irte a Turquía\nEstudio capilar gratuito\nPide tu cita","pelodenuevo.com"]},
+  {id:"abogados", emo:"⚖️", nombre:"Abogados", uno:"despacho de abogados", serv:"reclamaciones bancarias, accidentes de tráfico y segunda oportunidad", ticket:"1.000–4.000 €", lead:"20–60 €", marca:["tu.reclamacion","Tu Reclamación","Servicio legal","¿Te deben dinero? Te ayudamos a recuperarlo\nEstudio gratis de tu caso\nEscríbenos"," tureclamacion.com"]},
+  {id:"solar", emo:"☀️", nombre:"Placas solares y aerotermia", uno:"instaladora de placas solares", serv:"placas solares y aerotermia", ticket:"5.000–14.000 €", lead:"30–70 €", marca:["sol.asturias","Sol Asturias","Energía","Paga menos luz, también en Asturias\nEstudio gratis para tu casa\nCalcula tu ahorro","solasturias.com"]},
+  {id:"reformas", emo:"🛠️", nombre:"Reformas", uno:"empresa de reformas", serv:"reformas de cocina y baño", ticket:"6.000–25.000 €", lead:"25–60 €", marca:["casa.nueva.ast","Casa Nueva","Reformas","Reformas de cocina y baño en Asturias\nPresupuesto en 48 horas\nPídelo aquí","casanueva.es"]},
+  {id:"inmo", emo:"🏠", nombre:"Inmobiliarias", uno:"inmobiliaria", serv:"captar pisos para vender (su comisión)", ticket:"4.000–9.000 €", lead:"30–80 €", marca:["vende.tu.piso","Vende tu Piso","Inmobiliaria","¿Cuánto vale tu piso en Asturias?\nValoración gratis en 24 horas\nPídela aquí","vendetupiso.es"]},
+  {id:"ojos", emo:"👁️", nombre:"Cirugía de ojos", uno:"clínica oftalmológica", serv:"operación de miopía y cataratas", ticket:"1.500–4.000 €", lead:"25–60 €", marca:["sin.gafas","Sin Gafas","Salud","Olvídate de las gafas\nPrueba gratis para saber si eres apto\nPide cita","singafas.es"]},
+  {id:"audio", emo:"👂", nombre:"Audífonos", uno:"centro auditivo", serv:"audífonos y revisiones de oído", ticket:"1.500–4.000 €", lead:"15–40 €", marca:["oir.bien","Oír Bien","Salud","Revisión de oído gratis en Asturias\nAudífonos que no se notan\nPide tu cita","oirbien.es"]},
+  {id:"autoescuela", emo:"🚗", nombre:"Concesionarios", uno:"concesionario", serv:"coches de ocasión y renting", ticket:"12.000–30.000 €", lead:"15–40 €", marca:["coche.asturias","Coche Asturias","Automoción","Tu próximo coche, revisado y con garantía\nTasamos el tuyo gratis\nEscríbenos","cocheasturias.es"]},
+  {id:"bodas", emo:"💍", nombre:"Bodas y eventos", uno:"finca de bodas", serv:"bodas y celebraciones", ticket:"8.000–30.000 €", lead:"20–50 €", marca:["boda.en.asturias","Boda en Asturias","Eventos","Las mejores fincas para tu boda\nVisita gratis y presupuesto cerrado\nPide fecha","bodaenasturias.es"]},
+  {id:"formacion", emo:"🎓", nombre:"Academias y formación", uno:"academia", serv:"oposiciones y cursos con salida laboral", ticket:"1.000–3.000 €", lead:"10–30 €", marca:["aprueba.ya","Aprueba Ya","Educación","Prepara tu oposición en Asturias\nPrimera clase gratis\nInfórmate aquí","apruebaya.es"]}
+];
+
+let actual = NICHOS[0];
+const lista = document.getElementById('lista-nichos');
+lista.innerHTML = NICHOS.map(n => `
+  <button type="button" class="nicho" data-id="${n.id}" aria-pressed="false">
+    <span class="marca-sel">En uso</span>
+    <span class="emo" aria-hidden="true">${n.emo}</span>
+    <span class="nom">${n.nombre}</span>
+    <span class="serv">${n.serv.charAt(0).toUpperCase()+n.serv.slice(1)}</span>
+    <span class="ks"><span class="k"><span>Ticket del cliente</span><b class="ticket">${n.ticket}</b></span><span class="k"><span>Pagan por contacto</span><b class="lead">${n.lead}</b></span></span>
+  </button>`).join('');
+
+function aplicar(n, desplazar){
+  actual = n;
+  document.querySelectorAll('.nicho').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === n.id));
+  document.querySelectorAll('[data-v="nicho"]').forEach(s => s.textContent = n.nombre.toLowerCase());
+  document.querySelectorAll('[data-v="nicho1"]').forEach(s => s.textContent = n.uno);
+  document.querySelectorAll('[data-v="servicio"]').forEach(s => s.textContent = n.serv);
+  document.getElementById('nicho-actual').textContent = n.nombre;
+  document.getElementById('nicho-directo').textContent = n.nombre.toLowerCase();
+  document.getElementById('pantalla-ruleta').textContent = n.emo + ' ' + n.nombre;
+  const [usr, nom, cat, bio, link] = n.marca;
+  document.getElementById('ig-usuario').textContent = usr;
+  document.getElementById('ig-nombre').textContent = nom;
+  document.getElementById('ig-cat').textContent = cat;
+  document.getElementById('ig-bio').textContent = bio;
+  document.getElementById('ig-link').textContent = link.trim();
+  document.getElementById('ig-ini').textContent = nom.split(' ').map(p => p[0]).join('').slice(0,2).toUpperCase();
+  const posts = ['¿Cuánto cuesta de verdad?','3 errores al elegir','Antes y después','Pide tu cita','Lo que nadie te cuenta','Opiniones reales','Preguntas frecuentes','Estudio gratis','Así trabajamos'];
+  document.getElementById('ig-grid').innerHTML = posts.map(p => `<div>${p}</div>`).join('');
+  const m = document.getElementById('montaje');
+  m.classList.remove('cambia'); void m.offsetWidth; m.classList.add('cambia');
+  try{ localStorage.setItem('nicho', n.id) }catch(e){}
+  if (desplazar) document.getElementById('nichos').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+}
+lista.addEventListener('click', e => {
+  const b = e.target.closest('.nicho'); if (!b) return;
+  aplicar(NICHOS.find(n => n.id === b.dataset.id));
+});
+
+/* Ruleta: el único momento animado de la página */
+const pantalla = document.getElementById('pantalla-ruleta');
+function ruleta(desplazar){
+  const reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const otros = NICHOS.filter(n => n.id !== actual.id);
+  const final = otros[Math.floor(Math.random()*otros.length)];
+  if (desplazar) document.getElementById('nichos').scrollIntoView({behavior: reducido ? 'auto' : 'smooth'});
+  if (reducido){ aplicar(final); return; }
+  let i = 0, vueltas = 16;
+  pantalla.classList.add('girando');
+  (function paso(){
+    const n = NICHOS[(i*5) % NICHOS.length];
+    pantalla.textContent = n.emo + ' ' + n.nombre;
+    if (++i < vueltas) setTimeout(paso, 50 + i*i*1.4);
+    else { pantalla.classList.remove('girando'); aplicar(final); }
+  })();
+}
+document.getElementById('azar').addEventListener('click', () => ruleta(false));
+document.getElementById('azar-barra').addEventListener('click', () => ruleta(true));
+
+/* Copiar órdenes */
+document.addEventListener('click', async e => {
+  const b = e.target.closest('.copiar'); if (!b) return;
+  const t = b.closest('[data-prompt]').querySelector('.txt').innerText.trim();
+  try { await navigator.clipboard.writeText(t); } catch(err) {
+    const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+  }
+  b.textContent = 'Copiado'; b.classList.add('ok');
+  setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 1600);
+});
+
+/* Montaje del perfil al aparecer y vídeos solo cuando se ven */
+const obs = new IntersectionObserver(es => es.forEach(en => {
+  const el = en.target;
+  if (el.tagName === 'VIDEO'){ if (en.isIntersecting){ el.preload='auto'; el.play().catch(()=>{}); } else el.pause(); }
+}), {threshold:.35});
+document.querySelectorAll('video[data-auto]').forEach(v => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  obs.observe(v);
+});
+
+let guardado = null; try { guardado = localStorage.getItem('nicho') } catch(e){}
+aplicar(NICHOS.find(n => n.id === guardado) || NICHOS[0]);
+</script>
+</body>
+</html>
