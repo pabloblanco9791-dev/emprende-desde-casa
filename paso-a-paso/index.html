@@ -166,7 +166,30 @@
   .check li span{color:var(--pizarra);font-size:.94rem}
 
   /* MODELOS DE COBRO */
-  .cobro .cifra{font-size:2rem;font-weight:800;letter-spacing:-.04em;color:var(--prado);line-height:1;margin:6px 0 10px}
+  .check.dos{grid-template-columns:1fr 1fr;column-gap:36px}
+  @media(max-width:760px){.check.dos{grid-template-columns:1fr}}
+  .formas{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:860px){.formas{grid-template-columns:1fr}}
+  .forma{background:var(--papel);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
+  .forma.exito{background:var(--tinta);color:#fff}
+  .forma h4{font-size:1.6rem;letter-spacing:-.03em;line-height:1.1}
+  .forma .como{font-size:1.02rem;color:var(--pizarra)}
+  .forma.exito .como,.forma.exito .cuando{color:#c9d8cf}
+  .etq.gris{background:var(--niebla);color:var(--tinta);align-self:flex-start}
+  .forma .etq{align-self:flex-start;margin-bottom:0}
+  .cuenta{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;background:var(--niebla);border-radius:12px;padding:14px 16px;font-weight:600}
+  .forma.exito .cuenta{background:var(--tinta-3)}
+  .cuenta b{font-size:2rem;font-weight:800;letter-spacing:-.04em;color:var(--prado);line-height:1;margin-left:auto}
+  .forma.exito .cuenta b{color:var(--lima)}
+  .pros{list-style:none;display:grid;gap:8px;font-size:.98rem}
+  .pros li{padding-left:28px;position:relative}
+  .pros li::before{position:absolute;left:0;top:0;font-weight:800;width:20px;text-align:center}
+  .pros li.si::before{content:"+";color:var(--prado)}
+  .forma.exito .pros li.si::before{color:var(--lima)}
+  .pros li.no::before{content:"–";color:var(--coral)}
+  .cuando{font-size:.95rem;color:var(--pizarra);margin-top:auto;padding-top:10px;border-top:1px dashed rgba(127,140,133,.45)}
+  .mixto{margin-top:16px;background:var(--crema);border-radius:14px;padding:18px 22px}
+  .mixto p{max-width:none;font-size:1rem}
 
   /* PROMPTS */
   .prompt{position:relative;background:var(--tinta);color:#e9f1ec;border-radius:16px;padding:22px 22px 20px;margin-top:14px}
@@ -396,7 +419,7 @@
         <span class="etq">Lo que hago yo</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#c8f06a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4l8 8-8 8"/><circle cx="4" cy="12" r="1.5"/></svg></div>
         <h4>Marca blanca: clientes para otros</h4>
-        <p>Creas una marca, la haces conocida y le pasas los clientes a una empresa que ya da el servicio. Ella trabaja y tú cobras por cada cliente.</p>
+        <p>Creas una marca, la haces conocida y le pasas los clientes a una empresa que ya da el servicio. Ella trabaja y tú cobras: por cada contacto que le pasas o con una comisión por cada venta.</p>
         <ul>
           <li>No necesitas título ni local</li>
           <li>Eliges sectores donde un cliente vale cientos o miles de euros</li>
@@ -449,10 +472,10 @@
     <div class="nichos" id="lista-nichos"></div>
     <p class="aviso">Cifras orientativas en España: el ticket es lo que paga el cliente final y el contacto, lo que suele pagar la empresa por cada persona interesada que le llega. Cambian mucho según la ciudad y la empresa. La publicidad de clínicas y despachos tiene normas propias: nada de prometer resultados.</p>
 
-    <div class="rejilla r2" style="margin-top:56px;gap:28px">
+    <div style="margin-top:56px">
       <div>
         <h3 class="bloque" style="margin-top:0">¿Es rentable para ti? Míralo antes de empezar</h3>
-        <ul class="check">
+        <ul class="check dos">
           <li><div><b>El cliente paga más de 1.000 €</b><span>Así la empresa puede pagarte bien por cada contacto o cliente.</span></div></li>
           <li><div><b>Ya hacen publicidad</b><span>Míralo en la Biblioteca de anuncios: si pagan anuncios, saben lo que vale un cliente.</span></div></li>
           <li><div><b>Pueden atender a más gente</b><span>Si tienen la agenda llena, no te necesitan.</span></div></li>
@@ -460,27 +483,55 @@
           <li><div><b>La gente lo busca</b><span>Hay búsquedas en Google y vídeos con visitas sobre el tema.</span></div></li>
         </ul>
       </div>
-      <div>
-        <h3 class="bloque" style="margin-top:0">Cómo cobras</h3>
-        <div class="rejilla cobro" style="gap:12px">
-          <div class="caja"><h4>Por contacto</h4><div class="cifra">15–80 €</div><p>Por cada persona que deja sus datos y quiere información. Lo más fácil de vender al principio.</p></div>
-          <div class="caja"><h4>Por cliente cerrado</h4><div class="cifra">10–20 %</div><p>Un porcentaje de lo que paga el cliente. Cobras más, pero dependes de que la empresa venda bien.</p></div>
-          <div class="caja"><h4>Cuota fija más contactos</h4><div class="cifra">300 € + …</div><p>Una cuota al mes por llevarles la marca y los anuncios, más un extra por contacto. Lo más estable.</p></div>
-        </div>
-        <p class="aviso">Siempre por escrito y antes de empezar: qué cuenta como contacto, cuánto cobras y cuándo te pagan.</p>
+    </div>
+
+
+    <h3 class="bloque">Dos formas de cobrar a la empresa</h3>
+    <div class="formas">
+      <div class="forma">
+        <span class="etq gris">Opción A</span>
+        <h4>Vendes contactos (leads)</h4>
+        <p class="como">Cobras por cada persona interesada que le pasas, compre o no.</p>
+        <div class="cuenta"><span>10 contactos al mes</span><span>× 30 €</span><b>= 300 €</b></div>
+        <ul class="pros">
+          <li class="si">Cobras seguro, cada mes</li>
+          <li class="si">Fácil de vender: la empresa sabe lo que paga</li>
+          <li class="no">Ganas lo mismo si el cliente gasta 500 € o 5.000 €</li>
+        </ul>
+        <p class="cuando"><b>Elígelo si</b> estás empezando y necesitas ingresos desde el primer mes.</p>
       </div>
+      <div class="forma exito">
+        <span class="etq">Opción B</span>
+        <h4>Vas a éxito: eres comisionista</h4>
+        <p class="como">No cobras por contacto. Cada vez que uno de tus contactos se hace cliente, te llevas un porcentaje de esa venta.</p>
+        <div class="cuenta"><span>2 clientes de 3.000 €</span><span>× 15 %</span><b>= 900 €</b></div>
+        <ul class="pros">
+          <li class="si">Ganas mucho más por cada venta</li>
+          <li class="si">La empresa dice que sí casi siempre: solo paga si gana</li>
+          <li class="no">Dependes de que ellos vendan bien y te digan qué han cerrado</li>
+        </ul>
+        <p class="cuando"><b>Elígelo si</b> el ticket es alto y confías en cómo vende la empresa.</p>
+      </div>
+    </div>
+    <div class="mixto">
+      <p><b>También puedes mezclarlas:</b> un precio bajo por contacto para cubrir los anuncios y una comisión cuando se cierra la venta. Y sea cual sea, <b>siempre por escrito antes de empezar:</b> qué cuenta como contacto o como cliente, el porcentaje, cómo te enteras de las ventas y cuándo te pagan.</p>
     </div>
 
     <h3 class="bloque">Pídeselo a Claude</h3>
     <div class="prompts">
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>¿Es rentable este nicho?</i></div>
-        <p class="txt">Quiero conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, en marca blanca, cobrando por cada contacto. Dime: cuánto paga de media un cliente por <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>, cuánto vale para ellos un cliente nuevo, cuánto podría cobrar yo por contacto, cuántas empresas hay en la zona y qué normas de publicidad tengo que cumplir.</p>
+        <p class="txt">Quiero conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, en marca blanca. Dime: cuánto paga de media un cliente por <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>, cuánto vale para ellos un cliente nuevo, qué me conviene más, cobrar por contacto o ir a comisión por cada venta (con números de los dos casos), cuántas empresas hay en la zona y qué normas de publicidad tengo que cumplir.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>A quién ofrecérselo</i></div>
         <p class="txt">Hazme una lista de 20 <span class="v" data-v="nicho">clínicas dentales</span> de Oviedo, Gijón y Avilés con su web, su Instagram y sus reseñas de Google. Márcame las que hacen publicidad o tienen redes flojas: son a las que voy a escribir primero.</p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <div class="prompt" data-prompt style="grid-column:1/-1">
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>El acuerdo de comisión por escrito</i></div>
+        <p class="txt">Redáctame un acuerdo sencillo entre yo y una <span class="v" data-v="nicho1">clínica dental</span>: yo les consigo clientes con mi marca y mis anuncios, y ellos me pagan un 15 % de cada venta a un cliente que venga de mí. Incluye cómo sabemos qué cliente es mío, cómo me informan de las ventas, cuándo me pagan, qué pasa si el cliente paga a plazos y cuánto dura el acuerdo. Que lo entienda cualquiera.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
     </div>
@@ -642,9 +693,9 @@ Pide tu cita aquí</div>
     <div class="embudo">
       <div class="eta"><span class="q">📱</span><b>Ve tu anuncio</b><span>En Instagram o Facebook, mientras pasa vídeos.</span></div>
       <div class="eta"><span class="q">👆</span><b>Toca «Más información»</b><span>Se abre un formulario de Meta ya relleno con sus datos.</span></div>
-      <div class="eta"><span class="q">📝</span><b>Deja su teléfono</b><span>Ese es tu contacto. Es lo que cobras.</span></div>
+      <div class="eta"><span class="q">📝</span><b>Deja su teléfono</b><span>Ese es tu contacto. Si vendes leads, aquí ya cobras.</span></div>
       <div class="eta"><span class="q">💬</span><b>Le escribes en 5 minutos</b><span>Por WhatsApp. Cuanto antes, más citas.</span></div>
-      <div class="eta"><span class="q">✅</span><b>Cita con la empresa</b><span>Ellos venden y tú cobras.</span></div>
+      <div class="eta"><span class="q">✅</span><b>Cita con la empresa</b><span>Si se hace cliente, cobras tu comisión.</span></div>
     </div>
 
     <div class="rejilla r2" style="margin-top:56px;gap:36px;align-items:start">
@@ -682,7 +733,7 @@ Pide tu cita aquí</div>
       </div>
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Ofrecérselo a la empresa</i></div>
-        <p class="txt">Escríbeme un mensaje corto de WhatsApp para el dueño de una <span class="v" data-v="nicho1">clínica dental</span> de Oviedo. Le ofrezco mandarle personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> y que solo me pague por cada contacto. Sin sonar a vendedor y terminando con una pregunta fácil de contestar.</p>
+        <p class="txt">Escríbeme un mensaje corto de WhatsApp para el dueño de una <span class="v" data-v="nicho1">clínica dental</span> de Oviedo. Le ofrezco mandarle personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> y le doy a elegir: pagarme por cada contacto o pagarme solo una comisión cuando se haga cliente, sin riesgo para él. Sin sonar a vendedor y terminando con una pregunta fácil de contestar.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt>
@@ -708,7 +759,7 @@ Pide tu cita aquí</div>
     <ol class="cadena">
       <li><div><h4>La idea y los números</h4>
         <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 1</b><i>Plan</i></div>
-        <p class="txt">Vamos a montar ahora mismo un negocio de marca blanca: conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, sobre todo para <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>. Dime en una tabla: ticket medio, cuánto puedo cobrar por contacto, cuánto me costaría cada contacto con anuncios y cuánto ganaría con 10 € al día. Sé realista.</p>
+        <p class="txt">Vamos a montar ahora mismo un negocio de marca blanca: conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, sobre todo para <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>. Dime en una tabla: ticket medio, cuánto me costaría cada contacto con anuncios y cuánto ganaría con 10 € al día en dos casos: vendiendo cada contacto o cobrando un porcentaje de cada venta. Sé realista.</p>
         <button type="button" class="copiar">Copiar</button></div></div></li>
       <li><div><h4>La marca</h4>
         <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 2</b><i>Marca</i></div>
