@@ -158,6 +158,20 @@
   .ruleta .pantalla{min-width:260px;font-weight:800;font-size:1.4rem;letter-spacing:-.02em;padding:10px 18px;border-radius:12px;background:var(--niebla)}
   .ruleta .pantalla.girando{color:var(--pizarra)}
 
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .zona-sel select{font:inherit;font-size:.95rem;font-weight:700;color:var(--lima);background:var(--tinta-3);border:0;border-radius:999px;padding:6px 12px;cursor:pointer}
+  .mundo{background:var(--tinta);color:#fff;border-radius:20px;padding:30px;margin-bottom:40px;display:grid;grid-template-columns:1.1fr 1fr;gap:20px 36px;align-items:start}
+  @media(max-width:860px){.mundo{grid-template-columns:1fr}}
+  .mundo h3{font-size:1.7rem;letter-spacing:-.03em}
+  .mundo p{color:#c9d8cf;margin-top:10px;font-size:1.02rem}
+  .zonas{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+  .zonas button{font:inherit;font-size:.95rem;font-weight:600;color:#fff;background:var(--tinta-3);border:1.5px solid transparent;border-radius:999px;padding:8px 14px;cursor:pointer}
+  .zonas button:hover{border-color:var(--lima)}
+  .zonas button[aria-pressed="true"]{background:var(--lima);color:var(--tinta)}
+  .mundo-notas{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+  @media(max-width:860px){.mundo-notas{grid-template-columns:1fr}}
+  .mundo-notas li{background:var(--tinta-2);border-radius:12px;padding:14px 16px;font-size:.92rem;color:#c9d8cf;line-height:1.45}
+  .mundo-notas b{color:#fff;display:block}
   /* CHECK RENTABLE */
   .check{list-style:none;display:grid;gap:10px;counter-reset:c}
   .check li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:1rem}
@@ -357,8 +371,8 @@
 
 <div class="barra-nicho" role="region" aria-label="Nicho de ejemplo">
   <div class="wrap">
-    <span class="que">Nicho de ejemplo en todas las órdenes:</span>
-    <strong id="nicho-actual">Clínicas dentales</strong>
+    <span class="que">Ejemplo en todas las órdenes:</span>
+    <strong id="nicho-actual">Clínicas dentales</strong><span class="que">en</span><label class="zona-sel"><span class="sr">Zona</span><select id="zona-barra"></select></label>
     <div class="acc">
       <a href="#nichos">Cambiar nicho</a>
       <button type="button" id="azar-barra">Al azar</button>
@@ -369,7 +383,7 @@
 <header class="hero">
   <div class="wrap">
     <h1>De cero a tus primeros clientes, con Claude</h1>
-    <p class="intro">Seis pasos: decides qué vender y a quién, Claude te monta la marca y las redes, creas contenido que se ve y lo conviertes en clientes con anuncios. Al final lo hacemos en directo con un nicho elegido aquí mismo.</p>
+    <p class="intro">Seis pasos, desde casa y con clientes de cualquier país: decides qué vender y a quién, Claude te monta la marca y las redes, creas contenido que se ve y lo conviertes en clientes con anuncios. Al final lo hacemos en directo con un nicho elegido aquí mismo.</p>
     <ol class="ruta">
       <li><a href="#vender"><span class="n">1</span><b>Qué vender</b><span class="d">Producto, servicio o marca blanca</span></a></li>
       <li><a href="#nichos"><span class="n">2</span><b>Nichos de ticket alto</b><span class="d">Dónde un cliente vale mucho</span></a></li>
@@ -433,7 +447,7 @@
       <div class="fuente"><b>Biblioteca de anuncios de Meta</b><span>Quién anuncia qué y desde cuándo. Si un anuncio lleva meses activo, está dando dinero.</span></div>
       <div class="fuente"><b>TikTok Creative Center</b><span>Productos, sonidos y anuncios que más funcionan esta semana.</span></div>
       <div class="fuente"><b>Google Trends</b><span>Si algo sube o baja en España y en tu provincia.</span></div>
-      <div class="fuente"><b>Google Maps</b><span>Busca «dentista Oviedo»: cuántos hay, sus reseñas y si tienen web o redes decentes.</span></div>
+      <div class="fuente"><b>Google Maps</b><span>Busca «dentista Oviedo» o «dentist Miami»: cuántos hay, sus reseñas y si tienen web o redes decentes.</span></div>
       <div class="fuente"><b>Ya funciona fuera</b><span>Lo que triunfa en EE. UU. o en Latinoamérica y aquí aún no existe. <a href="../ideas/">Mira ejemplos</a>.</span></div>
     </div>
 
@@ -441,12 +455,12 @@
     <div class="prompts">
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Encontrar qué vender</i></div>
-        <p class="txt">Vivo en Asturias y quiero empezar un negocio desde casa con poco dinero. Sé hacer esto: [lo que sabes hacer]. Dame 10 ideas de negocio ordenadas de más a menos rentable. Para cada una dime: qué vendo, a quién, cuánto podría cobrar, cuánto cuesta empezar y cómo consigo el primer cliente esta semana.</p>
+        <p class="txt">Vivo en Asturias y quiero empezar un negocio desde casa, con clientes de cualquier país con poco dinero. Sé hacer esto: [lo que sabes hacer]. Dame 10 ideas de negocio ordenadas de más a menos rentable. Para cada una dime: qué vendo, a quién, cuánto podría cobrar, cuánto cuesta empezar y cómo consigo el primer cliente esta semana.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Copiar lo que ya funciona fuera</i></div>
-        <p class="txt">Busca 5 negocios que estén funcionando en Estados Unidos o en Latinoamérica y que en Asturias casi no existan. Para cada uno: qué hacen, cuánto cobran, por qué funcionaría aquí y qué cambiaría para adaptarlo a España.</p>
+        <p class="txt">Busca 5 negocios que estén funcionando en Estados Unidos o en Latinoamérica y que en <span class="v" data-v="zona">Asturias</span> casi no existan. Para cada uno: qué hacen, cuánto cobran, por qué funcionaría aquí y qué cambiaría para adaptarlo a España.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
     </div>
@@ -464,13 +478,26 @@
       </div>
     </div>
 
+    <div class="mundo">
+      <div class="mundo-txt">
+        <h3>Tus clientes pueden estar en cualquier país</h3>
+        <p>Trabajas desde casa: no tienes que vender en tu provincia. Los anuncios de Meta llegan a cualquier país, Claude escribe en cualquier idioma y todo se habla por WhatsApp. Elige dónde buscas clientes y las órdenes de esta página cambian solas.</p>
+      </div>
+      <div class="zonas" id="zonas" role="group" aria-label="Elige la zona"></div>
+      <ul class="mundo-notas">
+        <li><b>Mismo idioma, más fácil:</b> España, México, Colombia, Argentina o los hispanos de Estados Unidos.</li>
+        <li><b>Más dinero por cliente:</b> en Estados Unidos, Reino Unido o Suiza los tickets y lo que pagan por contacto suelen ser más altos.</li>
+        <li><b>Antes de lanzar:</b> mira la moneda, el horario para contestar rápido y las normas de publicidad de ese país.</li>
+      </ul>
+    </div>
+
     <div class="ruleta">
       <button type="button" class="btn" id="azar">Elegir nicho al azar</button>
       <span class="pantalla" id="pantalla-ruleta" aria-live="polite">Clínicas dentales</span>
     </div>
 
     <div class="nichos" id="lista-nichos"></div>
-    <p class="aviso">Cifras orientativas en España: el ticket es lo que paga el cliente final y el contacto, lo que suele pagar la empresa por cada persona interesada que le llega. Cambian mucho según la ciudad y la empresa. La publicidad de clínicas y despachos tiene normas propias: nada de prometer resultados.</p>
+    <p class="aviso">Cifras orientativas en España (en Estados Unidos o Reino Unido suelen ser bastante más altas): el ticket es lo que paga el cliente final y el contacto, lo que suele pagar la empresa por cada persona interesada que le llega. Cambian mucho según la ciudad y la empresa. La publicidad de clínicas y despachos tiene normas propias: nada de prometer resultados.</p>
 
     <div style="margin-top:56px">
       <div>
@@ -479,7 +506,7 @@
           <li><div><b>El cliente paga más de 1.000 €</b><span>Así la empresa puede pagarte bien por cada contacto o cliente.</span></div></li>
           <li><div><b>Ya hacen publicidad</b><span>Míralo en la Biblioteca de anuncios: si pagan anuncios, saben lo que vale un cliente.</span></div></li>
           <li><div><b>Pueden atender a más gente</b><span>Si tienen la agenda llena, no te necesitan.</span></div></li>
-          <li><div><b>Hay muchas empresas</b><span>Si una dice que no, tienes otras 20 en la provincia.</span></div></li>
+          <li><div><b>Hay muchas empresas</b><span>Si una dice que no, tienes otras 20 en la zona que elijas.</span></div></li>
           <li><div><b>La gente lo busca</b><span>Hay búsquedas en Google y vídeos con visitas sobre el tema.</span></div></li>
         </ul>
       </div>
@@ -521,12 +548,12 @@
     <div class="prompts">
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>¿Es rentable este nicho?</i></div>
-        <p class="txt">Quiero conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, en marca blanca. Dime: cuánto paga de media un cliente por <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>, cuánto vale para ellos un cliente nuevo, qué me conviene más, cobrar por contacto o ir a comisión por cada venta (con números de los dos casos), cuántas empresas hay en la zona y qué normas de publicidad tengo que cumplir.</p>
+        <p class="txt">Quiero conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en <span class="v" data-v="zona">Asturias</span>, en marca blanca. Dime: cuánto paga de media un cliente por <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>, cuánto vale para ellos un cliente nuevo, qué me conviene más, cobrar por contacto o ir a comisión por cada venta (con números de los dos casos), cuántas empresas hay en la zona y qué normas de publicidad tengo que cumplir.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>A quién ofrecérselo</i></div>
-        <p class="txt">Hazme una lista de 20 <span class="v" data-v="nicho">clínicas dentales</span> de Oviedo, Gijón y Avilés con su web, su Instagram y sus reseñas de Google. Márcame las que hacen publicidad o tienen redes flojas: son a las que voy a escribir primero.</p>
+        <p class="txt">Hazme una lista de 20 <span class="v" data-v="nicho">clínicas dentales</span> de <span class="v" data-v="ciudades">Oviedo, Gijón y Avilés</span> con su web, su Instagram y sus reseñas de Google. Márcame las que hacen publicidad o tienen redes flojas: son a las que voy a escribir primero.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt style="grid-column:1/-1">
@@ -582,7 +609,7 @@ Pide tu cita aquí</div>
 
         <div class="prompt" data-prompt style="margin-top:26px">
           <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Marca completa</i></div>
-          <p class="txt">Crea una marca para conseguir clientes de <span class="v" data-v="nicho">clínicas dentales</span> en Asturias. Quiero: 10 nombres cortos (con el usuario de Instagram y el dominio .com), 2 colores con su código, una tipografía de Google Fonts, un logo sencillo en SVG, la biografía de Instagram en 3 líneas con una llamada a la acción y 5 portadas de historias destacadas.</p>
+          <p class="txt">Crea una marca para conseguir clientes de <span class="v" data-v="nicho">clínicas dentales</span> en <span class="v" data-v="zona">Asturias</span>. Quiero: 10 nombres cortos (con el usuario de Instagram y el dominio .com), 2 colores con su código, una tipografía de Google Fonts, un logo sencillo en SVG, la biografía de Instagram en 3 líneas con una llamada a la acción y 5 portadas de historias destacadas.</p>
           <button type="button" class="copiar">Copiar</button>
         </div>
       </div>
@@ -723,17 +750,17 @@ Pide tu cita aquí</div>
     <div class="prompts">
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Los 3 anuncios</i></div>
-        <p class="txt">Prepárame 3 anuncios para Meta para conseguir contactos de personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> en Asturias, cada uno con un enfoque distinto. Para cada uno: texto principal, título, la imagen o el vídeo que tengo que crear y el botón. Cumple las normas de publicidad del sector: sin prometer resultados.</p>
+        <p class="txt">Prepárame 3 anuncios para Meta para conseguir contactos de personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> en <span class="v" data-v="zona">Asturias</span>, cada uno con un enfoque distinto. Para cada uno: texto principal, título, la imagen o el vídeo que tengo que crear y el botón. Cumple las normas de publicidad del sector: sin prometer resultados.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Montar la campaña</i></div>
-        <p class="txt">Explícame paso a paso cómo montar esta campaña en el Administrador de anuncios de Meta: objetivo de clientes potenciales, formulario instantáneo con 3 preguntas, público en Asturias de 30 a 65 años, 15 € al día repartidos entre los 3 anuncios. Dime también qué mirar a los 3 días para decidir cuál dejo.</p>
+        <p class="txt">Explícame paso a paso cómo montar esta campaña en el Administrador de anuncios de Meta: objetivo de clientes potenciales, formulario instantáneo con 3 preguntas, público en <span class="v" data-v="zona">Asturias</span> de 30 a 65 años, 15 € al día repartidos entre los 3 anuncios. Dime también qué mirar a los 3 días para decidir cuál dejo.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt>
         <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Tú a Claude</b><i>Ofrecérselo a la empresa</i></div>
-        <p class="txt">Escríbeme un mensaje corto de WhatsApp para el dueño de una <span class="v" data-v="nicho1">clínica dental</span> de Oviedo. Le ofrezco mandarle personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> y le doy a elegir: pagarme por cada contacto o pagarme solo una comisión cuando se haga cliente, sin riesgo para él. Sin sonar a vendedor y terminando con una pregunta fácil de contestar.</p>
+        <p class="txt">Escríbeme un mensaje corto de WhatsApp para el dueño de una <span class="v" data-v="nicho1">clínica dental</span> de <span class="v" data-v="ciudad">Oviedo</span>. Le ofrezco mandarle personas interesadas en <span class="v" data-v="servicio">implantes y ortodoncia invisible</span> y le doy a elegir: pagarme por cada contacto o pagarme solo una comisión cuando se haga cliente, sin riesgo para él. Sin sonar a vendedor y terminando con una pregunta fácil de contestar.</p>
         <button type="button" class="copiar">Copiar</button>
       </div>
       <div class="prompt" data-prompt>
@@ -752,14 +779,14 @@ Pide tu cita aquí</div>
       <span class="num">6</span>
       <div>
         <h2>En directo: Claude monta el negocio delante de vosotros</h2>
-        <p class="sub">Elegimos un nicho ahora mismo y le pedimos a Claude, una orden tras otra, la marca, la web, los vídeos y los anuncios. Nicho de hoy: <strong id="nicho-directo">clínicas dentales</strong>.</p>
+        <p class="sub">Elegimos un nicho ahora mismo y le pedimos a Claude, una orden tras otra, la marca, la web, los vídeos y los anuncios. Nicho de hoy: <strong id="nicho-directo">clínicas dentales</strong> en <strong id="zona-directo">Asturias</strong>.</p>
       </div>
     </div>
 
     <ol class="cadena">
       <li><div><h4>La idea y los números</h4>
         <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 1</b><i>Plan</i></div>
-        <p class="txt">Vamos a montar ahora mismo un negocio de marca blanca: conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en Asturias, sobre todo para <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>. Dime en una tabla: ticket medio, cuánto me costaría cada contacto con anuncios y cuánto ganaría con 10 € al día en dos casos: vendiendo cada contacto o cobrando un porcentaje de cada venta. Sé realista.</p>
+        <p class="txt">Vamos a montar ahora mismo un negocio de marca blanca: conseguir clientes para <span class="v" data-v="nicho">clínicas dentales</span> en <span class="v" data-v="zona">Asturias</span>, sobre todo para <span class="v" data-v="servicio">implantes y ortodoncia invisible</span>. Dime en una tabla: ticket medio, cuánto me costaría cada contacto con anuncios y cuánto ganaría con 10 € al día en dos casos: vendiendo cada contacto o cobrando un porcentaje de cada venta. Sé realista.</p>
         <button type="button" class="copiar">Copiar</button></div></div></li>
       <li><div><h4>La marca</h4>
         <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 2</b><i>Marca</i></div>
@@ -808,6 +835,17 @@ const NICHOS = [
   {id:"formacion", emo:"🎓", nombre:"Academias y formación", uno:"academia", serv:"oposiciones y cursos con salida laboral", ticket:"1.000–3.000 €", lead:"10–30 €", marca:["aprueba.ya","Aprueba Ya","Educación","Prepara tu oposición en Asturias\nPrimera clase gratis\nInfórmate aquí","apruebaya.es"]}
 ];
 
+const ZONAS = [
+  {id:"ast", nombre:"Asturias", corto:"Asturias", user:"asturias", ciudades:"Oviedo, Gijón y Avilés", ciudad:"Oviedo", emo:"🏔️"},
+  {id:"esp", nombre:"toda España", corto:"España", user:"espana", ciudades:"Madrid, Barcelona y Valencia", ciudad:"Madrid", emo:"🇪🇸"},
+  {id:"mex", nombre:"México", corto:"México", user:"mexico", ciudades:"Ciudad de México, Guadalajara y Monterrey", ciudad:"Ciudad de México", emo:"🇲🇽"},
+  {id:"col", nombre:"Colombia", corto:"Colombia", user:"colombia", ciudades:"Bogotá, Medellín y Cali", ciudad:"Bogotá", emo:"🇨🇴"},
+  {id:"arg", nombre:"Argentina", corto:"Argentina", user:"argentina", ciudades:"Buenos Aires, Córdoba y Rosario", ciudad:"Buenos Aires", emo:"🇦🇷"},
+  {id:"usa", nombre:"Estados Unidos (público hispano)", corto:"Miami", user:"miami", ciudades:"Miami, Houston y Los Ángeles", ciudad:"Miami", emo:"🇺🇸"},
+  {id:"uk", nombre:"Reino Unido", corto:"London", user:"london", ciudades:"Londres, Mánchester y Birmingham", ciudad:"Londres", emo:"🇬🇧"},
+  {id:"che", nombre:"Suiza", corto:"Suiza", user:"suiza", ciudades:"Zúrich, Ginebra y Basilea", ciudad:"Zúrich", emo:"🇨🇭"}
+];
+let zona = ZONAS[0];
 let actual = NICHOS[0];
 const lista = document.getElementById('lista-nichos');
 lista.innerHTML = NICHOS.map(n => `
@@ -828,7 +866,14 @@ function aplicar(n, desplazar){
   document.getElementById('nicho-actual').textContent = n.nombre;
   document.getElementById('nicho-directo').textContent = n.nombre.toLowerCase();
   document.getElementById('pantalla-ruleta').textContent = n.emo + ' ' + n.nombre;
-  const [usr, nom, cat, bio, link] = n.marca;
+  const Z = t => t.replace(/Asturias/g, zona.corto).replace(/asturias/g, zona.user);
+  const [usr, nom, cat, bio, link] = n.marca.map(Z);
+  document.querySelectorAll('[data-v="zona"]').forEach(x => x.textContent = zona.nombre);
+  document.querySelectorAll('[data-v="ciudades"]').forEach(x => x.textContent = zona.ciudades);
+  document.querySelectorAll('[data-v="ciudad"]').forEach(x => x.textContent = zona.ciudad);
+  document.getElementById('zona-directo').textContent = zona.nombre;
+  document.getElementById('zona-barra').value = zona.id;
+  document.querySelectorAll('#zonas button').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === zona.id));
   document.getElementById('ig-usuario').textContent = usr;
   document.getElementById('ig-nombre').textContent = nom;
   document.getElementById('ig-cat').textContent = cat;
@@ -846,6 +891,12 @@ lista.addEventListener('click', e => {
   const b = e.target.closest('.nicho'); if (!b) return;
   aplicar(NICHOS.find(n => n.id === b.dataset.id));
 });
+
+document.getElementById('zonas').innerHTML = ZONAS.map(z => `<button type="button" data-id="${z.id}" aria-pressed="false">${z.emo} ${z.nombre}</button>`).join('');
+document.getElementById('zona-barra').innerHTML = ZONAS.map(z => `<option value="${z.id}">${z.nombre}</option>`).join('');
+function ponZona(id){ zona = ZONAS.find(z => z.id === id) || ZONAS[0]; try{localStorage.setItem('zona', zona.id)}catch(e){} aplicar(actual); }
+document.getElementById('zonas').addEventListener('click', e => { const b = e.target.closest('button'); if (b) ponZona(b.dataset.id); });
+document.getElementById('zona-barra').addEventListener('change', e => ponZona(e.target.value));
 
 /* Ruleta: el único momento animado de la página */
 const pantalla = document.getElementById('pantalla-ruleta');
@@ -888,7 +939,7 @@ document.querySelectorAll('video[data-auto]').forEach(v => {
   obs.observe(v);
 });
 
-let guardado = null; try { guardado = localStorage.getItem('nicho') } catch(e){}
+let guardado = null; try { guardado = localStorage.getItem('nicho'); const gz = localStorage.getItem('zona'); if (gz) zona = ZONAS.find(z => z.id === gz) || zona; } catch(e){}
 aplicar(NICHOS.find(n => n.id === guardado) || NICHOS[0]);
 </script>
 </body>
