@@ -1164,7 +1164,7 @@ document.getElementById('mt-boton').addEventListener('click', async () => {
   const t = ordenTotal();
   try { await navigator.clipboard.writeText(t); } catch(e) {}
   window.open('https://claude.ai/new?q=' + encodeURIComponent(t), '_blank', 'noopener');
-  document.getElementById('mt-estado').textContent = 'Orden copiada y Claude abierto en otra pestaña. Para que use el escritorio, pégala en la app de Claude para ordenador.';
+  document.getElementById('mt-estado').textContent = 'Orden copiada y Claude abierto en otra pestaña. Si no aparece escrita, pega con Cmd+V. Para que use el escritorio, pégala en la app de Claude para ordenador.';
 });
 
 let guardado = null; try { guardado = localStorage.getItem('nicho'); const gz = localStorage.getItem('zona'); if (gz) zona = ZONAS.find(z => z.id === gz) || zona; } catch(e){}
