@@ -385,6 +385,17 @@
   .montaje-todo{background:var(--tinta);color:#fff;border-radius:22px;padding:34px;display:grid;gap:24px}
   .mt-cab h3{font-size:clamp(2rem,3.6vw,2.8rem);letter-spacing:-.035em;color:var(--lima)}
   .mt-cab p{color:#c9d8cf;margin-top:10px;font-size:1.08rem;max-width:70ch}
+  .entregas{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+  @media(max-width:1000px){.entregas{grid-template-columns:repeat(2,1fr)}}
+  .entregas li{background:var(--tinta-2);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+  .entregas i{font-style:normal;font-size:1.4rem}
+  .entregas b{font-size:1rem;color:#fff}
+  .entregas span{font-size:.82rem;color:#9fb3a8;line-height:1.3}
+  .lanzar{background:var(--tinta-2);border:1.5px dashed var(--tinta-3);border-radius:14px;padding:18px 22px}
+  .lanzar h4{color:var(--lima);font-size:1.15rem}
+  .lanzar ol{margin:10px 0 0 20px;display:grid;gap:6px;color:#dbe6df}
+  .lanzar ol b{color:#fff}
+  .lanzar p{font-size:.9rem;color:#9fb3a8;margin-top:10px;max-width:none}
   .mt-sel{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
   @media(max-width:980px){.mt-sel{grid-template-columns:1fr 1fr}}
   .mt-dato{background:var(--tinta-2);border:1.5px solid var(--tinta-3);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -857,7 +868,19 @@ Pide tu cita aquí</div>
     <div class="montaje-todo" id="montaje-todo">
       <div class="mt-cab">
         <h3>Móntamelo todo, Claude</h3>
-        <p>Con lo que habéis elegido en esta página, Claude toma el ordenador y lo hace todo de principio a fin: números, marca, web, redes, vídeos, anuncios y lista de empresas. Solo para cuando hace falta una contraseña o pagar.</p>
+        <p>Una marca completa en una mañana. Con lo que habéis elegido en esta página, Claude toma el ordenador y lo hace todo seguido, sin preguntar entre pasos. Solo para cuando hace falta una contraseña, un código o pagar.</p>
+        <ul class="entregas">
+          <li><i>📊</i><b>Números</b><span>Cuánto cobras y cuánto ganas</span></li>
+          <li><i>🎨</i><b>Marca</b><span>Nombre, logo, colores y manual</span></li>
+          <li><i>🌐</i><b>Web publicada</b><span>Con formulario y WhatsApp</span></li>
+          <li><i>🖼️</i><b>9 publicaciones</b><span>Carruseles e imágenes listos</span></li>
+          <li><i>🎬</i><b>5 guiones y 3 vídeos</b><span>Reels verticales animados</span></li>
+          <li><i>📣</i><b>Creativos</b><span>3 anuncios en imagen y vídeo</span></li>
+          <li><i>📱</i><b>Perfiles</b><span>Instagram y TikTok montados</span></li>
+          <li><i>🚀</i><b>Primera campaña</b><span>Lista en Meta para lanzar</span></li>
+          <li><i>🏢</i><b>20 empresas</b><span>Con el mensaje para cada una</span></li>
+          <li><i>✍️</i><b>Acuerdo y seguimiento</b><span>Para firmar y medir</span></li>
+        </ul>
       </div>
       <div class="mt-sel">
         <div class="mt-dato"><span>Nicho</span><b id="mt-nicho">Clínicas dentales</b><a href="#nichos">Cambiar</a></div>
@@ -880,7 +903,16 @@ Pide tu cita aquí</div>
         <p class="txt" id="mt-texto"></p>
         <button type="button" class="copiar">Copiar</button>
       </div>
-      <p class="mt-nota"><b>Para que Claude use el escritorio</b> (abrir Instagram, Meta o la web), pega la orden en la app de Claude para ordenador con Cowork y el uso del ordenador activados, y dale permiso cuando te lo pida. En claude.ai en el navegador hace todo lo demás: textos, marca, web y guiones.</p>
+      <div class="lanzar">
+        <h4>Para que lo haga todo él solo</h4>
+        <ol>
+          <li><b>Abre la app de Claude</b> en el ordenador y entra en <b>Cowork</b>.</li>
+          <li><b>Dale tu Escritorio</b> como carpeta de trabajo.</li>
+          <li><b>Conecta Claude in Chrome</b> y deja abiertas tus sesiones de Instagram, TikTok y Meta.</li>
+          <li><b>Pega la orden</b> (ya está copiada) y deja que trabaje. Tú solo entras en los ✋.</li>
+        </ol>
+        <p>En claude.ai, en el navegador, también hace los números, la marca, la web, los textos y los guiones, pero no puede entrar en tus redes ni en Meta.</p>
+      </div>
     </div>
 
     <h3 class="bloque" style="margin-top:56px">O paso a paso, orden a orden</h3>
@@ -1128,32 +1160,48 @@ function ordenTotal(){
   const pres = document.getElementById('mt-pres').value || 10;
   const est = [...document.querySelectorAll('#mt-estilos input:checked')].map(i => i.value.toLowerCase());
   const nicho = actual.nombre.toLowerCase();
-  return `Eres mi socio para montar desde cero un negocio de marca blanca: conseguir clientes para otras empresas con mi propia marca. Toma el control de mi ordenador y hazlo todo tú, de principio a fin. Yo solo intervengo cuando me lo pidas.
+  return `Vas a montarme una marca completa en una mañana, de principio a fin y sin pararte entre pasos. Es un negocio de marca blanca: con mi propia marca consigo clientes para empresas de ${nicho} y cobro ${cobro[0]}.
+
+Toma el control de mi ordenador y del navegador (Claude in Chrome) y hazlo todo tú. Trabaja seguido: no me preguntes nada entre pasos, decide tú con criterio y, al final, dame un resumen con todo lo que has hecho y los enlaces. Solo te paras en los momentos marcados con ✋.
 
 MIS DATOS
 - Nicho: ${nicho} (sobre todo ${actual.serv})
-- Dónde busco clientes: ${zona.nombre} (${zona.ciudades})
+- Clientes en: ${zona.nombre} (${zona.ciudades})
 - Idioma de la marca y los anuncios: ${zona.idioma}
 - Cómo cobro a las empresas: ${cobro[0]}
-- Estilos de vídeo: ${est.length ? est.join(', ') : 'elígelos tú'}
+- Estilos de vídeo: ${est.length ? est.join(', ') : 'los que mejor funcionen en este nicho'}
 - Presupuesto de anuncios: ${pres} € al día
 
-HAZLO EN ESTE ORDEN y enséñame el resultado de cada paso antes de pasar al siguiente:
-1. Números: ticket medio del cliente, cuánto vale un cliente nuevo para la empresa, cuánto puedo cobrar con mi forma de cobro, coste estimado por contacto con anuncios en ${zona.nombre} y cuánto ganaría al mes con ${pres} € al día. En una tabla y siendo realista.
-2. Marca: 5 nombres con usuario libre en Instagram y TikTok y dominio disponible; elige el mejor y explícame por qué. Colores, tipografía, logo en SVG, foto de perfil, biografía y portadas de destacadas.
-3. Web: una página con su logo y colores, preparada para móvil, con formulario (nombre, teléfono y qué le interesa) y botón de WhatsApp. Publícala gratis (por ejemplo en Netlify o GitHub Pages) y dame el enlace.
-4. Redes: abre Instagram y TikTok en el navegador y crea las cuentas profesionales con esa marca: nombre, foto, biografía y enlace a la web. Cuando haga falta una contraseña, un código o verificar la cuenta, para y pídemelo.
-5. Contenido: las 9 primeras publicaciones y 5 guiones de reel con los estilos elegidos. Crea al menos 3 vídeos verticales (animados con código o con IA) con sus portadas y déjalos publicados o programados.
-6. Anuncios: en el Administrador de anuncios de Meta, prepara una campaña de clientes potenciales con 3 anuncios distintos, formulario instantáneo de 3 preguntas, público en ${zona.nombre} y ${pres} € al día. Déjala en borrador: el método de pago y el botón de publicar los pulso yo.
-7. Empresas: lista de 20 ${nicho} en ${zona.ciudades} con web, Instagram, teléfono y reseñas. Marca las 5 mejores para empezar y escríbeme el WhatsApp para ofrecerles ${cobro[1]}.
-8. Acuerdo: redacta el acuerdo por escrito ${cobro[2]}.
-9. Seguimiento: una hoja de cálculo para apuntar cada día el gasto, clics, contactos, citas y ventas, con las reglas para apagar o subir cada anuncio.
+GUÁRDALO TODO en una carpeta nueva en mi Escritorio con el nombre de la marca y estas subcarpetas: 01-numeros, 02-marca, 03-web, 04-redes, 05-videos, 06-anuncios, 07-empresas, 08-acuerdo, 09-seguimiento.
+
+1. NÚMEROS (01-numeros). Ticket medio del cliente, cuánto vale un cliente nuevo para la empresa, cuánto cobro yo, coste estimado por contacto con anuncios en ${zona.nombre} y lo que ganaría al mes con ${pres} € al día. Una tabla realista.
+
+2. MARCA (02-marca). Busca 5 nombres con el usuario libre en Instagram y TikTok y el dominio disponible, y elige el mejor. Crea: logo en SVG y PNG (fondo claro y oscuro), foto de perfil 1080×1080, paleta de colores, tipografías y un manual de marca de una página.
+
+3. WEB (03-web). Una página con el logo y los colores, pensada para móvil: título claro, para quién es, cómo funciona en 3 pasos, opiniones de ejemplo marcadas como tales, preguntas frecuentes, formulario (nombre, teléfono y qué le interesa) y botón de WhatsApp. Publícala gratis (Netlify o GitHub Pages) y guarda el enlace.
+
+4. IMÁGENES PARA REDES (04-redes). Crea los archivos listos para subir: 9 publicaciones de 1080×1350 (3 carruseles completos y 6 imágenes), 5 portadas de destacadas, la biografía y los textos de cada publicación con hashtags.
+
+5. VÍDEOS (05-videos). Escribe 5 guiones de reel de 20–30 segundos con los estilos elegidos (gancho de 3 segundos, texto en pantalla, voz y planos). Fabrica al menos 3 como vídeo vertical 1080×1920 animado con código, con un cambio en pantalla cada segundo y medio, subtítulos grandes y los colores de la marca, y sus portadas. Para los guiones que necesitan grabarme, déjame la lista de planos que tengo que grabar con el móvil.
+
+6. CREATIVOS DE ANUNCIOS (06-anuncios). 3 enfoques distintos y, para cada uno, una imagen 1080×1080, una 1080×1920 y un vídeo corto vertical. Escribe el texto principal, el título, la descripción y el botón de cada anuncio, el formulario instantáneo con 3 preguntas y el público. Cumple las normas de publicidad del sector y del país: nada de prometer resultados.
+
+7. PERFILES. En el navegador, entra en Instagram y TikTok y crea o configura las cuentas profesionales de la marca: nombre, usuario, foto, biografía, enlace a la web y destacadas. Sube las 9 publicaciones y programa los 3 reels en Meta Business Suite para los próximos días. ✋ Para solo cuando haga falta mi contraseña, un código o verificar la cuenta.
+
+8. PRIMERA CAMPAÑA. En el Administrador de anuncios de Meta, crea la campaña completa de clientes potenciales: 1 conjunto de anuncios con público en ${zona.nombre}, ${pres} € al día, el formulario instantáneo y los 3 anuncios con sus creativos subidos. Déjala lista para lanzar. ✋ El método de pago y el botón de publicar los pulso yo.
+
+9. EMPRESAS (07-empresas). Hoja con 20 ${nicho} de ${zona.ciudades}: web, Instagram, teléfono y reseñas de Google. Marca las 5 mejores para empezar y escribe el WhatsApp para ofrecerles ${cobro[1]}.
+
+10. ACUERDO (08-acuerdo). Redacta el acuerdo ${cobro[2]}, listo para firmar.
+
+11. SEGUIMIENTO (09-seguimiento). Hoja de cálculo para apuntar cada día gasto, clics, contactos, citas y ventas, con las reglas para apagar o subir cada anuncio, y el mensaje de WhatsApp para contestar a cada contacto en menos de 5 minutos.
+
+AL TERMINAR: un resumen corto con el nombre de la marca, los enlaces (web, Instagram, TikTok, campaña), lo que ha quedado pendiente de mí y los 3 próximos pasos.
 
 REGLAS
-- No escribas contraseñas, datos de tarjeta ni códigos de verificación: me los pides.
+- No escribas contraseñas, datos de tarjeta ni códigos: ✋ me los pides.
 - No pagues nada ni publiques anuncios sin que yo lo confirme.
-- En la publicidad no prometas resultados y cumple las normas del sector y del país.
-- Si algo no se puede hacer, dímelo y sigue con lo siguiente.`;
+- Si algo falla o no se puede hacer, apúntalo para el resumen y sigue con lo siguiente.`;
 }
 function pintaOrden(){ document.getElementById('mt-texto').textContent = ordenTotal(); document.getElementById('mt-nicho').textContent = actual.nombre; document.getElementById('mt-zona').textContent = zona.nombre; }
 document.getElementById('montaje-todo').addEventListener('change', pintaOrden);
@@ -1164,7 +1212,7 @@ document.getElementById('mt-boton').addEventListener('click', async () => {
   const t = ordenTotal();
   try { await navigator.clipboard.writeText(t); } catch(e) {}
   window.open('https://claude.ai/new?q=' + encodeURIComponent(t), '_blank', 'noopener');
-  document.getElementById('mt-estado').textContent = 'Orden copiada y Claude abierto en otra pestaña. Si no aparece escrita, pega con Cmd+V. Para que use el escritorio, pégala en la app de Claude para ordenador.';
+  document.getElementById('mt-estado').textContent = 'Orden copiada. Pégala en Cowork, en la app de Claude, para que lo haga todo él solo. También se ha abierto claude.ai por si la quieres ahí.';
 });
 
 let guardado = null; try { guardado = localStorage.getItem('nicho'); const gz = localStorage.getItem('zona'); if (gz) zona = ZONAS.find(z => z.id === gz) || zona; } catch(e){}
