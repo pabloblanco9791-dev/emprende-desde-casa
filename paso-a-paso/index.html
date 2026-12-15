@@ -34,6 +34,7 @@
     --ancho:1240px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
   html{scroll-behavior:smooth;scroll-padding-top:120px}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{font-family:"Open Sauce One",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--papel);color:var(--tinta);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -307,6 +308,45 @@
   @keyframes desliza{0%,25%{transform:translateX(30%)}33%,58%{transform:translateX(-80%)}66%,92%{transform:translateX(-190%)}100%{transform:translateX(30%)}}
   @media (prefers-reduced-motion:reduce){.esc *{animation:none!important}.esc.antes div:last-child{clip-path:inset(0 0 0 50%)}}
 
+  /* VER EN GRANDE */
+  .estilo .med .grande{position:absolute;right:10px;bottom:10px;z-index:3;font:inherit;font-size:.8rem;font-weight:700;background:var(--lima);color:var(--tinta);border:0;border-radius:999px;padding:6px 12px;cursor:pointer}
+  .estilo .med:has(video){cursor:zoom-in}
+  .sub-r{color:#c9d8cf;margin:-8px 0 18px}
+  .filtro-r{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+  .filtro-r button{font:inherit;font-size:.92rem;font-weight:600;color:#fff;background:var(--tinta-3);border:1.5px solid transparent;border-radius:999px;padding:7px 14px;cursor:pointer}
+  .filtro-r button[aria-pressed="true"]{background:var(--lima);color:var(--tinta)}
+  .reales{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:1000px){.reales{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.reales{grid-template-columns:1fr}}
+  .real{font:inherit;text-align:left;color:#fff;background:var(--tinta-2);border:1.5px solid var(--tinta-3);border-radius:16px;padding:0;cursor:pointer;overflow:hidden;display:flex;flex-direction:column}
+  .real:hover{border-color:var(--lima)}
+  .real[hidden]{display:none}
+  .real .mini{position:relative;aspect-ratio:16/10;background:#0b1512 center/cover no-repeat;display:grid;place-items:center}
+  .real .mini.tt{background:linear-gradient(135deg,#25f4ee22,#0b1512 45%,#fe2c5533)}
+  .real .mini .tipo-m{position:absolute;left:12px;bottom:10px;font-size:.8rem;font-weight:700;color:#fff;text-shadow:0 1px 6px #000}
+  .real .mini::after{content:"";width:54px;height:54px;border-radius:50%;background:rgba(200,240,106,.95) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5.5v13l11-6.5z' fill='%23142a24'/%3E%3C/svg%3E") 55% 50%/24px no-repeat}
+  .real .mini .vis-n{position:absolute;left:10px;top:10px;background:rgba(10,22,18,.8);border-radius:999px;padding:4px 10px;font-size:.8rem;font-weight:800;color:var(--lima)}
+  .real .mini .plat{position:absolute;right:10px;top:10px;background:rgba(10,22,18,.8);border-radius:999px;padding:4px 10px;font-size:.74rem;font-weight:700}
+  .real .txt-r{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .real b{font-size:1.02rem;line-height:1.25}
+  .real span.d{font-size:.86rem;color:#c9d8cf;line-height:1.4}
+  .real .tags{padding-top:4px}
+  dialog#visor{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh}
+  dialog#visor::backdrop{background:rgba(6,14,11,.92)}
+  .visor-in{position:relative;height:100%;display:grid;grid-template-columns:auto minmax(280px,440px);gap:36px;align-items:center;justify-content:center;padding:3vh 4vw}
+  @media(max-width:860px){.visor-in{grid-template-columns:1fr;overflow:auto;align-items:start}}
+  .visor-video{height:92vh;aspect-ratio:9/16;max-width:100%;border-radius:18px;overflow:hidden;background:#000}
+  @media(max-width:860px){.visor-video{height:auto;width:100%}}
+  .visor-video video,.visor-video iframe{width:100%;height:100%;border:0;display:block;object-fit:contain;background:#000}
+  .visor-info{color:#fff}
+  .visor-info h3{font-size:2rem;letter-spacing:-.03em;margin-top:10px}
+  .visor-info h4{font-size:1rem;color:var(--lima);margin-top:20px}
+  .visor-info p{color:#dbe6df;font-size:1.05rem;margin-top:4px}
+  .visor-meta{color:#9fb3a8!important;font-size:.95rem!important}
+  .visor-info .btn{margin-top:22px;color:#fff}
+  .cerrar{position:absolute;top:18px;right:22px;width:48px;height:48px;border-radius:50%;border:0;background:var(--tinta-3);color:#fff;font-size:1.3rem;cursor:pointer}
+  .cerrar:hover{background:var(--lima);color:var(--tinta)}
+
   /* GANCHOS */
   .ganchos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   @media(max-width:860px){.ganchos{grid-template-columns:1fr}}
@@ -340,6 +380,32 @@
   .metrica b{display:block;font-size:2rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--prado)}
   .metrica h4{font-size:1.05rem;margin-top:10px}
   .metrica p{font-size:.92rem;color:var(--pizarra)}
+
+  /* MÓNTAMELO TODO */
+  .montaje-todo{background:var(--tinta);color:#fff;border-radius:22px;padding:34px;display:grid;gap:24px}
+  .mt-cab h3{font-size:clamp(2rem,3.6vw,2.8rem);letter-spacing:-.035em;color:var(--lima)}
+  .mt-cab p{color:#c9d8cf;margin-top:10px;font-size:1.08rem;max-width:70ch}
+  .mt-sel{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:980px){.mt-sel{grid-template-columns:1fr 1fr}}
+  .mt-dato{background:var(--tinta-2);border:1.5px solid var(--tinta-3);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+  .mt-dato.ancho{grid-column:1/-1}
+  .mt-dato>span,.mt-dato legend,.mt-dato>label{font-size:.84rem;color:#9fb3a8;font-weight:600;padding:0}
+  .mt-dato legend{float:left;width:100%;margin-bottom:6px}
+  .mt-dato b{font-size:1.15rem;color:#fff}
+  .mt-dato a{font-size:.85rem;color:var(--lima)}
+  .mt-dato fieldset,.mt-dato{margin:0}
+  fieldset.mt-dato label{display:flex;gap:8px;align-items:center;font-size:.98rem;color:#fff;cursor:pointer}
+  .mt-dato input[type=radio],.mt-dato input[type=checkbox]{accent-color:#c8f06a;width:18px;height:18px}
+  .pres{display:flex;align-items:center;gap:8px;font-size:1.15rem;font-weight:700}
+  .pres input{font:inherit;width:90px;background:var(--tinta-3);color:#fff;border:0;border-radius:8px;padding:6px 10px}
+  .mt-estilos{display:flex;flex-wrap:wrap;gap:8px 18px;clear:both}
+  .mt-acc{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .grande-btn{background:var(--lima);color:var(--tinta);font-size:1.25rem;padding:18px 30px;border-radius:14px}
+  .grande-btn:hover{background:#b6e04f;color:var(--tinta)}
+  .mt-estado{color:var(--lima);font-weight:600;max-width:none}
+  .mt-nota{font-size:.92rem;color:#9fb3a8;max-width:none}
+  .mt-nota b{color:#fff}
+  #mt-prompt .txt{max-height:340px;overflow:auto}
 
   /* DEMO EN DIRECTO */
   .directo{background:var(--lima);color:var(--tinta)}
@@ -648,16 +714,16 @@ Pide tu cita aquí</div>
         <div class="cuerpo"><h4>Hablando a cámara</h4><p>Tú, el móvil y una idea por vídeo. Subtítulos grandes. Es lo que más confianza da.</p><div class="tags"><span class="tag mar">Marca</span><span class="tag ven">Vende</span></div></div>
       </article>
       <article class="estilo">
-        <div class="med"><span class="sobre">Sin mostrarte</span><video src="../ideas/v/la-lata.mp4" poster="../ideas/v/la-lata.jpg" muted loop playsinline preload="none" data-auto></video></div>
+        <div class="med"><span class="sobre">Sin mostrarte</span><video src="../ideas/v/la-lata.mp4" poster="../ideas/v/la-lata.jpg" muted loop playsinline preload="none" data-auto></video><button type="button" class="grande" data-ver-local>Ver en grande</button></div>
         <div class="cuerpo"><h4>Motion graphics con código</h4><p>Textos, gráficos y cifras que se mueven, hechos por Claude con código. Así son mis reels.</p><div class="tags"><span class="tag vir">Viraliza</span><span class="tag mar">Marca</span></div></div>
       </article>
       <article class="estilo">
-        <div class="med"><span class="sobre">Sin mostrarte</span><video src="../ideas/v/mudanzas-mayores.mp4" poster="../ideas/v/mudanzas-mayores.jpg" muted loop playsinline preload="none" data-auto></video></div>
+        <div class="med"><span class="sobre">Sin mostrarte</span><video src="../ideas/v/mudanzas-mayores.mp4" poster="../ideas/v/mudanzas-mayores.jpg" muted loop playsinline preload="none" data-auto></video><button type="button" class="grande" data-ver-local>Ver en grande</button></div>
         <div class="cuerpo"><h4>Casos de éxito: ya funciona fuera</h4><p>Un negocio real con sus cifras y por qué aquí aún no existe. Engancha porque es una historia.</p><div class="tags"><span class="tag vir">Viraliza</span><span class="tag mar">Marca</span></div></div>
       </article>
       <article class="estilo">
-        <div class="med"><span class="sobre">Con IA</span><img src="../img/ia/pablo-emprendedor-2.jpg" alt="Imagen de Pablo creada con inteligencia artificial" loading="lazy"></div>
-        <div class="cuerpo"><h4>Imágenes y vídeo con IA</h4><p>Escenas, productos o tu propia cara en sitios donde no has estado. Ideal para anuncios y portadas.</p><div class="tags"><span class="tag vir">Viraliza</span><span class="tag ven">Vende</span></div></div>
+        <div class="med"><span class="sobre">Sin mostrarte</span><div class="esc pantalla" aria-hidden="true"><div class="ventana"><b>Cómo pedir cita en 1 minuto</b><i></i><i></i><i></i></div><span class="puntero"></span></div></div>
+        <div class="cuerpo"><h4>Tutorial grabando la pantalla</h4><p>Enseñas cómo se hace algo paso a paso en el móvil o el ordenador. Tu voz y tu pantalla, nada más.</p><div class="tags"><span class="tag mar">Marca</span><span class="tag ven">Vende</span></div></div>
       </article>
       <article class="estilo">
         <div class="med"><span class="sobre">Sin mostrarte</span><div class="esc manos" aria-hidden="true"><div class="caja-p">Tu producto</div><div class="rotulo">Así funciona</div></div></div>
@@ -676,6 +742,11 @@ Pide tu cita aquí</div>
         <div class="cuerpo"><h4>Carruseles</h4><p>Consejos en 5 a 8 imágenes. Se guardan y se comparten, y Claude te los escribe en un minuto.</p><div class="tags"><span class="tag mar">Marca</span><span class="tag vir">Viraliza</span></div></div>
       </article>
     </div>
+
+    <h3 class="bloque" id="reales-titulo">Vídeos reales que han funcionado</h3>
+    <p class="sub-r">Ejemplos con millones de visitas. Toca uno para verlo en grande, con sonido, y copiar la fórmula.</p>
+    <div class="filtro-r" role="group" aria-label="Filtrar vídeos" id="filtro-r"></div>
+    <div class="reales" id="reales"></div>
 
     <h3 class="bloque">Qué hace que un vídeo se vea</h3>
     <div class="segundos">
@@ -783,6 +854,36 @@ Pide tu cita aquí</div>
       </div>
     </div>
 
+    <div class="montaje-todo" id="montaje-todo">
+      <div class="mt-cab">
+        <h3>Móntamelo todo, Claude</h3>
+        <p>Con lo que habéis elegido en esta página, Claude toma el ordenador y lo hace todo de principio a fin: números, marca, web, redes, vídeos, anuncios y lista de empresas. Solo para cuando hace falta una contraseña o pagar.</p>
+      </div>
+      <div class="mt-sel">
+        <div class="mt-dato"><span>Nicho</span><b id="mt-nicho">Clínicas dentales</b><a href="#nichos">Cambiar</a></div>
+        <div class="mt-dato"><span>Clientes en</span><b id="mt-zona">Asturias</b><a href="#nichos">Cambiar</a></div>
+        <fieldset class="mt-dato"><legend>Cómo cobras</legend>
+          <label><input type="radio" name="cobro" value="leads" checked> Vender contactos</label>
+          <label><input type="radio" name="cobro" value="exito"> A éxito, comisión</label>
+          <label><input type="radio" name="cobro" value="mixto"> Las dos</label>
+        </fieldset>
+        <div class="mt-dato"><label for="mt-pres">Anuncios al día</label><span class="pres"><input type="number" id="mt-pres" min="5" max="200" step="5" value="10"> €</span></div>
+        <fieldset class="mt-dato ancho"><legend>Estilos de vídeo</legend><div id="mt-estilos" class="mt-estilos"></div></fieldset>
+      </div>
+      <div class="mt-acc">
+        <button type="button" class="btn grande-btn" id="mt-boton">Móntamelo todo, Claude</button>
+        <button type="button" class="btn borde" id="mt-ver">Ver la orden completa</button>
+        <p class="mt-estado" id="mt-estado" aria-live="polite"></p>
+      </div>
+      <div class="prompt" id="mt-prompt" data-prompt hidden>
+        <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>La orden completa</b><i>Se copia sola al pulsar el botón</i></div>
+        <p class="txt" id="mt-texto"></p>
+        <button type="button" class="copiar">Copiar</button>
+      </div>
+      <p class="mt-nota"><b>Para que Claude use el escritorio</b> (abrir Instagram, Meta o la web), pega la orden en la app de Claude para ordenador con Cowork y el uso del ordenador activados, y dale permiso cuando te lo pida. En claude.ai en el navegador hace todo lo demás: textos, marca, web y guiones.</p>
+    </div>
+
+    <h3 class="bloque" style="margin-top:56px">O paso a paso, orden a orden</h3>
     <ol class="cadena">
       <li><div><h4>La idea y los números</h4>
         <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden 1</b><i>Plan</i></div>
@@ -815,6 +916,24 @@ Pide tu cita aquí</div>
 
 </main>
 
+
+<dialog id="visor" aria-label="Vídeo en grande">
+  <div class="visor-in">
+    <div class="visor-video" id="visor-video"></div>
+    <div class="visor-info">
+      <span class="etq" id="visor-tipo"></span>
+      <h3 id="visor-tit"></h3>
+      <p class="visor-meta" id="visor-meta"></p>
+      <h4>Por qué funciona</h4>
+      <p id="visor-por"></p>
+      <h4>Cómo copiarlo</h4>
+      <p id="visor-como"></p>
+      <a id="visor-link" class="btn borde" target="_blank" rel="noopener" hidden>Abrir en la red social</a>
+    </div>
+    <button type="button" class="cerrar" id="visor-cerrar" aria-label="Cerrar">✕</button>
+  </div>
+</dialog>
+
 <footer>
   <div class="wrap">© 2026 Pablo Blanco. Contacto: <a href="mailto:hola@pablinblanco.com">hola@pablinblanco.com</a></div>
 </footer>
@@ -836,14 +955,14 @@ const NICHOS = [
 ];
 
 const ZONAS = [
-  {id:"ast", nombre:"Asturias", corto:"Asturias", user:"asturias", ciudades:"Oviedo, Gijón y Avilés", ciudad:"Oviedo", emo:"🏔️"},
-  {id:"esp", nombre:"toda España", corto:"España", user:"espana", ciudades:"Madrid, Barcelona y Valencia", ciudad:"Madrid", emo:"🇪🇸"},
-  {id:"mex", nombre:"México", corto:"México", user:"mexico", ciudades:"Ciudad de México, Guadalajara y Monterrey", ciudad:"Ciudad de México", emo:"🇲🇽"},
-  {id:"col", nombre:"Colombia", corto:"Colombia", user:"colombia", ciudades:"Bogotá, Medellín y Cali", ciudad:"Bogotá", emo:"🇨🇴"},
-  {id:"arg", nombre:"Argentina", corto:"Argentina", user:"argentina", ciudades:"Buenos Aires, Córdoba y Rosario", ciudad:"Buenos Aires", emo:"🇦🇷"},
-  {id:"usa", nombre:"Estados Unidos (público hispano)", corto:"Miami", user:"miami", ciudades:"Miami, Houston y Los Ángeles", ciudad:"Miami", emo:"🇺🇸"},
-  {id:"uk", nombre:"Reino Unido", corto:"London", user:"london", ciudades:"Londres, Mánchester y Birmingham", ciudad:"Londres", emo:"🇬🇧"},
-  {id:"che", nombre:"Suiza", corto:"Suiza", user:"suiza", ciudades:"Zúrich, Ginebra y Basilea", ciudad:"Zúrich", emo:"🇨🇭"}
+  {id:"ast", idioma:"español", nombre:"Asturias", corto:"Asturias", user:"asturias", ciudades:"Oviedo, Gijón y Avilés", ciudad:"Oviedo", emo:"🏔️"},
+  {id:"esp", idioma:"español", nombre:"toda España", corto:"España", user:"espana", ciudades:"Madrid, Barcelona y Valencia", ciudad:"Madrid", emo:"🇪🇸"},
+  {id:"mex", idioma:"español de México", nombre:"México", corto:"México", user:"mexico", ciudades:"Ciudad de México, Guadalajara y Monterrey", ciudad:"Ciudad de México", emo:"🇲🇽"},
+  {id:"col", idioma:"español de Colombia", nombre:"Colombia", corto:"Colombia", user:"colombia", ciudades:"Bogotá, Medellín y Cali", ciudad:"Bogotá", emo:"🇨🇴"},
+  {id:"arg", idioma:"español de Argentina", nombre:"Argentina", corto:"Argentina", user:"argentina", ciudades:"Buenos Aires, Córdoba y Rosario", ciudad:"Buenos Aires", emo:"🇦🇷"},
+  {id:"usa", idioma:"español (público hispano de EE. UU.)", nombre:"Estados Unidos (público hispano)", corto:"Miami", user:"miami", ciudades:"Miami, Houston y Los Ángeles", ciudad:"Miami", emo:"🇺🇸"},
+  {id:"uk", idioma:"inglés", nombre:"Reino Unido", corto:"London", user:"london", ciudades:"Londres, Mánchester y Birmingham", ciudad:"Londres", emo:"🇬🇧"},
+  {id:"che", idioma:"alemán y francés", nombre:"Suiza", corto:"Suiza", user:"suiza", ciudades:"Zúrich, Ginebra y Basilea", ciudad:"Zúrich", emo:"🇨🇭"}
 ];
 let zona = ZONAS[0];
 let actual = NICHOS[0];
@@ -885,6 +1004,7 @@ function aplicar(n, desplazar){
   const m = document.getElementById('montaje');
   m.classList.remove('cambia'); void m.offsetWidth; m.classList.add('cambia');
   try{ localStorage.setItem('nicho', n.id) }catch(e){}
+  if (typeof pintaOrden === 'function') pintaOrden();
   if (desplazar) document.getElementById('nichos').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
 }
 lista.addEventListener('click', e => {
@@ -939,8 +1059,117 @@ document.querySelectorAll('video[data-auto]').forEach(v => {
   obs.observe(v);
 });
 
+
+/* VISOR EN GRANDE */
+const visor = document.getElementById('visor');
+function abrirVisor({tipo, tit, meta, por, como, src, embed, link}){
+  const caja = document.getElementById('visor-video');
+  caja.innerHTML = src ? `<video src="${src}" controls autoplay playsinline></video>` : `<iframe src="${embed}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen title="${tit}"></iframe>`;
+  document.getElementById('visor-tipo').textContent = tipo || '';
+  document.getElementById('visor-tit').textContent = tit || '';
+  document.getElementById('visor-meta').textContent = meta || '';
+  document.getElementById('visor-por').textContent = por || '';
+  document.getElementById('visor-como').textContent = como || '';
+  const a = document.getElementById('visor-link');
+  if (link){ a.href = link; a.hidden = false; } else a.hidden = true;
+  visor.showModal();
+}
+function cerrarVisor(){ visor.close(); }
+visor.addEventListener('close', () => { document.getElementById('visor-video').innerHTML = ''; });
+document.getElementById('visor-cerrar').addEventListener('click', cerrarVisor);
+visor.addEventListener('click', e => { if (e.target === visor || e.target.classList.contains('visor-in')) cerrarVisor(); });
+document.querySelectorAll('.estilo .med').forEach(med => {
+  const v = med.querySelector('video'); if (!v) return;
+  med.addEventListener('click', () => {
+    const art = med.closest('.estilo');
+    abrirVisor({tipo: med.querySelector('.sobre').textContent, tit: art.querySelector('h4').textContent, meta: 'Reel de @pablinblanco', por: art.querySelector('.cuerpo p').textContent, como: 'Pídele a Claude el guion y que lo anime con código, con un cambio en pantalla cada segundo y medio.', src: v.getAttribute('src')});
+  });
+});
+
+/* VÍDEOS REALES */
+const REALES = [{"tipo": "Con tu cara", "plat": "YouTube", "id": "6KWLaV_6O1s", "url": "https://www.youtube.com/shorts/6KWLaV_6O1s", "quien": "Arturo Elías Ayub", "vistas": "2,4 M de visitas", "tit": "Un consejo de negocio en menos de un minuto", "tags": ["Marca", "Vende"], "por": "Un empresario da un consejo concreto mirando a cámara: autoridad y una sola idea práctica.", "como": "Elige un consejo de tu sector que la gente no sepa. Dilo en 30 segundos, mirando a cámara, con subtítulos grandes.", "mini": "https://i.ytimg.com/vi/6KWLaV_6O1s/hqdefault.jpg"}, {"tipo": "Con tu cara", "plat": "YouTube", "id": "iaWNw70sOfo", "url": "https://www.youtube.com/shorts/iaWNw70sOfo", "quien": "Carlos Muñoz", "vistas": "2,3 M de visitas", "tit": "Así consigues más clientes", "tags": ["Marca", "Vende"], "por": "Promete un resultado en el título y lo explica sin adornos, a cámara.", "como": "Empieza con el resultado que quiere tu cliente («así consigues…») y explica el truco en 3 pasos.", "mini": "https://i.ytimg.com/vi/iaWNw70sOfo/hqdefault.jpg"}, {"tipo": "Sin mostrarte", "plat": "YouTube", "id": "86NHFK1RAJ0", "url": "https://www.youtube.com/shorts/86NHFK1RAJ0", "quien": "Zach Choi", "vistas": "19,9 M de visitas", "tit": "Solo manos, comida y sonido", "tags": ["Viraliza"], "por": "No sale nadie: manos, producto y un sonido muy cercano. La pregunta final invita a comentar.", "como": "Graba desde arriba tus manos usando tu producto, con el sonido real bien alto, y termina con una pregunta.", "mini": "https://i.ytimg.com/vi/86NHFK1RAJ0/hqdefault.jpg"}, {"tipo": "Sin mostrarte", "plat": "YouTube", "id": "48BnYG54694", "url": "https://www.youtube.com/shorts/48BnYG54694", "quien": "Ben Lionel Scott", "vistas": "4,1 M de visitas", "tit": "Voz en off sobre imágenes de archivo", "tags": ["Viraliza", "Marca"], "por": "Un discurso potente en off sobre clips de archivo. Se hace sin cámara.", "como": "Escribe con Claude un texto de 30 segundos, ponle voz (la tuya o con IA) y móntalo sobre vídeos de stock.", "mini": "https://i.ytimg.com/vi/48BnYG54694/hqdefault.jpg"}, {"tipo": "UGC y anuncios", "plat": "TikTok", "id": "7000063093287980293", "url": "https://www.tiktok.com/@yoleendadong/video/7000063093287980293", "quien": "@yoleendadong", "vistas": "2,5 M de visitas", "tit": "Anuncio hecho por una creadora (gafas)", "tags": ["Vende"], "por": "Parece un vídeo normal de una creadora, pero es un anuncio pagado: enseña el producto en acción con un reto.", "como": "Pide a un cliente o a un creador pequeño que grabe con su móvil cómo usa el producto. Úsalo como anuncio.", "mini": ""}, {"tipo": "UGC y anuncios", "plat": "YouTube", "id": "WnsGmd33Je0", "url": "https://www.youtube.com/shorts/WnsGmd33Je0", "quien": "Lea Felicitas", "vistas": "19 M de visitas", "tit": "Abrir el paquete y probarlo", "tags": ["Vende", "Viraliza"], "por": "Unboxing: abrir, enseñar y probar, con sonido cercano y la marca etiquetada.", "como": "Graba la llegada de tu producto o del de tu cliente: abrir la caja, enseñarlo y probarlo, sin hablar casi.", "mini": "https://i.ytimg.com/vi/WnsGmd33Je0/hqdefault.jpg"}, {"tipo": "Antes y después", "plat": "TikTok", "id": "7231115920725265691", "url": "https://www.tiktok.com/@timthelawnmowerman/video/7231115920725265691", "quien": "@timthelawnmowerman", "vistas": "11 M de visitas", "tit": "Corta gratis un jardín abandonado", "tags": ["Viraliza", "Marca"], "por": "El cambio de antes a después es enorme y hay una historia detrás: ayuda a un vecino.", "como": "Si das un servicio (limpieza, reformas, estética), graba el antes, acelera el proceso y enseña el después.", "mini": ""}, {"tipo": "Antes y después", "plat": "TikTok", "id": "6976426590603382022", "url": "https://www.tiktok.com/@tera.nelli/video/6976426590603382022", "quien": "@tera.nelli", "vistas": "18,2 M de visitas", "tit": "El suelo «limpio» que sale negro", "tags": ["Viraliza", "Vende"], "por": "Una limpiadora profesional demuestra algo que sorprende y crea debate en los comentarios.", "como": "Enseña algo de tu sector que la gente cree que hace bien y no: la sorpresa hace que lo compartan.", "mini": ""}, {"tipo": "Tu negocio por dentro", "plat": "TikTok", "id": "7148395478248459526", "url": "https://www.tiktok.com/@pinatas_gama/video/7148395478248459526", "quien": "Piñatas Gama", "vistas": "11,3 M de visitas", "tit": "El dueño cuenta lo que le pasó con un cliente", "tags": ["Viraliza", "Marca"], "por": "Una historia real del negocio, contada por el dueño, que termina con «¿tú qué harías?».", "como": "Cuenta una anécdota con un cliente en 30 segundos y termina con una pregunta para que comenten.", "mini": ""}, {"tipo": "Tu negocio por dentro", "plat": "TikTok", "id": "7271061560641080581", "url": "https://www.tiktok.com/@las_fresu_kiss/video/7271061560641080581", "quien": "Fresu Kiss", "vistas": "2,2 M de visitas", "tit": "Un puesto de fresas con humor", "tags": ["Viraliza", "Vende"], "por": "Un negocio local pequeño que usa humor y frases pegadizas para vender un producto sencillo.", "como": "Graba tu negocio con una frase graciosa en pantalla que la gente quiera mandar a un amigo.", "mini": ""}, {"tipo": "En la calle", "plat": "YouTube", "id": "YEdsPqZpaqs", "url": "https://www.youtube.com/shorts/YEdsPqZpaqs", "quien": "Trivialeando", "vistas": "48,4 M de visitas", "tit": "Preguntas a gente por la calle", "tags": ["Viraliza"], "por": "Quien lo ve juega a acertar la respuesta, así que lo ve hasta el final.", "como": "Sal a la calle con una pregunta de tu sector («¿cuánto crees que cuesta un implante?») y graba las respuestas.", "mini": "https://i.ytimg.com/vi/YEdsPqZpaqs/hqdefault.jpg"}, {"tipo": "En la calle", "plat": "YouTube", "id": "_OMFlJjUAuI", "url": "https://www.youtube.com/shorts/_OMFlJjUAuI", "quien": "Carlos Qué Opinan", "vistas": "1,2 M de visitas", "tit": "¿A qué te dedicas?", "tags": ["Viraliza", "Marca"], "por": "Pregunta sencilla a desconocidos; el giro llega con una respuesta inesperada.", "como": "Pregunta a desconocidos a qué se dedican o cuánto ganan: la curiosidad hace el resto.", "mini": "https://i.ytimg.com/vi/_OMFlJjUAuI/hqdefault.jpg"}, {"tipo": "Animación e IA", "plat": "YouTube", "id": "2ll9ClpJ3x8", "url": "https://www.youtube.com/shorts/2ll9ClpJ3x8", "quien": "Zack D. Films", "vistas": "18 M de visitas", "tit": "Animación que explica algo curioso", "tags": ["Viraliza"], "por": "Una pregunta curiosa y una animación que la explica en segundos. Sin cara.", "como": "Pide a Claude una curiosidad de tu sector y que te la anime con código o con IA.", "mini": "https://i.ytimg.com/vi/2ll9ClpJ3x8/hqdefault.jpg"}, {"tipo": "Animación e IA", "plat": "TikTok", "id": "7531584773500751118", "url": "https://www.tiktok.com/@rachelthecatlovers/video/7531584773500751118", "quien": "@rachelthecatlovers", "vistas": "244,8 M de visitas", "tit": "Vídeo hecho con IA que parece real", "tags": ["Viraliza"], "por": "Imita una cámara de seguridad: parece real y por eso se comparte tanto. Está hecho con IA.", "como": "Crea con IA una escena imposible pero creíble relacionada con tu producto. Avisa de que es IA.", "mini": ""}, {"tipo": "Clientes y testimonios", "plat": "TikTok", "id": "7301724587488759070", "url": "https://www.tiktok.com/@danimarielettering/video/7301724587488759070", "quien": "@danimarielettering", "vistas": "99 M de visitas", "tit": "Su coche se quemó y el vaso seguía con hielo", "tags": ["Vende", "Viraliza"], "por": "Una clienta enseña una prueba real del producto, sin guion. Vale más que cualquier anuncio.", "como": "Pide a tus clientes que te manden vídeos usando lo que compraron y compártelos.", "mini": ""}, {"tipo": "Clientes y testimonios", "plat": "TikTok", "id": "7302186682831392043", "url": "https://www.tiktok.com/@stanleybrand/video/7302186682831392043", "quien": "Stanley", "vistas": "72,3 M de visitas", "tit": "La marca responde y le regala un coche", "tags": ["Marca", "Viraliza"], "por": "La marca contesta al vídeo de la clienta y convierte su testimonio en campaña.", "como": "Cuando un cliente hable bien de ti, contéstale en vídeo: es contenido gratis y la gente lo agradece.", "mini": ""}, {"tipo": "Clientes y testimonios", "plat": "TikTok", "id": "6926599434897771781", "url": "https://www.tiktok.com/@thebentist/video/6926599434897771781", "quien": "The Bentist (ortodoncista)", "vistas": "27,2 M de visitas", "tit": "Un ortodoncista prueba un cepillo «milagro»", "tags": ["Marca", "Vende"], "por": "Un profesional de clínica usa humor y su autoridad para opinar sobre algo que todo el mundo ha visto.", "como": "Si trabajas con una clínica, que el profesional opine con humor sobre mitos o productos de moda.", "mini": ""}, {"tipo": "Clientes y testimonios", "plat": "TikTok", "id": "7287030170114886918", "url": "https://www.tiktok.com/@floreselpatron/video/7287030170114886918", "quien": "Flores El Patrón", "vistas": "2,7 M de visitas", "tit": "La reacción de quien recibe el ramo", "tags": ["Vende", "Marca"], "por": "Una floristería graba la emoción real de quien recibe el pedido: vende sin decir nada.", "como": "Graba (con permiso) la reacción del cliente al recibir tu servicio o producto.", "mini": ""}];
+function embedDe(r){
+  if (r.plat === 'TikTok') return `https://www.tiktok.com/player/v1/${r.id}?autoplay=1&music_info=1&description=1&rel=0`;
+  if (r.plat === 'YouTube') return `https://www.youtube.com/embed/${r.id}?autoplay=1&rel=0`;
+  return r.url;
+}
+function pintaReales(){
+  const cont = document.getElementById('reales');
+  const tipos = ['Todos', ...new Set(REALES.map(r => r.tipo))];
+  document.getElementById('filtro-r').innerHTML = tipos.map((t,i) => `<button type="button" aria-pressed="${i===0}" data-t="${t}">${t}</button>`).join('');
+  cont.innerHTML = REALES.map((r,i) => `
+    <button type="button" class="real" data-i="${i}" data-t="${r.tipo}">
+      <span class="mini ${r.mini ? '' : 'tt'}" style="${r.mini ? `background-image:url('${r.mini}')` : ''}"><span class="tipo-m">${r.tipo}</span><span class="vis-n">${r.vistas}</span><span class="plat">${r.plat}</span></span>
+      <span class="txt-r"><b>${r.tit}</b><span class="d">${r.quien}</span><span class="tags">${r.tags.map(t => `<span class="tag ${t==='Viraliza'?'vir':t==='Vende'?'ven':'mar'}">${t}</span>`).join('')}</span></span>
+    </button>`).join('');
+}
+document.getElementById('filtro-r').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filtro-r button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.real').forEach(c => c.hidden = !(b.dataset.t === 'Todos' || c.dataset.t === b.dataset.t));
+});
+document.getElementById('reales').addEventListener('click', e => {
+  const c = e.target.closest('.real'); if (!c) return;
+  const r = REALES[+c.dataset.i];
+  abrirVisor({tipo: r.tipo, tit: r.tit, meta: `${r.quien} · ${r.vistas} en ${r.plat}`, por: r.por, como: r.como, embed: embedDe(r), link: r.url});
+});
+pintaReales();
+
+/* MÓNTAMELO TODO */
+const ESTILOS = [...document.querySelectorAll('.estilo h4')].map(h => h.textContent);
+document.getElementById('mt-estilos').innerHTML = ESTILOS.map((e,i) => `<label><input type="checkbox" value="${e}" ${i<3?'checked':''}> ${e}</label>`).join('');
+const COBRO = {
+  leads: ['vendiendo cada contacto (lead) a un precio fijo', 'pagarme un precio fijo por cada persona interesada que les mande', 'por contacto: precio por lead, qué cuenta como contacto válido y cuándo se paga'],
+  exito: ['a éxito, como comisionista: un porcentaje de cada venta que venga de mis contactos', 'pagarme solo una comisión cuando uno de mis contactos se haga cliente, sin riesgo para ellos', 'de comisión: porcentaje, cómo sabemos qué cliente es mío, cómo me informan de las ventas, pagos a plazos y cuándo me pagan'],
+  mixto: ['un precio bajo por contacto más una comisión por cada venta', 'un precio bajo por contacto y una comisión cuando se cierre la venta', 'mixto: precio por contacto, porcentaje por venta, cómo me informan de las ventas y cuándo me pagan']
+};
+function ordenTotal(){
+  const cobro = COBRO[document.querySelector('input[name=cobro]:checked').value];
+  const pres = document.getElementById('mt-pres').value || 10;
+  const est = [...document.querySelectorAll('#mt-estilos input:checked')].map(i => i.value.toLowerCase());
+  const nicho = actual.nombre.toLowerCase();
+  return `Eres mi socio para montar desde cero un negocio de marca blanca: conseguir clientes para otras empresas con mi propia marca. Toma el control de mi ordenador y hazlo todo tú, de principio a fin. Yo solo intervengo cuando me lo pidas.
+
+MIS DATOS
+- Nicho: ${nicho} (sobre todo ${actual.serv})
+- Dónde busco clientes: ${zona.nombre} (${zona.ciudades})
+- Idioma de la marca y los anuncios: ${zona.idioma}
+- Cómo cobro a las empresas: ${cobro[0]}
+- Estilos de vídeo: ${est.length ? est.join(', ') : 'elígelos tú'}
+- Presupuesto de anuncios: ${pres} € al día
+
+HAZLO EN ESTE ORDEN y enséñame el resultado de cada paso antes de pasar al siguiente:
+1. Números: ticket medio del cliente, cuánto vale un cliente nuevo para la empresa, cuánto puedo cobrar con mi forma de cobro, coste estimado por contacto con anuncios en ${zona.nombre} y cuánto ganaría al mes con ${pres} € al día. En una tabla y siendo realista.
+2. Marca: 5 nombres con usuario libre en Instagram y TikTok y dominio disponible; elige el mejor y explícame por qué. Colores, tipografía, logo en SVG, foto de perfil, biografía y portadas de destacadas.
+3. Web: una página con su logo y colores, preparada para móvil, con formulario (nombre, teléfono y qué le interesa) y botón de WhatsApp. Publícala gratis (por ejemplo en Netlify o GitHub Pages) y dame el enlace.
+4. Redes: abre Instagram y TikTok en el navegador y crea las cuentas profesionales con esa marca: nombre, foto, biografía y enlace a la web. Cuando haga falta una contraseña, un código o verificar la cuenta, para y pídemelo.
+5. Contenido: las 9 primeras publicaciones y 5 guiones de reel con los estilos elegidos. Crea al menos 3 vídeos verticales (animados con código o con IA) con sus portadas y déjalos publicados o programados.
+6. Anuncios: en el Administrador de anuncios de Meta, prepara una campaña de clientes potenciales con 3 anuncios distintos, formulario instantáneo de 3 preguntas, público en ${zona.nombre} y ${pres} € al día. Déjala en borrador: el método de pago y el botón de publicar los pulso yo.
+7. Empresas: lista de 20 ${nicho} en ${zona.ciudades} con web, Instagram, teléfono y reseñas. Marca las 5 mejores para empezar y escríbeme el WhatsApp para ofrecerles ${cobro[1]}.
+8. Acuerdo: redacta el acuerdo por escrito ${cobro[2]}.
+9. Seguimiento: una hoja de cálculo para apuntar cada día el gasto, clics, contactos, citas y ventas, con las reglas para apagar o subir cada anuncio.
+
+REGLAS
+- No escribas contraseñas, datos de tarjeta ni códigos de verificación: me los pides.
+- No pagues nada ni publiques anuncios sin que yo lo confirme.
+- En la publicidad no prometas resultados y cumple las normas del sector y del país.
+- Si algo no se puede hacer, dímelo y sigue con lo siguiente.`;
+}
+function pintaOrden(){ document.getElementById('mt-texto').textContent = ordenTotal(); document.getElementById('mt-nicho').textContent = actual.nombre; document.getElementById('mt-zona').textContent = zona.nombre; }
+document.getElementById('montaje-todo').addEventListener('change', pintaOrden);
+document.getElementById('mt-pres').addEventListener('input', pintaOrden);
+document.getElementById('mt-ver').addEventListener('click', () => { const p = document.getElementById('mt-prompt'); pintaOrden(); p.hidden = !p.hidden; });
+document.getElementById('mt-boton').addEventListener('click', async () => {
+  pintaOrden();
+  const t = ordenTotal();
+  try { await navigator.clipboard.writeText(t); } catch(e) {}
+  window.open('https://claude.ai/new?q=' + encodeURIComponent(t), '_blank', 'noopener');
+  document.getElementById('mt-estado').textContent = 'Orden copiada y Claude abierto en otra pestaña. Para que use el escritorio, pégala en la app de Claude para ordenador.';
+});
+
 let guardado = null; try { guardado = localStorage.getItem('nicho'); const gz = localStorage.getItem('zona'); if (gz) zona = ZONAS.find(z => z.id === gz) || zona; } catch(e){}
 aplicar(NICHOS.find(n => n.id === guardado) || NICHOS[0]);
+pintaOrden();
 </script>
 </body>
 </html>
