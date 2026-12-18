@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu plan de empresa con Claude · Emprende desde casa</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/logo-edc.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/400.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/600.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/700.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5.3.0/800.css" rel="stylesheet">
+<style>
+  :root{--papel:#fff;--niebla:#eef1ec;--tinta:#142a24;--tinta-2:#1d3a31;--tinta-3:#2c4a40;--pizarra:#55615b;--linea:#d6ddd6;--prado:#2f7d4f;--prado-osc:#24653f;--lima:#c8f06a;--crema:#f3efe4;--ancho:1240px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{font-family:"Open Sauce One",system-ui,-apple-system,sans-serif;background:var(--papel);color:var(--tinta);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+  p{max-width:66ch}
+  a{color:var(--prado)}
+  :focus-visible{outline:3px solid var(--prado);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--ancho);margin:0 auto;padding:0 28px}
+  nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
+  .logo{display:inline-flex;align-items:center;gap:10px;color:var(--tinta);text-decoration:none}.logo svg{width:38px;height:38px}.logo .lt{display:flex;flex-direction:column;line-height:1;gap:5px}.logo .lt b{font-weight:800;font-size:1.3rem;letter-spacing:-.035em}.logo .lt span{font-weight:700;font-size:.68rem;text-transform:uppercase;letter-spacing:.22em;color:var(--prado)}
+  nav .links{display:flex;gap:26px}
+  nav .links a{color:var(--pizarra);text-decoration:none;font-size:.95rem;font-weight:500}
+  nav .links a[aria-current]{color:var(--tinta)}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--prado);color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:700;border:0;font:inherit;cursor:pointer}
+  .btn:hover{background:var(--prado-osc);color:#fff}
+  .btn.claro{background:var(--lima);color:var(--tinta)}
+  .btn.borde{background:transparent;color:var(--tinta);border:1.5px solid var(--tinta)}
+  .btn small{font-weight:500;opacity:.8}
+  .hero{background:var(--crema);padding:48px 0 44px}
+  .hero h1{font-size:clamp(2.4rem,5vw,4.2rem);letter-spacing:-.04em;line-height:1;max-width:18ch}
+  .hero p{color:var(--pizarra);font-size:1.2rem;margin-top:16px;max-width:60ch}
+  .descargas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  section{padding:72px 0;border-top:1px solid var(--linea)}
+  section.oscuro{background:var(--tinta);color:#fff;border:0}
+  section.oscuro p{color:#c9d8cf}
+  .cab{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;margin-bottom:34px}
+  .cab .num{font-size:clamp(4rem,8vw,6.5rem);font-weight:800;letter-spacing:-.06em;line-height:.82;color:var(--prado)}
+  .oscuro .cab .num{color:var(--lima)}
+  .cab h2{font-size:clamp(2rem,3.8vw,3rem);letter-spacing:-.035em;max-width:26ch}
+  .cab .sub{color:var(--pizarra);font-size:1.12rem;margin-top:12px}
+  .oscuro .cab .sub{color:#c9d8cf}
+  .ruta{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .ruta li{background:var(--papel);border-radius:16px;padding:18px 20px}
+  .ruta b{display:block;font-size:1.1rem}
+  .ruta span{font-size:.92rem;color:var(--pizarra)}
+  .ruta i{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tinta);color:var(--lima);font-weight:800;margin-bottom:10px}
+  @media(max-width:860px){.ruta{grid-template-columns:1fr 1fr}}
+  .partes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:980px){.partes{grid-template-columns:1fr 1fr}}
+  .parte{background:var(--niebla);border-radius:14px;padding:16px 18px}
+  .parte b{display:block;font-size:1.02rem;line-height:1.25}
+  .parte span{display:block;font-size:.88rem;color:var(--pizarra);margin-top:6px;line-height:1.4}
+  .parte em{font-style:normal;display:inline-block;margin-top:8px;font-size:.78rem;font-weight:700;background:var(--lima);border-radius:999px;padding:2px 9px}
+  .prompt{position:relative;background:var(--tinta);color:#e9f1ec;border-radius:16px;padding:22px 22px 20px;margin-top:16px}
+  .oscuro .prompt{background:#0f201b;border:1px solid var(--tinta-3)}
+  .prompt .tp{display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-right:100px}
+  .prompt .av{width:26px;height:26px;border-radius:7px;background:#d97757;display:grid;place-items:center;flex:none}
+  .prompt .av svg{width:16px;height:16px}
+  .prompt .tp b{font-size:.98rem;color:#fff}
+  .prompt .tp i{font-style:normal;font-size:.84rem;color:#9fb3a8}
+  .prompt p.txt{font-size:1rem;line-height:1.6;white-space:pre-line;max-width:none;color:#e9f1ec}
+  .prompt .hueco{background:rgba(200,240,106,.18);color:var(--lima);border-radius:5px;padding:0 5px;font-weight:600}
+  .copiar{position:absolute;top:16px;right:16px;font:inherit;font-size:.85rem;font-weight:700;background:var(--tinta-3);color:#fff;border:0;border-radius:8px;padding:7px 14px;cursor:pointer}
+  .copiar.ok{background:var(--lima);color:var(--tinta)}
+  .prompts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .prompts .prompt{margin-top:0}
+  @media(max-width:860px){.prompts{grid-template-columns:1fr}.cab{grid-template-columns:1fr}}
+  .aviso{background:var(--crema);border-radius:14px;padding:18px 22px;margin-top:22px}
+  .aviso p{max-width:none;font-size:1rem}
+  .check{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}
+  @media(max-width:760px){.check{grid-template-columns:1fr}}
+  .check li{display:grid;grid-template-columns:30px 1fr;gap:10px;font-size:1rem}
+  .check li::before{content:"✓";width:26px;height:26px;border-radius:7px;background:var(--lima);color:var(--tinta);display:grid;place-items:center;font-weight:800}
+  footer{padding:32px 0;color:var(--pizarra);font-size:.9rem;border-top:1px solid var(--linea)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Inicio"><svg aria-hidden="true" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#2f7d4f"/><path d="M9 22.5 24 10l15 12.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="14" y="21" width="20" height="13" rx="2" fill="none" stroke="#fff" stroke-width="3.2"/><path d="M10 37.5h28" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path d="m21.5 25.2 5 2.8-5 2.8z" fill="#c8f06a"/></svg><span class="lt"><b>emprende</b><span>desde casa</span></span></a>
+    <div class="links"><a href="../paso-a-paso/">Paso a paso</a><a href="./" aria-current="page">Plan de empresa</a></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Tu plan de empresa, hecho con Claude en una hora</h1>
+    <p>Es la plantilla oficial de la Fundación Acción contra el Hambre. No la rellenas a mano: Claude te entrevista, escribe cada apartado con lo que has hecho esta semana y te devuelve el Word terminado.</p>
+    <div class="descargas">
+      <a class="btn claro" href="plantilla-plan-de-empresa.docx" download>Descargar la plantilla en Word <small>para rellenar</small></a>
+      <a class="btn borde" href="plantilla-plan-de-empresa.pdf" target="_blank" rel="noopener">Verla en PDF</a>
+    </div>
+    <ol class="ruta">
+      <li><i>1</i><b>Descarga la plantilla</b><span>El Word de arriba, a tu ordenador.</span></li>
+      <li><i>2</i><b>Súbela a Claude</b><span>Con el clip, en un chat nuevo.</span></li>
+      <li><i>3</i><b>Contesta su entrevista</b><span>Unas 12 preguntas sobre tu negocio.</span></li>
+      <li><i>4</i><b>Descarga tu plan</b><span>Revísalo y entrégalo en Word o PDF.</span></li>
+    </ol>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="cab"><span class="num">1</span><div><h2>Qué pide la plantilla</h2><p class="sub">Ocho bloques. Muchos ya los tienes de estos días: Claude solo los pasa a limpio.</p></div></div>
+    <div class="partes">
+      <div class="parte"><b>1. Resumen ejecutivo</b><span>Un folio con la tabla: problema, solución, mercado, competencia, ingresos y gastos.</span><em>Se hace al final</em></div>
+      <div class="parte"><b>2. La idea</b><span>Qué es, objetivos, ubicación, fecha de apertura y ODS.</span><em>Lo tienes del lunes</em></div>
+      <div class="parte"><b>3. Equipo</b><span>Quién eres, qué sabes hacer y por qué quieres emprender.</span><em>Lo tienes del lunes</em></div>
+      <div class="parte"><b>4. Marketing</b><span>Producto, mercado, clientela, competencia, ventas, precios y comunicación.</span><em>Lo tienes del miércoles</em></div>
+      <div class="parte"><b>5. Gastos e inversiones</b><span>Lo que necesitas para empezar, gastos fijos y variables y cómo lo pagas.</span><em>Claude lo calcula contigo</em></div>
+      <div class="parte"><b>6. Recursos humanos</b><span>Quién hace cada cosa y cómo os organizáis.</span></div>
+      <div class="parte"><b>7. Plan jurídico</b><span>Forma jurídica (casi siempre autónomo), trámites, seguros y gastos de alta.</span></div>
+      <div class="parte"><b>8. Económico financiero</b><span>Tesorería, cuenta de resultados y balance de los 3 primeros años.</span><em>Claude lo hace en Excel</em></div>
+    </div>
+    <div class="aviso"><p><b>Ojo con lo que pide Acción contra el Hambre:</b> en casi todos los apartados pregunta por igualdad de género, lenguaje inclusivo y los Objetivos de Desarrollo Sostenible. Que Claude lo conteste de verdad en cada apartado, no con una frase de relleno.</p></div>
+  </div>
+</section>
+
+<section class="oscuro">
+  <div class="wrap">
+    <div class="cab"><span class="num">2</span><div><h2>La orden: súbele la plantilla y pégale esto</h2><p class="sub">Abre un chat nuevo en Claude, adjunta el Word con el clip y pega la orden. Primero te hará preguntas; contéstalas con lo que ya sabes de tu negocio.</p></div></div>
+    <div class="prompt" data-prompt>
+      <div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Orden principal</b><i>Con la plantilla adjunta</i></div>
+      <p class="txt">Te adjunto la plantilla oficial de plan de negocio de la Fundación Acción contra el Hambre. Quiero que me la rellenes entera con mi proyecto y me devuelvas el documento en Word, con el mismo orden de apartados, los mismos títulos y las mismas tablas.
+
+Mi proyecto en pocas palabras: <span class="hueco">[qué vendo, a quién, dónde, cuánto cobro y cómo consigo clientes]</span>
+
+Antes de escribir nada, hazme una entrevista: unas 12 preguntas cortas, de una en una, con lo que necesitas saber y no te he dicho (por ejemplo: mi formación y experiencia, cuándo quiero empezar, cuánto dinero tengo para empezar, mis competidores y mis precios). Cuando termine la entrevista:
+
+1. Responde cada apartado debajo de su pregunta-guía, con texto claro, concreto y en primera persona. Sustituye los «Pincha encima para escribir».
+2. Rellena todas las tablas: resumen ejecutivo, competencia (con 2 competidores reales de mi zona), plan de comunicación, gastos de constitución y gastos de puesta en marcha.
+3. Marca con una X los ODS que encajen y explica el impacto.
+4. Contesta de verdad las preguntas sobre igualdad de género, lenguaje inclusivo, conciliación e impacto social y ambiental.
+5. Haz la previsión de ventas mes a mes del primer año y por año para los 3 primeros, y explica de dónde sale cada cifra.
+6. Si una cifra es una estimación, márcala como estimación. No inventes datos de mi vida ni de mi experiencia: pregúntamelos.
+7. Escribe el resumen ejecutivo al final, cuando esté todo, en un folio como máximo.
+
+Al terminar, dame el Word completo para descargar y, aparte, un Excel con: previsión de ventas, compras, gastos, previsión de tesorería de 3 años, cuenta de resultados y balance resumido.</p>
+      <button type="button" class="copiar">Copiar</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cab"><span class="num">3</span><div><h2>Para mejorarlo después</h2><p class="sub">Si algún apartado ha quedado flojo, en el mismo chat pídeselo así.</p></div></div>
+    <div class="prompts">
+      <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Números realistas</b><i>Ventas y gastos</i></div>
+        <p class="txt">Revisa la previsión de ventas y los gastos como lo haría un técnico de emprendimiento. Dime qué cifras parecen demasiado optimistas, propón un escenario prudente, uno normal y uno bueno, y deja en el plan el prudente.</p><button type="button" class="copiar">Copiar</button></div>
+      <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Estudio de mercado</b><i>Con datos</i></div>
+        <p class="txt">Busca datos reales y recientes del tamaño y la evolución de mi sector en España y en Asturias (facturación de los últimos 3 años, número de empresas, tendencia) y reescribe el estudio de mercado con esas cifras y sus fuentes.</p><button type="button" class="copiar">Copiar</button></div>
+      <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Plan jurídico</b><i>Autónomo o sociedad</i></div>
+        <p class="txt">Explícame en una tabla si me conviene darme de alta como autónomo o montar una sociedad limitada con mis números, con ventajas, inconvenientes, cuota de autónomos (incluida la tarifa plana) y trámites. Luego rellena el plan jurídico con la opción elegida.</p><button type="button" class="copiar">Copiar</button></div>
+      <div class="prompt" data-prompt><div class="tp"><span class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span><b>Revisión final</b><i>Antes de entregarlo</i></div>
+        <p class="txt">Lee el plan entero como si fueras la técnica de Acción contra el Hambre que lo va a evaluar. Dime qué apartados faltan o están flojos, qué preguntas de igualdad y ODS no están bien contestadas y si las cifras cuadran entre apartados. Luego corrígelo y dame el Word final.</p><button type="button" class="copiar">Copiar</button></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cab"><span class="num">4</span><div><h2>Antes de entregarlo, comprueba</h2></div></div>
+    <ul class="check">
+      <li>Pone el nombre del negocio, tu nombre y el logo en la portada</li>
+      <li>No queda ningún «Pincha encima para escribir»</li>
+      <li>Todo lo que dice de ti es verdad: formación, experiencia y motivación</li>
+      <li>Las cifras de ventas, gastos y tesorería son las mismas en todos los apartados</li>
+      <li>Las estimaciones están marcadas y tienen explicación</li>
+      <li>Están contestadas las preguntas de igualdad, conciliación y ODS</li>
+      <li>La competencia son empresas reales que puedes nombrar</li>
+      <li>Lo has leído entero y lo puedes defender en voz alta</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Plantilla: Fundación Acción contra el Hambre. Formación «Emprende desde casa», Oviedo, diciembre de 2026.</div></footer>
+
+<script>
+document.addEventListener('click', async e => {
+  const b = e.target.closest('.copiar'); if (!b) return;
+  const t = b.closest('[data-prompt]').querySelector('.txt').innerText.trim();
+  try { await navigator.clipboard.writeText(t); } catch(err) {
+    const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+  }
+  b.textContent = 'Copiado'; b.classList.add('ok');
+  setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 1600);
+});
+</script>
+</body>
+</html>
